@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-11-28T16:53:02.579818+00:00",
-  "source_snapshot_at": "2026-11-28T16:52:59Z",
-  "snapshot_video_count": 2080,
+  "built_at": "2026-11-29T01:14:50.195902+00:00",
+  "source_snapshot_at": "2026-11-29T01:14:46Z",
+  "snapshot_video_count": 2099,
   "named_theme_count": 1,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
@@ -10,18 +10,18 @@
       "theme_id": "car_restoration",
       "name": "Car Transformation / 废车变超跑",
       "status": "仅候选/尚未确认新玩法",
-      "verdict": "只有单账号反复出现或缺渠道ID；不是独立模仿证据",
+      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
       "concept": "车辆从废旧到崭新的视觉变化",
       "input": "一张车辆照片",
       "risk": "汽车品牌/Logo 商标与真实维修误导",
       "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
       "existing_before": null,
       "previous_evidence_url": null,
-      "videos": 2,
+      "videos": 1,
       "channel_count": 1,
-      "claimed_ai_creations": 2,
+      "claimed_ai_creations": 1,
       "independent_claimed_creator_count": 1,
-      "max_observed_views": 1409,
+      "max_observed_views": 1458,
       "first_observed_at": "2026-11-28T16:52:59Z",
       "examples": [
         {
@@ -32,21 +32,8 @@
           "channel_id": "UCKl8QoI5nx_3Rs1A6tvaRxg",
           "published_at": "2026-11-28T08:00:34Z",
           "first_seen_at": "2026-11-28T16:52:59Z",
-          "views": 1409,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字/标签自述AI",
-          "creative_claimed": true
-        },
-        {
-          "video_id": "KUpMoj0tI9w",
-          "title": "BMW M5 CS F90 Forms From Black Liquid 🖤 | AI Car Transformation #Shorts",
-          "url": "https://www.youtube.com/watch?v=KUpMoj0tI9w",
-          "channel": "ilyas alpha mind",
-          "channel_id": "UCKl8QoI5nx_3Rs1A6tvaRxg",
-          "published_at": "2026-11-28T00:00:22Z",
-          "first_seen_at": "2026-11-28T16:52:59Z",
-          "views": 1331,
-          "observed_growth_per_hour": null,
+          "views": 1458,
+          "observed_growth_per_hour": 5.9,
           "ai_evidence": "作者文字/标签自述AI",
           "creative_claimed": true
         }
@@ -57,11 +44,11 @@
     {
       "title": "Who Put Powder In Mbappé’s Drink? 🥤🤔 #mbappe #olise #football",
       "url": "https://www.youtube.com/watch?v=s6_2_SquuOQ",
-      "views": 1652703,
+      "views": 2194120,
       "channel": "Mischief Time",
       "first_seen_at": "2026-11-28T16:52:59Z",
       "published_at": "2026-11-28T04:09:27Z",
-      "observed_growth_per_hour": null
+      "observed_growth_per_hour": 64739.1
     }
   ]
 }

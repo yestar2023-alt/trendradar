@@ -1,16 +1,16 @@
 # 最近24小时 AI 短视频：百万爆款候选（未核验画面）
 
-- 北京时间：2026-11-29 00:52
-- 视频发布时间窗口：2026-11-28 00:52 — 2026-11-29 00:52（北京时间）
+- 北京时间：2026-11-29 09:14
+- 视频发布时间窗口：2026-11-28 09:14 — 2026-11-29 09:14（北京时间）
 - 本轮搜索成功率：3/3；失败：0
 - 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：50条
 - 其中只靠作者合成内容声明（标题/标签无AI词）检出的百万候选：0条
-- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：210
-- 全部候选中单条观看量≥1,000,000的视频：52（含非AI/未验证AI内容）
+- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：245
+- 全部候选中单条观看量≥1,000,000的视频：61（含非AI/未验证AI内容）
 - **百万爆款 AI/合成媒体候选：1**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
-- **其他百万播放待核验视频：51**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
+- **其他百万播放待核验视频：60**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
 - **早期观察，非爆款：0**（单条≥100,000但未满百万）
-- 历史快照后首次观察到的原视频：142
+- 历史快照后首次观察到的原视频：141
 - 搜索方式：关键词轮换+先前视频重新采样；不依赖九站模板监控
 
 > **严格定义**：爆款门槛是最近24小时内发布的单条视频，当前累计≥100万次观看。
@@ -25,65 +25,65 @@
 
 | 原视频链接 | 频道 | 官方发布时间（北京） | 本次累计播放量 | 真实观测增速/小时 | AI证据 |
 |---|---|---|---:|---:|---|
-| [Who Put Powder In Mbappé’s Drink? 🥤🤔 #mbappe #olise #football](https://www.youtube.com/watch?v=s6_2_SquuOQ) | Mischief Time | 2026-11-28 12:09 | 1,652,703 | 待第二次采样 | 标题/标签自述 AI 制作（未经画面核验） |
+| [Who Put Powder In Mbappé’s Drink? 🥤🤔 #mbappe #olise #football](https://www.youtube.com/watch?v=s6_2_SquuOQ) | Mischief Time | 2026-11-28 12:09 | 2,194,120 | 64,739.1 | 标题/标签自述 AI 制作（未经画面核验） |
 
-## 其他百万播放视频（51条；AI身份未确认，单独供人工查看）
+## 其他百万播放视频（60条；AI身份未确认，单独供人工查看）
 
 > 这张表可能包含普通非AI爆款，不等于确认由AI生成、可复刻或有SEO机会。API未返回合成声明不是创作者明确否认AI。
 > 与上方已具AI文字/作者声明的百万候选互斥；只列本轮刷新真实观看数据、近24小时发布的短视频。最多前50条；全量见latest.csv。
 
 | 原视频（可点击） | 频道 | 官方发布（北京） | 采样播放量 | 合成媒体声明 | 发现来源 |
 |---|---|---|---:|---|---|
-| [Every Woman Should Know About This Nail Sticker ⚠️⚠️](https://www.youtube.com/watch?v=bwWclaenri4) | Pink Promise | 2026-11-28 01:01 | 37,556,220 | API未返回 | broad_no_keyword:FR |
-| [He Built a GIANT MAN Out of TINY Coke Bottles! 🥤😱](https://www.youtube.com/watch?v=RZ9kzm9IeTo) | Jett and Lyra | 2026-11-28 09:46 | 25,579,471 | API未返回 | broad_no_keyword:FR |
-| [The Stray Bullet That Changed Direction 😰](https://www.youtube.com/watch?v=XlN1Ms4T6NU) | Zack D. Films | 2026-11-28 04:30 | 13,034,995 | API未返回 | broad_no_keyword:FR |
-| [Bete Ko GTA 6 Wala Tiffin Dene Ka Nateeja 😂 #neetubisht #lakhneet #comedy #tiffin #gta6  #trending](https://www.youtube.com/watch?v=h0giZjmK7ow) | Neetu Bisht | 2026-11-28 12:30 | 11,372,857 | API未返回 | broad_no_keyword:FR |
-| [Shapes ⭕️](https://www.youtube.com/watch?v=7QZyVd1W8b8) | Dylan Rants | 2026-11-28 06:58 | 11,111,719 | API未返回 | broad_no_keyword:FR |
-| [Fiz uma Pokébola Gigante](https://www.youtube.com/watch?v=CkFWR3kRlkc) | Mangrelo | 2026-11-28 05:30 | 10,431,143 | API未返回 | broad_no_keyword:PH |
-| [How To Cut A Bagel Into Linked Halves 🤔](https://www.youtube.com/watch?v=RwYfQpbhpi0) | Zack D. Films | 2026-11-28 02:30 | 6,578,718 | API未返回 | broad_no_keyword:FR, broad_no_keyword:KR, broad_no_keyword:PH |
-| [Why Revolving Doors Have Side Doors 🤔](https://www.youtube.com/watch?v=8R9-se0PJmQ) | Zack D. Films | 2026-11-28 06:30 | 6,542,072 | API未返回 | broad_no_keyword:FR, broad_no_keyword:PH |
-| [Diikuti Masuk Lift? Jangan Langsung Tekan Lantaimu, Tekan Semua Tombol!! #informatif #faktaunik](https://www.youtube.com/watch?v=uqiqQptxomI) | InfoEkspress | 2026-11-28 08:00 | 5,813,913 | API未返回 | broad_no_keyword:FR |
-| [WE NEED TO KNOW! 😫 COMMENT FOR 7 YEARS OF GOOD LUCK! 🍀😅🤷‍♂️ - #dance #funny #couple #shorts](https://www.youtube.com/watch?v=oGpe51pibI8) | Cadel and Mia | 2026-11-28 08:12 | 5,711,410 | API未返回 | broad_no_keyword:PH |
-| [Tom 🍓Jerry(Rithvi&Kavi)Real End Twist😂🎈 #shorts](https://www.youtube.com/watch?v=zI2mtKLTTYI) | KL BRO Biju Rithvik | 2026-11-28 17:16 | 5,167,235 | API未返回 | broad_no_keyword:FR |
-| [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts](https://www.youtube.com/watch?v=AZc4QSbL_78) | Jasmin and James | 2026-11-28 16:30 | 4,262,391 | API未返回 | broad_no_keyword:FR |
-| [Dimsum Teraneh vs Terpedas](https://www.youtube.com/watch?v=hGBPoKE3yyA) | Hariyo Ardhito | 2026-11-28 10:00 | 3,861,081 | API未返回 | broad_no_keyword:FR |
-| [india said it was my turn 🎨🇮🇳 #shorts](https://www.youtube.com/watch?v=8hY_yWPDkxQ) | Uvo Bluvo | 2026-11-28 02:44 | 3,828,938 | API未返回 | broad_no_keyword:FR |
-| [Mascotte Halloween Squelette](https://www.youtube.com/watch?v=zeS-mwNmRyk) | CHOREN Kids | 2026-11-28 01:00 | 3,533,730 | API未返回 | broad_no_keyword:FR |
-| [How we first met 🥹🥰](https://www.youtube.com/watch?v=vVB-4s-tx_I) | Cadel and Mia | 2026-11-28 03:30 | 3,529,838 | API未返回 | broad_no_keyword:PH |
-| [Âm thanh tới chậm](https://www.youtube.com/watch?v=1DAHyQA703I) | Rô Tới Chơi | 2026-11-28 11:02 | 3,449,978 | API未返回 | broad_no_keyword:FR |
-| [Kevin built a WALL 🧱 PART 2](https://www.youtube.com/watch?v=xVPVGhq_Hig) | SEEDPIT Official | 2026-11-28 05:00 | 3,341,884 | API未返回 | broad_no_keyword:FR |
-| [Taşacak Bu Deniz 41. Bölüm Fragmanı @trt1](https://www.youtube.com/watch?v=0_-I8T96hNQ) | Taşacak Bu Deniz | 2026-11-28 05:15 | 3,283,466 | API未返回 | broad_no_keyword:FR, broad_no_keyword:KR, broad_no_keyword:PH |
-| [You HAVE to See This HUGE Christmas Candy Cutting… That CRUNCH! 🔊🤯 #asmr #funnyvideo #memes](https://www.youtube.com/watch?v=iw-Xbk5RUCY) | Tru-la-la CANDY ART | 2026-11-28 00:57 | 3,103,242 | API未返回 | broad_no_keyword:FR |
-| [Você Consegue Desenhar Essas Bandeiras Sem Olhar? 🇯🇵🇧🇷](https://www.youtube.com/watch?v=qBMD5MFUwlo) | Enaldinho | 2026-11-28 06:00 | 2,920,217 | API未返回 | broad_no_keyword:FR |
-| [por que os famosos se RECUSAM a dar autógrafo com caneta azul??](https://www.youtube.com/watch?v=0F5J3V_Q6BI) | Giuliana Mafra | 2026-11-28 03:00 | 2,918,746 | API未返回 | broad_no_keyword:FR, broad_no_keyword:PH |
-| [Record du Monde VS 1x1x2 !](https://www.youtube.com/watch?v=RUJubksODhQ) | neanto | 2026-11-28 01:00 | 2,774,317 | API未返回 | broad_no_keyword:FR |
-| [Minecraft But Every Block Starts Invisible / #shorts](https://www.youtube.com/watch?v=vabvDa0ZXtw) | Joeysaf | 2026-11-28 07:57 | 2,743,976 | API未返回 | broad_no_keyword:FR |
-| [Kevin Pietersen in Phulera / Panchayat Season 5 / Prime Video India](https://www.youtube.com/watch?v=V2f_2q7TIQw) | Prime Video India | 2026-11-28 14:30 | 2,680,374 | API未返回 | broad_no_keyword:FR |
-| [FIND OUT TOMORROW ON SALISH’S 12 GAMES OF CHRISTMAS!!! YAYAYAY](https://www.youtube.com/watch?v=jHcR9xIWqxs) | yoangelolo | 2026-11-28 02:19 | 2,611,964 | API未返回 | broad_no_keyword:FR, broad_no_keyword:PH |
-| [Tiré a un TAILANDÉS al agua!! 😮‍💨💔🇹🇭](https://www.youtube.com/watch?v=wCn3Gh2Mf1o) | Paulino Razo | 2026-11-28 01:24 | 2,559,096 | API未返回 | broad_no_keyword:FR |
-| [Black Friday 10 years ago vs now #comedy #skit #blackfriday](https://www.youtube.com/watch?v=raRKfroiKl4) | Auntie Charli | 2026-11-28 03:00 | 2,523,729 | API未返回 | broad_no_keyword:FR |
-| [TIMEWARP FILTER!](https://www.youtube.com/watch?v=wDFwtF8luNk) | Cadel and Mia | 2026-11-28 16:55 | 2,512,669 | API未返回 | broad_no_keyword:FR |
-| [I have BIG news ❤️ Ep. 700 🪜](https://www.youtube.com/watch?v=W9okb4PKDhQ) | Max Klymenko | 2026-11-28 04:00 | 2,377,600 | API未返回 | broad_no_keyword:FR |
-| [This Teacher Lied To Teach A Lesson…😳🧠](https://www.youtube.com/watch?v=LKS9GtJLZjA) | BoltMotivation | 2026-11-28 02:00 | 2,239,904 | API未返回 | broad_no_keyword:FR, broad_no_keyword:PH |
-| [I Didn't Force Haaland To Do This.. 😅🥁](https://www.youtube.com/watch?v=1PDuNDFd7YI) | Celine Dept | 2026-11-28 17:15 | 2,123,133 | API未返回 | broad_no_keyword:FR |
-| [Sheikh Hasina Going Back to Bangladesh (3D) by Professor of How](https://www.youtube.com/watch?v=qq4axKq_t3U) | Professor Of How | 2026-11-28 11:59 | 2,114,312 | API未返回 | broad_no_keyword:FR |
-| [Zee Telugu Kutumbam Awards 2026 / Zee Telugu](https://www.youtube.com/watch?v=kXQ4vm-iKw8) | Zee Cinemalu | 2026-11-28 02:39 | 2,022,473 | API未返回 | broad_no_keyword:FR |
-| [He jumped into an endless hole.. #shorts #shortsfeed #youtubeshorts #cringe #lifehack #comedy #funny](https://www.youtube.com/watch?v=Zu-YTyB9sXY) | LouisAyy | 2026-11-28 04:04 | 1,920,969 | API未返回 | broad_no_keyword:PH |
-| [O NOVO JIMIN CHEGOU😎](https://www.youtube.com/watch?v=maeFlKe0Xyg) | Pai da Mia | 2026-11-28 02:03 | 1,917,123 | API未返回 | broad_no_keyword:FR |
-| [그래도 바로 인정하셔서 다행이네요. 아이는 병원치료를 받고 금방 귀가했다고 합니다. 블랙박스없던 시절엔 억울한 사람도 참 많았었겠다는 생각이 드네요 #블랙박스 #실제상황](https://www.youtube.com/watch?v=DXSv4jO1cuA) | 한발자욱 | 2026-11-28 09:00 | 1,887,940 | API未返回 | broad_no_keyword:FR |
-| [Cara orang buta menonton bola di stadion ⚽👀](https://www.youtube.com/watch?v=8BLsT49vc6E) | Bilal Mos | 2026-11-28 14:00 | 1,800,825 | API未返回 | broad_no_keyword:FR |
-| [THINGS To DO When YOU’RE Bored POP Up CUBE Box EDITION](https://www.youtube.com/watch?v=-tYv9Hkpus0) | juliyav | 2026-11-28 03:57 | 1,765,838 | API未返回 | broad_no_keyword:FR |
-| [O anticoncepcional entrando no corpo:](https://www.youtube.com/watch?v=KqiarMJV9Xs) | Rafaella Tuma | 2026-11-28 03:20 | 1,748,858 | API未返回 | broad_no_keyword:FR |
-| [LA POBRESA #comedia](https://www.youtube.com/watch?v=gTUD7i16EBM) | Alfredo Larin | 2026-11-28 08:36 | 1,704,648 | API未返回 | broad_no_keyword:FR, broad_no_keyword:PH |
-| [MARIO Bros en GTA 6 👁️☠️ #mrrelevante #momentosépicos #culturapop](https://www.youtube.com/watch?v=pecb33k6i4U) | MrRelevante | 2026-11-28 07:55 | 1,702,023 | API未返回 | broad_no_keyword:FR |
-| [I Can Only See It When I Look AWAY](https://www.youtube.com/watch?v=3ibo0pnwpr8) | Vsauce | 2026-11-28 03:23 | 1,688,883 | API未返回 | broad_no_keyword:FR |
-| [C is for… #ceramicart #alphabet #1000mugproject](https://www.youtube.com/watch?v=uj0pUd02dM8) | Callahan Callahan | 2026-11-28 03:00 | 1,670,101 | API未返回 | broad_no_keyword:FR |
-| [Funny Magic Pen Prank🤣](https://www.youtube.com/watch?v=BvL5Al51HvQ) | Factomato | 2026-11-28 20:00 | 1,663,125 | API未返回 | broad_no_keyword:FR |
-| [What happened to the Steam machine??](https://www.youtube.com/watch?v=qklUGdfuY34) | CarterPCs | 2026-11-28 10:35 | 1,642,508 | API未返回 | broad_no_keyword:FR |
-| [STRAWBERRY TOOTHPASTE SQUISHY CUTTING 😱 / Klara Tania #shorts](https://www.youtube.com/watch?v=U2NYO2AOup0) | Klara Tania | 2026-11-28 13:00 | 1,628,596 | API未返回 | broad_no_keyword:FR |
-| [Sua irmã dorme no seu quarto e ronca, então você construiu um quarto só pra ela](https://www.youtube.com/watch?v=Grom5T7nSa8) | Tereza edições | 2026-11-28 04:00 | 1,425,085 | API未返回 | broad_no_keyword:FR |
-| [METIENDO TIROS CON 1 DEDO☝️🏀 #nba #baloncesto #basketball](https://www.youtube.com/watch?v=vVKFzQHNzIE) | Frankie Basket | 2026-11-28 02:37 | 1,405,355 | API未返回 | broad_no_keyword:FR |
-| [Bigg Boss Tamil Season 10 / 28th November 2026 - Promo 2](https://www.youtube.com/watch?v=9RZxYOPjrE0) | Vijay Television | 2026-11-28 17:49 | 1,296,051 | API未返回 | broad_no_keyword:FR |
+| [He Built a GIANT MAN Out of TINY Coke Bottles! 🥤😱](https://www.youtube.com/watch?v=RZ9kzm9IeTo) | Jett and Lyra | 2026-11-28 09:46 | 34,312,458 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
+| [Bete Ko GTA 6 Wala Tiffin Dene Ka Nateeja 😂 #neetubisht #lakhneet #comedy #tiffin #gta6  #trending](https://www.youtube.com/watch?v=h0giZjmK7ow) | Neetu Bisht | 2026-11-28 12:30 | 13,666,256 | API未返回 | broad_no_keyword:FR |
+| [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts](https://www.youtube.com/watch?v=AZc4QSbL_78) | Jasmin and James | 2026-11-28 16:30 | 12,259,085 | API未返回 | broad_no_keyword:FR |
+| [MOA AKHIRNYA SAMPERIN AZKA BUAT MINTA KENALAN❗️TAPI AZKANYA NOLAK MOA😱](https://www.youtube.com/watch?v=4WVn8UE3tZ8) | Adam Hidayat | 2026-11-28 15:08 | 11,831,124 | API未返回 | broad_no_keyword:US |
+| [BEHIND THE SCENES 🎥🎉](https://www.youtube.com/watch?v=7-_ASDR82cU) | Jasmin and James | 2026-11-28 22:00 | 8,202,212 | API未返回 | broad_no_keyword:US |
+| [Tom 🍓Jerry(Rithvi&Kavi)Real End Twist😂🎈 #shorts](https://www.youtube.com/watch?v=zI2mtKLTTYI) | KL BRO Biju Rithvik | 2026-11-28 17:16 | 7,019,827 | API未返回 | broad_no_keyword:FR |
+| [Travel Moms Will Need This.. 🥶🤍 #sleep #gift #mom #travel #cold #christmas #snow #flight](https://www.youtube.com/watch?v=D8VcwTZJw08) | SkyHug | 2026-11-28 11:40 | 6,887,650 | API未返回 | broad_no_keyword:US |
+| [EVERY KID DID THIS🥹🤩🏆 #relatable #childhood #cycling #race #friends #joy #foryou #shorts #fun](https://www.youtube.com/watch?v=H3GrHnHLLEM) | Akku Patil2 | 2026-11-28 10:30 | 6,727,723 | API未返回 | broad_no_keyword:US |
+| [Suyeon & Kyukyu's Zombie Run 5 / सुयोन और क्यूक्यू की ज़ॉम्बी रन 5 / 수연과 뀨뀨 좀비런 5 @tapnow_global](https://www.youtube.com/watch?v=KMCqX-d4wio) | 픽셔라마 | 2026-11-28 14:59 | 6,698,645 | API未返回 | broad_no_keyword:US |
+| [TIMEWARP FILTER!](https://www.youtube.com/watch?v=wDFwtF8luNk) | Cadel and Mia | 2026-11-28 16:55 | 5,804,457 | API未返回 | broad_no_keyword:FR |
+| [Making a Balloon String Lamp 🥰](https://www.youtube.com/watch?v=5FZ2La5k3ic) | Speed McQueen | 2026-11-28 21:23 | 5,601,141 | API未返回 | broad_no_keyword:US |
+| [First in my bloodline to meet SRK❤️ #king #srk #grateful](https://www.youtube.com/watch?v=9kbgl5S5yvs) | Astuti mw | 2026-11-28 10:20 | 5,184,112 | API未返回 | broad_no_keyword:US |
+| [Why British drivers are so patient #driving #shorts](https://www.youtube.com/watch?v=xI_ngMqR7bg) | Daily Vroom | 2026-11-28 12:58 | 4,980,839 | API未返回 | broad_no_keyword:US |
+| [I Didn't Force Haaland To Do This.. 😅🥁](https://www.youtube.com/watch?v=1PDuNDFd7YI) | Celine Dept | 2026-11-28 17:15 | 4,875,958 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
+| [Jangan nimbang di pasar kalo ga ada tanda ini!? #shorts](https://www.youtube.com/watch?v=YNBGeCvuUvs) | Wait, Really!? | 2026-11-28 12:00 | 4,648,026 | API未返回 | broad_no_keyword:US |
+| [GAWAT NUR KELUPAAN HP NYA KETINGGALAN DI PESAWAT / NURRAYNI25](https://www.youtube.com/watch?v=RxT-o7MaFAI) | nurrayni25 | 2026-11-28 11:00 | 4,414,714 | API未返回 | broad_no_keyword:US |
+| [Dimsum Teraneh vs Terpedas](https://www.youtube.com/watch?v=hGBPoKE3yyA) | Hariyo Ardhito | 2026-11-28 10:00 | 4,132,752 | API未返回 | broad_no_keyword:FR |
+| [Friends Never Miss A Chance To Laugh At You! #tmkoc #comedy #trending #reels #shorts](https://www.youtube.com/watch?v=iLoh3Kau1JY) | Taarak Mehta Ka Ooltah Chashmah | 2026-11-28 10:30 | 3,981,446 | API未返回 | broad_no_keyword:US |
+| [Comment "K9" to get one 🚓🐶 #dogs #dogmom #carride](https://www.youtube.com/watch?v=1-S6gxFTbFo) | Tiny K9 | 2026-11-28 11:27 | 3,972,757 | API未返回 | broad_no_keyword:US |
+| [Family me sabka Dance Talent🥰😂 / #familyfun #shorts #viralvideo #story #funny #dance #ytshorts](https://www.youtube.com/watch?v=efRXJpTMgXg) | Shorts With Saloni | 2026-11-28 12:14 | 3,928,972 | API未返回 | broad_no_keyword:US |
+| [Âm thanh tới chậm](https://www.youtube.com/watch?v=1DAHyQA703I) | Rô Tới Chơi | 2026-11-28 11:02 | 3,547,855 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
+| [Everyone Teamed Up Against the Man in Red! 😳](https://www.youtube.com/watch?v=SgQHtbr8lMY) | FitVision | 2026-11-28 10:11 | 3,356,883 | API未返回 | broad_no_keyword:US |
+| [Kevin Pietersen in Phulera / Panchayat Season 5 / Prime Video India](https://www.youtube.com/watch?v=V2f_2q7TIQw) | Prime Video India | 2026-11-28 14:30 | 3,315,333 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
+| [I Met SHAH RUKH KHAN !!! #srk #shahrukhkhan #bollywood](https://www.youtube.com/watch?v=jdh6uHra3Zc) | Mythpat | 2026-11-28 12:59 | 3,311,025 | API未返回 | broad_no_keyword:US |
+| [I met SHAHRUKH KHAN✨ / Raj Grover /](https://www.youtube.com/watch?v=39Z96IW9DNo) | Raj Grover | 2026-11-28 14:05 | 3,242,170 | API未返回 | broad_no_keyword:US |
+| [Diy Easy Miniature Air Dry Clay Craft Toys # #shorts #trending #clay #viral #miniature #diy #cartoon](https://www.youtube.com/watch?v=r-gyOW1dYZ8) | Coco Story Art | 2026-11-28 16:41 | 2,894,359 | API未返回 | broad_no_keyword:US |
+| [Sheikh Hasina Going Back to Bangladesh (3D) by Professor of How](https://www.youtube.com/watch?v=qq4axKq_t3U) | Professor Of How | 2026-11-28 11:59 | 2,853,599 | API未返回 | broad_no_keyword:FR |
+| [BEHIND THE SCENES! 🦸‍♀️😂](https://www.youtube.com/watch?v=eEug1BIxRSM) | Jasmin and James | 2026-11-29 00:00 | 2,845,553 | API未返回 | broad_no_keyword:US |
+| [🚲मम्मी के साथ पहेली साइकिल राइड 😅 #comedy #ytstudioes #youtubeshorts #harekfriendkaminahotahai](https://www.youtube.com/watch?v=Wv_Nk0tOvhA) | Karansolankigreat | 2026-11-28 14:01 | 2,727,421 | API未返回 | broad_no_keyword:US |
+| [On My Back 🫂](https://www.youtube.com/watch?v=cqcDpxG32ks) | Baseplate | 2026-11-28 12:00 | 2,680,289 | API未返回 | broad_no_keyword:US |
+| [Mom Got Fooled with a Chili Prank! 🌶️😂😱#RM💙#jimin#V💚#jungkook💜#viralshorts #trdendingshorts#shorts 💌](https://www.youtube.com/watch?v=ymx9Ev295T4) | Nk Facto Boi | 2026-11-28 11:30 | 2,600,657 | API未返回 | broad_no_keyword:US |
+| [Ada Dumpling Squishy Kaca Mata 😎](https://www.youtube.com/watch?v=mHJNSMttwwY) | Matt Zett | 2026-11-28 14:16 | 2,531,522 | API未返回 | broad_no_keyword:US |
+| [A Girl Finds a Mysterious Model That Can Control the Real World!#shorts #story #plotwist](https://www.youtube.com/watch?v=5mSP4f1vy1c) | Daisy Hill | 2026-11-28 09:25 | 2,531,019 | API未返回 | broad_no_keyword:US |
+| [Koin Ini Lebih Besar dari Lubangnya, Tapi Bisa Lewat!! #informatif #faktaunik](https://www.youtube.com/watch?v=lQQFHJatkW8) | InfoEkspress | 2026-11-28 14:09 | 2,516,436 | API未返回 | broad_no_keyword:US |
+| [जहाज़ के पंखे वाले छेद से समंदर का पानी अंदर क्यों नहीं घुसता? 😱 #shorts #shortsfeed](https://www.youtube.com/watch?v=3wzqpKjp-50) | FACT RADAR | 2026-11-28 15:30 | 2,485,904 | API未返回 | broad_no_keyword:US |
+| [SALAH PILIH KASUR](https://www.youtube.com/watch?v=kY3xRLdOWX8) | RIYAN PEOTT 2 | 2026-11-28 11:20 | 2,447,766 | API未返回 | broad_no_keyword:US |
+| [Mọi người đoán được dê con là xanh hay hồng không nè 👦🏻👧🏻 #fansiefamily](https://www.youtube.com/watch?v=ouijM3vHHMc) | Fansie Family | 2026-11-28 11:02 | 2,374,174 | API未返回 | broad_no_keyword:US |
+| [Kareena Kapoor & Bhuvan Bam’s CRAZIEST Crossover Yet 🤯🤣 / Dhindora 2 / Netflix India](https://www.youtube.com/watch?v=SEk-A8OjqBs) | Netflix India | 2026-11-28 19:00 | 2,358,875 | API未返回 | broad_no_keyword:US |
+| [He Fell Between the Car Seats… Into a HIDDEN WORLD! 😱](https://www.youtube.com/watch?v=mOo2zI16iWI) | Oops IRL | 2026-11-28 10:00 | 2,356,281 | API未返回 | broad_no_keyword:US |
+| [Funny Magic Pen Prank🤣](https://www.youtube.com/watch?v=BvL5Al51HvQ) | Factomato | 2026-11-28 20:00 | 2,289,907 | API未返回 | broad_no_keyword:FR |
+| [What happened to the Steam machine??](https://www.youtube.com/watch?v=qklUGdfuY34) | CarterPCs | 2026-11-28 10:35 | 2,256,229 | API未返回 | broad_no_keyword:FR |
+| [How The Cheerleader Effect Works 😮](https://www.youtube.com/watch?v=ZDO3Ua21xds) | Zack D. Films | 2026-11-28 21:30 | 2,203,736 | API未返回 | broad_no_keyword:US |
+| [SQUISHY DESTROYING CHALLENGE 😭✂️ / Klara Tania #shorts](https://www.youtube.com/watch?v=Dz2iKAcUvos) | Klara Tania | 2026-11-28 18:00 | 2,200,286 | API未返回 | broad_no_keyword:US |
+| [Cara orang buta menonton bola di stadion ⚽👀](https://www.youtube.com/watch?v=8BLsT49vc6E) | Bilal Mos | 2026-11-28 14:00 | 2,180,686 | API未返回 | broad_no_keyword:FR |
+| [Part 5 Paman Cepak Bertahan Hidup di Pulau Tak Berpenghuni Kepulauan Solomon](https://www.youtube.com/watch?v=7IWaeVyQbks) | ONE iWAK | 2026-11-28 11:00 | 2,166,639 | API未返回 | broad_no_keyword:US |
+| [How Apple prevents burn in on iPhones..](https://www.youtube.com/watch?v=b2yHYH79DK4) | CarterPCs | 2026-11-28 12:35 | 2,042,424 | API未返回 | broad_no_keyword:US |
+| [They Thought It Was Just an Inflatable… Then It Hit the Ceiling 😂 #Shorts](https://www.youtube.com/watch?v=q_RLs4OSsbg) | Jared Jones | 2026-11-28 09:34 | 1,917,492 | API未返回 | AI generated shorts, broad_no_keyword:US |
+| [Dekorasi jendela natal tanpa stiker 😍](https://www.youtube.com/watch?v=AQ1W_-SyVXE) | Bilal Mos | 2026-11-28 13:08 | 1,885,820 | API未返回 | broad_no_keyword:US |
+| [We Only Get 100 WORDS...  #roblox #shorts](https://www.youtube.com/watch?v=2bBJ_7mT8G8) | playit | 2026-11-28 11:00 | 1,865,705 | API未返回 | broad_no_keyword:US |
+| [Bigg Boss Season 10 Telugu / Day 83 Promo 1 / Mon - Fri at 9:30 PM Sat & Sun at 9 PM / Nagarjuna](https://www.youtube.com/watch?v=DO-9Eus58ME) | Star Maa | 2026-11-28 18:39 | 1,848,544 | API未返回 | broad_no_keyword:US |
 
 ## 早期潜力观察（10万–99.9万；明确不是爆款，最多5条）
 
@@ -95,9 +95,9 @@
 
 | 本轮查询 | 排序 | 状态 | 返回视频条数 |
 |---|---|---|---:|
-| AI meme | viewCount | success | 50 |
-| AI transformation | viewCount | success | 50 |
-| broad_no_keyword:FR | viewCount | success | 50 |
+| AI generated shorts | viewCount | success | 50 |
+| AI dance | viewCount | success | 50 |
+| broad_no_keyword:US | viewCount | success | 50 |
 
 ## 进一步SEO判断
 
