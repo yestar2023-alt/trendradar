@@ -1,61 +1,23 @@
 {
-  "generated_at": "2026-11-29T13:22:56.934323+00:00",
-  "source_snapshot_at": "2026-11-29T13:22:53Z",
-  "source_video_count": 2026,
-  "published_last_24h_with_channel": 149,
+  "generated_at": "2026-11-29T22:40:21.194191+00:00",
+  "source_snapshot_at": "2026-11-29T22:40:17Z",
+  "source_video_count": 2110,
+  "published_last_24h_with_channel": 208,
   "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#lifeisbutadream",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "part 8 #love #aivideo #viral #lifeisbutadream",
-          "channel": "HeartTale Shorts",
-          "channel_id": "UCzPjrC_AG9BzaDH0AXLChuQ",
-          "url": "https://www.youtube.com/watch?v=BVnvWyvC66s",
-          "published_at": "2026-11-29T07:10:21Z",
-          "first_seen_at": "2026-11-29T13:22:53Z",
-          "views": 10804,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Ai video #viral #subscribe #football #duet #lifeisbutadream",
-          "channel": "Godwin Victor",
-          "channel_id": "UCqdn7RI483lsSCchj2HaLLg",
-          "url": "https://www.youtube.com/watch?v=4vqXrFPkNXk",
-          "published_at": "2026-11-28T14:51:57Z",
-          "first_seen_at": "2026-11-29T13:22:53Z",
-          "views": 1354,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
       "anchor": "sheru bhai",
       "anchor_type": "phrase",
-      "unique_channels": 2,
+      "unique_channels": 3,
       "ai_claimed_channels": 2,
-      "video_count": 2,
+      "video_count": 3,
       "title_actions_shared": [],
-      "classification": "possible_reuploads",
-      "near_duplicate_caption_fraction": 1.0,
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.67,
       "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 12,
+      "priority_points_not_seo_score": 35,
       "examples": [
         {
           "title": "SHERU BHAI #explorepage #aivideo #aishorts #sherubhaiai #trending #trend #viral #reels #shorts #ai",
@@ -64,9 +26,21 @@
           "url": "https://www.youtube.com/watch?v=j3eSq0XM_WY",
           "published_at": "2026-11-29T10:54:56Z",
           "first_seen_at": "2026-11-29T13:22:53Z",
-          "views": 1025,
-          "observed_growth_per_hour": null,
+          "views": 2129,
+          "observed_growth_per_hour": 118.8,
           "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "❤️sheru Bhai ki viral shayari #ai #animation",
+          "channel": "Gamer boy2",
+          "channel_id": "UC18PNL_OrssS6rpTEK_XDlA",
+          "url": "https://www.youtube.com/watch?v=4ryMaKiaSj0",
+          "published_at": "2026-11-29T01:08:53Z",
+          "first_seen_at": "2026-11-29T22:40:17Z",
+          "views": 1455,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
           "actions": []
         },
         {
@@ -76,13 +50,80 @@
           "url": "https://www.youtube.com/watch?v=lII3M4Obq7c",
           "published_at": "2026-11-29T06:54:24Z",
           "first_seen_at": "2026-11-29T13:22:53Z",
-          "views": 7,
+          "views": 6,
+          "observed_growth_per_hour": -0.1,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#lovestory",
+      "anchor_type": "tag",
+      "unique_channels": 3,
+      "ai_claimed_channels": 2,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Part 85:- Pyar tune kya kiya ❤️✨ #youtubeshorts #viral #aianimation #love",
+          "channel": "AI Story Junction",
+          "channel_id": "UCzL8BiWwO7X86-Gk37zMKaA",
+          "url": "https://www.youtube.com/watch?v=6S8GZve_qGk",
+          "published_at": "2026-11-29T06:24:27Z",
+          "first_seen_at": "2026-11-29T22:40:17Z",
+          "views": 3737,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#sharubhai Love #LionStory #LoveStory #AIAnimation #CuteLions #Shorts #ViralVideo #YouTubeShorts",
+          "channel": "꧁༒Ankur sd༒꧂",
+          "channel_id": "UCinhDR0Wg5mUSjcxbo4tXCw",
+          "url": "https://www.youtube.com/watch?v=GJE43JF1TqU",
+          "published_at": "2026-11-29T06:00:55Z",
+          "first_seen_at": "2026-11-29T22:40:17Z",
+          "views": 1571,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😍 लड़की रोज दीवार पर लिखती थी I LOVE YOU… ❤️ #shprts #trending #lovestory #viral #youtubeshorts",
+          "channel": "Falguni Surati",
+          "channel_id": "UCM7dkkS8DruqQ5EDM9Xljbw",
+          "url": "https://www.youtube.com/watch?v=iAclelG_0_o",
+          "published_at": "2026-11-29T03:30:12Z",
+          "first_seen_at": "2026-11-29T22:40:17Z",
+          "views": 1508,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "शबरी की गुप्त सेवा का रहस्य | Part-3 @BhaktiPath #indreshji #ramayan #ramkatha #animation #yt",
+      "channel": "Our Anmol talk's ",
+      "channel_id": "UCtLNHSNscmWIMABCvZ22z9Q",
+      "url": "https://www.youtube.com/watch?v=rUO97sEHAXA",
+      "published_at": "2026-11-29T01:30:10Z",
+      "first_seen_at": "2026-11-29T22:40:17Z",
+      "views": 3937260,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "#shortfeed",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "百万播放候选，仍需验证AI"
+    }
+  ]
 }
