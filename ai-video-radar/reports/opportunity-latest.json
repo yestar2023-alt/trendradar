@@ -1,12 +1,12 @@
 {
   "vertical": "ai",
-  "checked_at": "2026-11-28T04:59:52+00:00",
-  "total_nodes": 4191,
+  "checked_at": "2026-11-29T03:58:28+00:00",
+  "total_nodes": 4217,
   "quality_counts": {
-    "HIGH_PRIORITY_RESEARCH": 6,
-    "RESEARCH_QUEUE": 2692,
-    "WATCH_ONLY": 134,
-    "EXCLUDED_NOISE": 1359
+    "HIGH_PRIORITY_RESEARCH": 5,
+    "RESEARCH_QUEUE": 2700,
+    "WATCH_ONLY": 139,
+    "EXCLUDED_NOISE": 1373
   },
   "serp_summary": {
     "calls": 0,
@@ -140,44 +140,6 @@
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=image+to+video+ai+free+unlimited+without+login",
       "google_url": "https://www.google.com/search?q=image+to+video+ai+free+unlimited+without+login&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
-      "keyword": "free ai video generator",
-      "quality_status": "HIGH_PRIORITY_RESEARCH",
-      "noise_reason": null,
-      "score": 65,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-12T16:17:11+00:00",
-      "parents": [
-        "ai dance",
-        "ai image to video",
-        "ai logo generator",
-        "ai video maker",
-        "ai video maker free",
-        "ai voice generator",
-        "best image to video ai",
-        "free ai image to video",
-        "free image to video generator",
-        "image to video ai free",
-        "image to video ai generator",
-        "image to video generator",
-        "video generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 13,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 80.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+video+generator",
-      "google_url": "https://www.google.com/search?q=free+ai+video+generator&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -964,84 +926,6 @@
       "decision": "NOT_BUILD_APPROVED"
     },
     {
-      "keyword": "ai voice generator",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 57,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "ai logo generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 1,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 140.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+voice+generator",
-      "google_url": "https://www.google.com/search?q=ai+voice+generator&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
-      "keyword": "canva ai image generator",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 57,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "ai logo generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 1,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 60.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=canva+ai+image+generator",
-      "google_url": "https://www.google.com/search?q=canva+ai+image+generator&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
-      "keyword": "ai logo generator free without watermark",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 57,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "ai logo generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 1,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 50.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+logo+generator+free+without+watermark",
-      "google_url": "https://www.google.com/search?q=ai+logo+generator+free+without+watermark&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
       "keyword": "shots ai photo and video maker",
       "quality_status": "RESEARCH_QUEUE",
       "noise_reason": null,
@@ -1653,32 +1537,6 @@
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+free+image+to+video+ai",
       "google_url": "https://www.google.com/search?q=best+free+image+to+video+ai&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
-      "keyword": "google ai image generation study",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 53,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "ai image"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 0,
-      "breakout_label": true,
-      "highest_rising_growth_pct": 12550.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=google+ai+image+generation+study",
-      "google_url": "https://www.google.com/search?q=google+ai+image+generation+study&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -2398,8 +2256,8 @@
         "https://zooop.ai/templates/dog-ai-video"
       ],
       "identity_ids": [
-        "its my life dog ai video",
-        "dog ai video"
+        "dog ai video",
+        "its my life dog ai video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=its+my+life+dog+ai+video",
       "google_url": "https://www.google.com/search?q=its+my+life+dog+ai+video&gl=us&hl=en",
@@ -2758,8 +2616,8 @@
         "https://zooop.ai/templates/christmas"
       ],
       "identity_ids": [
-        "christmas",
-        "dont you dare christmas ai video"
+        "dont you dare christmas ai video",
+        "christmas"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=dont+you+dare+christmas+ai+video",
       "google_url": "https://www.google.com/search?q=dont+you+dare+christmas+ai+video&gl=us&hl=en",
@@ -3028,8 +2886,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "best ai video maker 2026"
+        "best ai video maker 2026",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+maker+2026",
       "google_url": "https://www.google.com/search?q=best+ai+video+maker+2026&gl=us&hl=en",
@@ -3118,8 +2976,8 @@
         "https://zooop.ai/templates/halloween"
       ],
       "identity_ids": [
-        "ai tools halloween videos",
-        "halloween"
+        "halloween",
+        "ai tools halloween videos"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+tools+halloween+videos",
       "google_url": "https://www.google.com/search?q=ai+tools+halloween+videos&gl=us&hl=en",
@@ -3777,8 +3635,8 @@
         "https://zooop.ai/templates/christmas"
       ],
       "identity_ids": [
-        "christmas",
-        "personalized christmas video for kids"
+        "personalized christmas video for kids",
+        "christmas"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=personalized+christmas+video+for+kids",
       "google_url": "https://www.google.com/search?q=personalized+christmas+video+for+kids&gl=us&hl=en",
@@ -4513,8 +4371,8 @@
         "https://www.media.io/ai/explore/zone/winter-car-drift-ai-video"
       ],
       "identity_ids": [
-        "car drift ai video",
-        "winter car drift ai video"
+        "winter car drift ai video",
+        "car drift ai video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=winter+car+drift+ai+video",
       "google_url": "https://www.google.com/search?q=winter+car+drift+ai+video&gl=us&hl=en",
@@ -4576,6 +4434,36 @@
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=gobble+gobble+dance+ai+video",
       "google_url": "https://www.google.com/search?q=gobble+gobble+dance+ai+video&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "colors of broken heart ai template",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 52,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-28",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/colors-of-broken-heart-ai-template",
+        "https://zooop.ai/templates/video/colors-of-broken-heart-ai"
+      ],
+      "identity_ids": [
+        "colors of broken heart ai",
+        "colors of broken heart ai template"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=colors+of+broken+heart+ai+template",
+      "google_url": "https://www.google.com/search?q=colors+of+broken+heart+ai+template&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -5436,8 +5324,8 @@
         "https://dreamina.capcut.com/ai-video/editing-tools"
       ],
       "identity_ids": [
-        "ai video editing tools by edit",
-        "editing tools"
+        "editing tools",
+        "ai video editing tools by edit"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+video+editing+tools+by+edit",
       "google_url": "https://www.google.com/search?q=ai+video+editing+tools+by+edit&gl=us&hl=en",
@@ -8976,8 +8864,8 @@
         "https://dreamina.capcut.com/ai-video/video-localization-lip-sync-ai"
       ],
       "identity_ids": [
-        "video localization lip sync ai",
-        "lip sync"
+        "lip sync",
+        "video localization lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=video+localization+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=video+localization+lip+sync+ai&gl=us&hl=en",
@@ -9398,8 +9286,8 @@
         "https://dreamina.capcut.com/ai-video/wedding-invitation-video-maker"
       ],
       "identity_ids": [
-        "wedding invitation video maker",
-        "vertical wedding invitation video maker"
+        "vertical wedding invitation video maker",
+        "wedding invitation video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=vertical+wedding+invitation+video+maker",
       "google_url": "https://www.google.com/search?q=vertical+wedding+invitation+video+maker&gl=us&hl=en",
@@ -9624,8 +9512,8 @@
         "https://dreamina.capcut.com/ai-video/urdu-lyrics-template-video-edits"
       ],
       "identity_ids": [
-        "lyrics template",
-        "urdu lyrics template video edits"
+        "urdu lyrics template video edits",
+        "lyrics template"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=urdu+lyrics+template+video+edits",
       "google_url": "https://www.google.com/search?q=urdu+lyrics+template+video+edits&gl=us&hl=en",
@@ -11200,8 +11088,8 @@
         "https://dreamina.capcut.com/ai-video/tiktok-lip-sync-video-maker"
       ],
       "identity_ids": [
-        "tiktok lip sync video maker",
-        "lip sync"
+        "lip sync",
+        "tiktok lip sync video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=tiktok+lip+sync+video+maker",
       "google_url": "https://www.google.com/search?q=tiktok+lip+sync+video+maker&gl=us&hl=en",
@@ -13976,8 +13864,8 @@
         "https://dreamina.capcut.com/ai-video/video-ads"
       ],
       "identity_ids": [
-        "social media video ads",
-        "video ads"
+        "video ads",
+        "social media video ads"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=social+media+video+ads",
       "google_url": "https://www.google.com/search?q=social+media+video+ads&gl=us&hl=en",
@@ -18043,8 +17931,8 @@
         "https://dreamina.capcut.com/ai-video/reference-image-to-video-prompts"
       ],
       "identity_ids": [
-        "reference image to video prompts",
-        "image to video"
+        "image to video",
+        "reference image to video prompts"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=reference+image+to+video+prompts",
       "google_url": "https://www.google.com/search?q=reference+image+to+video+prompts&gl=us&hl=en",
@@ -23849,8 +23737,8 @@
         "https://dreamina.capcut.com/ai-video/modelsify-image-to-video"
       ],
       "identity_ids": [
-        "modelsify image to video",
-        "image to video"
+        "image to video",
+        "modelsify image to video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=modelsify+image+to+video",
       "google_url": "https://www.google.com/search?q=modelsify+image+to+video&gl=us&hl=en",
@@ -24383,8 +24271,8 @@
         "https://dreamina.capcut.com/ai-video/merge-3-videos-together"
       ],
       "identity_ids": [
-        "3 videos together",
-        "merge 3 videos together"
+        "merge 3 videos together",
+        "3 videos together"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=merge+3+videos+together",
       "google_url": "https://www.google.com/search?q=merge+3+videos+together&gl=us&hl=en",
@@ -26741,8 +26629,8 @@
         "https://dreamina.capcut.com/ai-video/kling-ai-image-to-video"
       ],
       "identity_ids": [
-        "kling ai image to video",
-        "image to video"
+        "image to video",
+        "kling ai image to video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=kling+ai+image+to+video",
       "google_url": "https://www.google.com/search?q=kling+ai+image+to+video&gl=us&hl=en",
@@ -26939,8 +26827,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "karaoke lip sync video maker",
-        "lip sync"
+        "lip sync",
+        "karaoke lip sync video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=karaoke+lip+sync+video+maker",
       "google_url": "https://www.google.com/search?q=karaoke+lip+sync+video+maker&gl=us&hl=en",
@@ -28585,8 +28473,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-cartoon-video-generator"
       ],
       "identity_ids": [
-        "cartoon video generator",
-        "image to cartoon video generator"
+        "image to cartoon video generator",
+        "cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=image+to+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=image+to+cartoon+video+generator&gl=us&hl=en",
@@ -31925,8 +31813,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video tools compared",
-        "image to video"
+        "image to video",
+        "free image to video tools compared"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+tools+compared",
       "google_url": "https://www.google.com/search?q=free+image+to+video+tools+compared&gl=us&hl=en",
@@ -31955,8 +31843,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video tools access",
-        "image to video"
+        "image to video",
+        "free image to video tools access"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+tools+access",
       "google_url": "https://www.google.com/search?q=free+image+to+video+tools+access&gl=us&hl=en",
@@ -31985,8 +31873,8 @@
         "https://dreamina.capcut.com/ai-video/free-cartoon-video-maker"
       ],
       "identity_ids": [
-        "cartoon video maker",
-        "free cartoon video maker"
+        "free cartoon video maker",
+        "cartoon video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+cartoon+video+maker",
       "google_url": "https://www.google.com/search?q=free+cartoon+video+maker&gl=us&hl=en",
@@ -32015,8 +31903,8 @@
         "https://dreamina.capcut.com/ai-video/free-cartoon-video-generator"
       ],
       "identity_ids": [
-        "cartoon video generator",
-        "free cartoon video generator"
+        "free cartoon video generator",
+        "cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=free+cartoon+video+generator&gl=us&hl=en",
@@ -32073,8 +31961,8 @@
         "https://dreamina.capcut.com/ai-video/free-ai-video-to-video-tools"
       ],
       "identity_ids": [
-        "ai video to video",
-        "free ai video to video tools"
+        "free ai video to video tools",
+        "ai video to video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+video+to+video+tools",
       "google_url": "https://www.google.com/search?q=free+ai+video+to+video+tools&gl=us&hl=en",
@@ -32243,8 +32131,8 @@
         "https://dreamina.capcut.com/ai-video/free-ai-video-ad-generator"
       ],
       "identity_ids": [
-        "ai video ad generator",
-        "free ai video ad generator"
+        "free ai video ad generator",
+        "ai video ad generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+video+ad+generator",
       "google_url": "https://www.google.com/search?q=free+ai+video+ad+generator&gl=us&hl=en",
@@ -32274,9 +32162,9 @@
         "https://dreamina.capcut.com/ai-video/free-ai-cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai cartoon video generator",
+        "free ai cartoon video generator",
         "cartoon video generator",
-        "free ai cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=free+ai+cartoon+video+generator&gl=us&hl=en",
@@ -32333,8 +32221,8 @@
         "https://dreamina.capcut.com/ai-video/free-ai-ad-video-generator"
       ],
       "identity_ids": [
-        "ai ad video generator",
-        "free ai ad video generator"
+        "free ai ad video generator",
+        "ai ad video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+ad+video+generator",
       "google_url": "https://www.google.com/search?q=free+ai+ad+video+generator&gl=us&hl=en",
@@ -32363,8 +32251,8 @@
         "https://dreamina.capcut.com/ai-video/free-advertising-video-maker"
       ],
       "identity_ids": [
-        "advertising video maker",
-        "free advertising video maker"
+        "free advertising video maker",
+        "advertising video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+advertising+video+maker",
       "google_url": "https://www.google.com/search?q=free+advertising+video+maker&gl=us&hl=en",
@@ -33653,8 +33541,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "faceless video lip sync ai",
-        "lip sync"
+        "lip sync",
+        "faceless video lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=faceless+video+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=faceless+video+lip+sync+ai&gl=us&hl=en",
@@ -35537,8 +35425,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-video-production"
       ],
       "identity_ids": [
-        "digital marketing video production",
-        "marketing video production"
+        "marketing video production",
+        "digital marketing video production"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=digital+marketing+video+production",
       "google_url": "https://www.google.com/search?q=digital+marketing+video+production&gl=us&hl=en",
@@ -36889,8 +36777,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "concert video lip sync ai",
-        "lip sync"
+        "lip sync",
+        "concert video lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=concert+video+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=concert+video+lip+sync+ai&gl=us&hl=en",
@@ -37003,8 +36891,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "comfyui image to video workflow",
-        "image to video"
+        "image to video",
+        "comfyui image to video workflow"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=comfyui+image+to+video+workflow",
       "google_url": "https://www.google.com/search?q=comfyui+image+to+video+workflow&gl=us&hl=en",
@@ -37201,8 +37089,8 @@
         "https://dreamina.capcut.com/ai-video/clothing-advertising-video-maker"
       ],
       "identity_ids": [
-        "advertising video maker",
-        "clothing advertising video maker"
+        "clothing advertising video maker",
+        "advertising video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=clothing+advertising+video+maker",
       "google_url": "https://www.google.com/search?q=clothing+advertising+video+maker&gl=us&hl=en",
@@ -38411,8 +38299,8 @@
         "https://dreamina.capcut.com/ai-video/monster-slayer-ai-video-effect"
       ],
       "identity_ids": [
-        "casual monster slayer ai video effect",
-        "monster slayer ai video effect"
+        "monster slayer ai video effect",
+        "casual monster slayer ai video effect"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=casual+monster+slayer+ai+video+effect",
       "google_url": "https://www.google.com/search?q=casual+monster+slayer+ai+video+effect&gl=us&hl=en",
@@ -39525,8 +39413,8 @@
         "https://dreamina.capcut.com/ai-video/slow-motion-template"
       ],
       "identity_ids": [
-        "slow motion template",
-        "capcut slow motion template neon effect"
+        "capcut slow motion template neon effect",
+        "slow motion template"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=capcut+slow+motion+template+neon+effect",
       "google_url": "https://www.google.com/search?q=capcut+slow+motion+template+neon+effect&gl=us&hl=en",
@@ -40371,8 +40259,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-video-production"
       ],
       "identity_ids": [
-        "brand marketing video production",
-        "marketing video production"
+        "marketing video production",
+        "brand marketing video production"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=brand+marketing+video+production",
       "google_url": "https://www.google.com/search?q=brand+marketing+video+production&gl=us&hl=en",
@@ -41505,10 +41393,10 @@
         "https://dreamina.capcut.com/ai-video/free-ai-cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai cartoon video generator",
-        "cartoon video generator",
         "free ai cartoon video generator",
-        "best free ai cartoon video generator"
+        "best free ai cartoon video generator",
+        "cartoon video generator",
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+free+ai+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=best+free+ai+cartoon+video+generator&gl=us&hl=en",
@@ -41817,8 +41705,8 @@
         "https://dreamina.capcut.com/ai-video/best-ai-short-film-generator"
       ],
       "identity_ids": [
-        "ai short film generator",
-        "best ai short film generator"
+        "best ai short film generator",
+        "ai short film generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+short+film+generator",
       "google_url": "https://www.google.com/search?q=best+ai+short+film+generator&gl=us&hl=en",
@@ -41847,8 +41735,8 @@
         "https://dreamina.capcut.com/ai-video/best-ai-reels-video-generator"
       ],
       "identity_ids": [
-        "ai reels video generator",
-        "best ai reels video generator"
+        "best ai reels video generator",
+        "ai reels video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+reels+video+generator",
       "google_url": "https://www.google.com/search?q=best+ai+reels+video+generator&gl=us&hl=en",
@@ -41990,9 +41878,9 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai cartoon video generator",
+        "best ai cartoon video generator",
         "cartoon video generator",
-        "best ai cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=best+ai+cartoon+video+generator&gl=us&hl=en",
@@ -42581,8 +42469,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "band lip sync video ai",
-        "lip sync"
+        "lip sync",
+        "band lip sync video ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=band+lip+sync+video+ai",
       "google_url": "https://www.google.com/search?q=band+lip+sync+video+ai&gl=us&hl=en",
@@ -43703,8 +43591,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-videos-for-business"
       ],
       "identity_ids": [
-        "animated marketing videos for business",
-        "marketing videos for business"
+        "marketing videos for business",
+        "animated marketing videos for business"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=animated+marketing+videos+for+business",
       "google_url": "https://www.google.com/search?q=animated+marketing+videos+for+business&gl=us&hl=en",
@@ -44527,8 +44415,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "ai video translation with lip sync",
-        "lip sync"
+        "lip sync",
+        "ai video translation with lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+video+translation+with+lip+sync",
       "google_url": "https://www.google.com/search?q=ai+video+translation+with+lip+sync&gl=us&hl=en",
@@ -45743,8 +45631,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "ai video generator image to video",
-        "image to video"
+        "image to video",
+        "ai video generator image to video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+video+generator+image+to+video",
       "google_url": "https://www.google.com/search?q=ai+video+generator+image+to+video&gl=us&hl=en",
@@ -46649,8 +46537,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-video-production"
       ],
       "identity_ids": [
-        "ai tools for marketing video production",
-        "marketing video production"
+        "marketing video production",
+        "ai tools for marketing video production"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+tools+for+marketing+video+production",
       "google_url": "https://www.google.com/search?q=ai+tools+for+marketing+video+production&gl=us&hl=en",
@@ -46707,8 +46595,8 @@
         "https://dreamina.capcut.com/ai-video/product-video-maker"
       ],
       "identity_ids": [
-        "ai temu product video maker",
-        "product video maker"
+        "product video maker",
+        "ai temu product video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+temu+product+video+maker",
       "google_url": "https://www.google.com/search?q=ai+temu+product+video+maker&gl=us&hl=en",
@@ -48305,8 +48193,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-video-maker"
       ],
       "identity_ids": [
-        "ai marketing video maker",
-        "marketing video maker"
+        "marketing video maker",
+        "ai marketing video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+marketing+video+maker",
       "google_url": "https://www.google.com/search?q=ai+marketing+video+maker&gl=us&hl=en",
@@ -48783,8 +48671,8 @@
         "https://dreamina.capcut.com/ai-video/graduation-video"
       ],
       "identity_ids": [
-        "ai graduation video maker 2026",
-        "graduation video"
+        "graduation video",
+        "ai graduation video maker 2026"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+graduation+video+maker+2026",
       "google_url": "https://www.google.com/search?q=ai+graduation+video+maker+2026&gl=us&hl=en",
@@ -50137,10 +50025,10 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator-from-text"
       ],
       "identity_ids": [
-        "ai cartoon video generator from text",
-        "ai cartoon video generator",
         "cartoon video generator from text",
-        "cartoon video generator"
+        "cartoon video generator",
+        "ai cartoon video generator from text",
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+cartoon+video+generator+from+text",
       "google_url": "https://www.google.com/search?q=ai+cartoon+video+generator+from+text&gl=us&hl=en",
@@ -50170,9 +50058,9 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
+        "cartoon video generator",
         "ai cartoon video generator from script",
-        "ai cartoon video generator",
-        "cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+cartoon+video+generator+from+script",
       "google_url": "https://www.google.com/search?q=ai+cartoon+video+generator+from+script&gl=us&hl=en",
@@ -50203,10 +50091,10 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
+        "cartoon video generator",
         "ai cartoon video generator free online",
         "ai cartoon video generator free",
-        "ai cartoon video generator",
-        "cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+cartoon+video+generator+free+online",
       "google_url": "https://www.google.com/search?q=ai+cartoon+video+generator+free+online&gl=us&hl=en",
@@ -50236,9 +50124,9 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
+        "cartoon video generator",
         "ai cartoon video generator free",
-        "ai cartoon video generator",
-        "cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+cartoon+video+generator+free",
       "google_url": "https://www.google.com/search?q=ai+cartoon+video+generator+free&gl=us&hl=en",
@@ -50411,8 +50299,8 @@
         "https://dreamina.capcut.com/ai-video/bullet-time"
       ],
       "identity_ids": [
-        "ai bullet time effect",
-        "bullet time"
+        "bullet time",
+        "ai bullet time effect"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+bullet+time+effect",
       "google_url": "https://www.google.com/search?q=ai+bullet+time+effect&gl=us&hl=en",
@@ -51059,8 +50947,8 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai animation cartoon video generator",
-        "cartoon video generator"
+        "cartoon video generator",
+        "ai animation cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+animation+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=ai+animation+cartoon+video+generator&gl=us&hl=en",
@@ -51089,8 +50977,8 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai animated cartoon video generator",
-        "cartoon video generator"
+        "cartoon video generator",
+        "ai animated cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+animated+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=ai+animated+cartoon+video+generator&gl=us&hl=en",
@@ -51316,8 +51204,8 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "ai 3d cartoon video generator",
         "cartoon video generator",
+        "ai 3d cartoon video generator",
         "3d cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+3d+cartoon+video+generator",
@@ -52475,8 +52363,8 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "cartoon video generator",
-        "3d cartoon video generator"
+        "3d cartoon video generator",
+        "cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=3d+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=3d+cartoon+video+generator&gl=us&hl=en",
@@ -52703,8 +52591,8 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
-        "cartoon video generator",
-        "2d cartoon video generator"
+        "2d cartoon video generator",
+        "cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=2d+cartoon+video+generator",
       "google_url": "https://www.google.com/search?q=2d+cartoon+video+generator&gl=us&hl=en",
@@ -55639,8 +55527,8 @@
         "https://dreamina.capcut.com/ai-video/kite-flying-video"
       ],
       "identity_ids": [
-        "flying video",
-        "kite flying video"
+        "kite flying video",
+        "flying video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=kite+flying+video",
       "google_url": "https://www.google.com/search?q=kite+flying+video&gl=us&hl=en",
@@ -56701,9 +56589,11 @@
       "trends_window": "now 7-d",
       "source_count": 1,
       "source_urls": [
+        "https://www.capcut.com/explore/new-trending-template",
         "https://www.capcut.com/explore/telugu-new-trending-template"
       ],
       "identity_ids": [
+        "new trending template",
         "telugu new trending template"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=telugu+new+trending+template",
@@ -56981,9 +56871,11 @@
       "trends_window": "now 7-d",
       "source_count": 1,
       "source_urls": [
+        "https://www.capcut.com/explore/new-trending-template",
         "https://www.capcut.com/explore/new-trending-template-song"
       ],
       "identity_ids": [
+        "new trending template",
         "new trending template song"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=new+trending+template+song",
@@ -57321,8 +57213,8 @@
         "https://dreamina.capcut.com/ai-video/spotlight-video"
       ],
       "identity_ids": [
-        "spotlight video",
-        "employee spotlight video"
+        "employee spotlight video",
+        "spotlight video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=employee+spotlight+video",
       "google_url": "https://www.google.com/search?q=employee+spotlight+video&gl=us&hl=en",
@@ -57459,10 +57351,12 @@
       "trends_window": "now 7-d",
       "source_count": 1,
       "source_urls": [
-        "https://www.capcut.com/explore/boys-new-trending-template-2026"
+        "https://www.capcut.com/explore/boys-new-trending-template-2026",
+        "https://www.capcut.com/explore/new-trending-template"
       ],
       "identity_ids": [
-        "boys new trending template 2026"
+        "boys new trending template 2026",
+        "new trending template"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=boys+new+trending+template+2026",
       "google_url": "https://www.google.com/search?q=boys+new+trending+template+2026&gl=us&hl=en",
@@ -59992,34 +59886,6 @@
       "decision": "NOT_BUILD_APPROVED"
     },
     {
-      "keyword": "colors of broken heart ai template",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 47,
-      "origin": "MONITORED_NAME",
-      "first_observed_at": "2026-11-28",
-      "parents": [],
-      "rising_evidence": 0,
-      "top_evidence": 0,
-      "breakout_label": false,
-      "highest_rising_growth_pct": null,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 1,
-      "source_urls": [
-        "https://www.makeviral.ai/templates/colors-of-broken-heart-ai-template"
-      ],
-      "identity_ids": [
-        "colors of broken heart ai template"
-      ],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=colors+of+broken+heart+ai+template",
-      "google_url": "https://www.google.com/search?q=colors+of+broken+heart+ai+template&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
       "keyword": "child playing video",
       "quality_status": "RESEARCH_QUEUE",
       "noise_reason": null,
@@ -60070,6 +59936,202 @@
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=bad+blood+template",
       "google_url": "https://www.google.com/search?q=bad+blood+template&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "temperature dance ai trend",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/temperature-dance-ai-trend"
+      ],
+      "identity_ids": [
+        "temperature dance ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=temperature+dance+ai+trend",
+      "google_url": "https://www.google.com/search?q=temperature+dance+ai+trend&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "new trending template",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.capcut.com/explore/new-trending-template"
+      ],
+      "identity_ids": [
+        "new trending template"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=new+trending+template",
+      "google_url": "https://www.google.com/search?q=new+trending+template&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "loving every minute ai dance",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/loving-every-minute-ai-dance"
+      ],
+      "identity_ids": [
+        "loving every minute ai dance"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=loving+every+minute+ai+dance",
+      "google_url": "https://www.google.com/search?q=loving+every+minute+ai+dance&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "joker stairs dance ai trend",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/joker-stairs-dance-ai-trend"
+      ],
+      "identity_ids": [
+        "joker stairs dance ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=joker+stairs+dance+ai+trend",
+      "google_url": "https://www.google.com/search?q=joker+stairs+dance+ai+trend&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "gta for girls ai video",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://zooop.ai/blog/gta-for-girls-ai-video"
+      ],
+      "identity_ids": [
+        "gta for girls ai video"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=gta+for+girls+ai+video",
+      "google_url": "https://www.google.com/search?q=gta+for+girls+ai+video&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "fully chop takis ai video",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.media.io/ai/explore/zone/fully-chop-takis-ai-video"
+      ],
+      "identity_ids": [
+        "fully chop takis ai video"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=fully+chop+takis+ai+video",
+      "google_url": "https://www.google.com/search?q=fully+chop+takis+ai+video&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "eye on you jquellin ai video",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 47,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.media.io/ai/explore/zone/eye-on-you-jquellin-ai-video"
+      ],
+      "identity_ids": [
+        "eye on you jquellin ai video"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=eye+on+you+jquellin+ai+video",
+      "google_url": "https://www.google.com/search?q=eye+on+you+jquellin+ai+video&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -60608,9 +60670,9 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
+        "best ai video maker for digital marketing",
         "ai video maker",
-        "the best ai video maker for digital marketing",
-        "best ai video maker for digital marketing"
+        "the best ai video maker for digital marketing"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=the+best+ai+video+maker+for+digital+marketing",
       "google_url": "https://www.google.com/search?q=the+best+ai+video+maker+for+digital+marketing&gl=us&hl=en",
@@ -60639,8 +60701,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "reliable ai video maker for consistent creation"
+        "reliable ai video maker for consistent creation",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=reliable+ai+video+maker+for+consistent+creation",
       "google_url": "https://www.google.com/search?q=reliable+ai+video+maker+for+consistent+creation&gl=us&hl=en",
@@ -60699,8 +60761,8 @@
         "https://www.media.io/ai/explore/zone/welcome-2027-ai-video"
       ],
       "identity_ids": [
-        "welcome 2027 ai video",
-        "goodbye 2026 welcome 2027 ai video generator"
+        "goodbye 2026 welcome 2027 ai video generator",
+        "welcome 2027 ai video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=goodbye+2026+welcome+2027+ai+video+generator",
       "google_url": "https://www.google.com/search?q=goodbye+2026+welcome+2027+ai+video+generator&gl=us&hl=en",
@@ -60730,9 +60792,9 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
+        "dreamina best ai video maker for content creators",
         "ai video maker",
-        "ai video maker for content creators",
-        "dreamina best ai video maker for content creators"
+        "ai video maker for content creators"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=dreamina+best+ai+video+maker+for+content+creators",
       "google_url": "https://www.google.com/search?q=dreamina+best+ai+video+maker+for+content+creators&gl=us&hl=en",
@@ -60761,8 +60823,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "choosing an ai video maker for promos and launches"
+        "choosing an ai video maker for promos and launches",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=choosing+an+ai+video+maker+for+promos+and+launches",
       "google_url": "https://www.google.com/search?q=choosing+an+ai+video+maker+for+promos+and+launches&gl=us&hl=en",
@@ -60791,8 +60853,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "best free ai video maker tools 2026"
+        "best free ai video maker tools 2026",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+free+ai+video+maker+tools+2026",
       "google_url": "https://www.google.com/search?q=best+free+ai+video+maker+tools+2026&gl=us&hl=en",
@@ -60821,8 +60883,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "best ai video maker for digital marketing"
+        "best ai video maker for digital marketing",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+maker+for+digital+marketing",
       "google_url": "https://www.google.com/search?q=best+ai+video+maker+for+digital+marketing&gl=us&hl=en",
@@ -60911,8 +60973,8 @@
         "https://www.media.io/ai/explore/zone/you-never-let-her-pay-ai-video"
       ],
       "identity_ids": [
-        "you never let her pay ai video",
-        "never let her pay ai"
+        "never let her pay ai",
+        "you never let her pay ai video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=you+never+let+her+pay+ai+video",
       "google_url": "https://www.google.com/search?q=you+never+let+her+pay+ai+video&gl=us&hl=en",
@@ -61968,8 +62030,8 @@
         "https://dreamina.capcut.com/ai-video/yoga-motion-transfer-ai"
       ],
       "identity_ids": [
-        "yoga motion transfer ai",
-        "motion transfer"
+        "motion transfer",
+        "yoga motion transfer ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=yoga+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=yoga+motion+transfer+ai&gl=us&hl=en",
@@ -62142,8 +62204,8 @@
         "https://dreamina.capcut.com/ai-video/vtuber-lip-sync-ai"
       ],
       "identity_ids": [
-        "vtuber lip sync ai",
-        "lip sync"
+        "lip sync",
+        "vtuber lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=vtuber+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=vtuber+lip+sync+ai&gl=us&hl=en",
@@ -62342,8 +62404,8 @@
         "https://dreamina.capcut.com/ai-video/talking-head-lip-sync-ai"
       ],
       "identity_ids": [
-        "talking head lip sync ai",
-        "lip sync"
+        "lip sync",
+        "talking head lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=talking+head+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=talking+head+lip+sync+ai&gl=us&hl=en",
@@ -62630,8 +62692,8 @@
         "https://dreamina.capcut.com/ai-video/singer-lip-sync-ai"
       ],
       "identity_ids": [
-        "singer lip sync ai",
-        "lip sync"
+        "lip sync",
+        "singer lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=singer+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=singer+lip+sync+ai&gl=us&hl=en",
@@ -62888,8 +62950,8 @@
         "https://dreamina.capcut.com/ai-video/rap-lip-sync-ai"
       ],
       "identity_ids": [
-        "rap lip sync ai",
-        "lip sync"
+        "lip sync",
+        "rap lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=rap+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=rap+lip+sync+ai&gl=us&hl=en",
@@ -63180,8 +63242,8 @@
         "https://dreamina.capcut.com/ai-video/photo-motion-transfer-ai"
       ],
       "identity_ids": [
-        "motion transfer",
-        "photo motion transfer ai"
+        "photo motion transfer ai",
+        "motion transfer"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=photo+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=photo+motion+transfer+ai&gl=us&hl=en",
@@ -63672,8 +63734,8 @@
         "https://dreamina.capcut.com/ai-video/multi-character-lip-sync-ai"
       ],
       "identity_ids": [
-        "multi character lip sync ai",
-        "lip sync"
+        "lip sync",
+        "multi character lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=multi+character+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=multi+character+lip+sync+ai&gl=us&hl=en",
@@ -63730,8 +63792,8 @@
         "https://dreamina.capcut.com/ai-video/movie-dubbing-lip-sync-ai"
       ],
       "identity_ids": [
-        "movie dubbing lip sync ai",
-        "lip sync"
+        "lip sync",
+        "movie dubbing lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=movie+dubbing+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=movie+dubbing+lip+sync+ai&gl=us&hl=en",
@@ -64102,8 +64164,8 @@
         "https://dreamina.capcut.com/ai-video/motion-control"
       ],
       "identity_ids": [
-        "local motion control ai",
-        "motion control"
+        "motion control",
+        "local motion control ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=local+motion+control+ai",
       "google_url": "https://www.google.com/search?q=local+motion+control+ai&gl=us&hl=en",
@@ -64592,8 +64654,8 @@
         "https://dreamina.capcut.com/ai-video/whiteboard-animation-maker"
       ],
       "identity_ids": [
-        "golpo ai whiteboard animation maker",
-        "whiteboard animation maker"
+        "whiteboard animation maker",
+        "golpo ai whiteboard animation maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=golpo+ai+whiteboard+animation+maker",
       "google_url": "https://www.google.com/search?q=golpo+ai+whiteboard+animation+maker&gl=us&hl=en",
@@ -64906,8 +64968,8 @@
         "https://dreamina.capcut.com/ai-video/motion-transfer"
       ],
       "identity_ids": [
-        "football motion transfer ai",
-        "motion transfer"
+        "motion transfer",
+        "football motion transfer ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=football+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=football+motion+transfer+ai&gl=us&hl=en",
@@ -65422,8 +65484,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "digital human lip sync",
-        "lip sync"
+        "lip sync",
+        "digital human lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=digital+human+lip+sync",
       "google_url": "https://www.google.com/search?q=digital+human+lip+sync&gl=us&hl=en",
@@ -65480,8 +65542,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "comic character lip sync ai",
-        "lip sync"
+        "lip sync",
+        "comic character lip sync ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=comic+character+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=comic+character+lip+sync+ai&gl=us&hl=en",
@@ -65820,8 +65882,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "celebrity meme lip sync",
-        "lip sync"
+        "lip sync",
+        "celebrity meme lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=celebrity+meme+lip+sync",
       "google_url": "https://www.google.com/search?q=celebrity+meme+lip+sync&gl=us&hl=en",
@@ -65878,8 +65940,8 @@
         "https://dreamina.capcut.com/ai-video/motion-transfer"
       ],
       "identity_ids": [
-        "cartoon motion transfer ai",
-        "motion transfer"
+        "motion transfer",
+        "cartoon motion transfer ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=cartoon+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=cartoon+motion+transfer+ai&gl=us&hl=en",
@@ -65908,8 +65970,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "cartoon character lip sync",
-        "lip sync"
+        "lip sync",
+        "cartoon character lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=cartoon+character+lip+sync",
       "google_url": "https://www.google.com/search?q=cartoon+character+lip+sync&gl=us&hl=en",
@@ -66024,8 +66086,8 @@
         "https://dreamina.capcut.com/ai-video/motion-transfer"
       ],
       "identity_ids": [
-        "body motion transfer ai",
-        "motion transfer"
+        "motion transfer",
+        "body motion transfer ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=body+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=body+motion+transfer+ai&gl=us&hl=en",
@@ -66482,8 +66544,8 @@
         "https://dreamina.capcut.com/ai-video/motion-transfer"
       ],
       "identity_ids": [
-        "anime motion transfer ai",
-        "motion transfer"
+        "motion transfer",
+        "anime motion transfer ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=anime+motion+transfer+ai",
       "google_url": "https://www.google.com/search?q=anime+motion+transfer+ai&gl=us&hl=en",
@@ -67044,8 +67106,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "ai presenter lip sync",
-        "lip sync"
+        "lip sync",
+        "ai presenter lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+presenter+lip+sync",
       "google_url": "https://www.google.com/search?q=ai+presenter+lip+sync&gl=us&hl=en",
@@ -67382,8 +67444,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "ai dubbing lip sync",
-        "lip sync"
+        "lip sync",
+        "ai dubbing lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+dubbing+lip+sync",
       "google_url": "https://www.google.com/search?q=ai+dubbing+lip+sync&gl=us&hl=en",
@@ -67582,8 +67644,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "lip sync",
-        "advertisement lip sync ai"
+        "advertisement lip sync ai",
+        "lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=advertisement+lip+sync+ai",
       "google_url": "https://www.google.com/search?q=advertisement+lip+sync+ai&gl=us&hl=en",
@@ -68919,6 +68981,62 @@
       "decision": "NOT_BUILD_APPROVED"
     },
     {
+      "keyword": "two shots of vodka meme ai",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 38,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/two-shots-of-vodka-meme-ai"
+      ],
+      "identity_ids": [
+        "two shots of vodka meme ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=two+shots+of+vodka+meme+ai",
+      "google_url": "https://www.google.com/search?q=two+shots+of+vodka+meme+ai&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "bassa sababa animation ai trend",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 38,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/bassa-sababa-animation-ai-trend"
+      ],
+      "identity_ids": [
+        "bassa sababa animation ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=bassa+sababa+animation+ai+trend",
+      "google_url": "https://www.google.com/search?q=bassa+sababa+animation+ai+trend&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
       "keyword": "video ai generator",
       "quality_status": "RESEARCH_QUEUE",
       "noise_reason": null,
@@ -69099,6 +69217,44 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+generator",
       "google_url": "https://www.google.com/search?q=best+ai+video+generator&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "free ai video generator",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 38,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-12T16:17:11+00:00",
+      "parents": [
+        "ai dance",
+        "ai image to video",
+        "ai logo generator",
+        "ai video maker",
+        "ai video maker free",
+        "ai voice generator",
+        "best image to video ai",
+        "free ai image to video",
+        "free image to video generator",
+        "image to video ai free",
+        "image to video ai generator",
+        "image to video generator",
+        "video generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 13,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+video+generator",
+      "google_url": "https://www.google.com/search?q=free+ai+video+generator&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -69506,32 +69662,6 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=image+to+image+ai+generator",
       "google_url": "https://www.google.com/search?q=image+to+image+ai+generator&gl=us&hl=en",
-      "serp_status": "NOT_CONFIGURED",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "NOT_BUILD_APPROVED"
-    },
-    {
-      "keyword": "how to get rid of ai overview meme image",
-      "quality_status": "RESEARCH_QUEUE",
-      "noise_reason": null,
-      "score": 37,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "ai image"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 0,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 1500.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+get+rid+of+ai+overview+meme+image",
-      "google_url": "https://www.google.com/search?q=how+to+get+rid+of+ai+overview+meme+image&gl=us&hl=en",
       "serp_status": "NOT_CONFIGURED",
       "serp_checked_at": null,
       "serp": {},
@@ -70399,8 +70529,8 @@
         "https://dreamina.capcut.com/ai-video/small-team-low-cost-ai-video-workflow"
       ],
       "identity_ids": [
-        "ai video workflow",
-        "small team low cost ai video workflow"
+        "small team low cost ai video workflow",
+        "ai video workflow"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=small+team+low+cost+ai+video+workflow",
       "google_url": "https://www.google.com/search?q=small+team+low+cost+ai+video+workflow&gl=us&hl=en",
@@ -70907,8 +71037,8 @@
         "https://dreamina.capcut.com/ai-video/marketing-campaign-ai-video-workflow-stack-2026"
       ],
       "identity_ids": [
-        "ai video workflow",
-        "marketing campaign ai video workflow stack 2026"
+        "marketing campaign ai video workflow stack 2026",
+        "ai video workflow"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=marketing+campaign+ai+video+workflow+stack+2026",
       "google_url": "https://www.google.com/search?q=marketing+campaign+ai+video+workflow+stack+2026&gl=us&hl=en",
@@ -71134,9 +71264,9 @@
         "https://dreamina.capcut.com/ai-video/instagram-reels-ai-video-workflow-guide-2026"
       ],
       "identity_ids": [
+        "instagram reels ai video workflow guide 2026",
         "ai video workflow guide",
-        "ai video workflow",
-        "instagram reels ai video workflow guide 2026"
+        "ai video workflow"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=instagram+reels+ai+video+workflow+guide+2026",
       "google_url": "https://www.google.com/search?q=instagram+reels+ai+video+workflow+guide+2026&gl=us&hl=en",
@@ -71249,8 +71379,8 @@
         "https://dreamina.capcut.com/ai-video/make-cartoon-videos"
       ],
       "identity_ids": [
-        "make cartoon videos",
-        "how to use ai to make cartoon videos"
+        "how to use ai to make cartoon videos",
+        "make cartoon videos"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+use+ai+to+make+cartoon+videos",
       "google_url": "https://www.google.com/search?q=how+to+use+ai+to+make+cartoon+videos&gl=us&hl=en",
@@ -71850,9 +71980,9 @@
         "https://dreamina.capcut.com/ai-video/video-ads"
       ],
       "identity_ids": [
-        "video ads",
+        "linkedin video",
         "how to create professional linkedin video ads with ai",
-        "linkedin video"
+        "video ads"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+create+professional+linkedin+video+ads+with+ai",
       "google_url": "https://www.google.com/search?q=how+to+create+professional+linkedin+video+ads+with+ai&gl=us&hl=en",
@@ -72109,8 +72239,8 @@
         "https://dreamina.capcut.com/ai-video/video-ads"
       ],
       "identity_ids": [
-        "video ads",
-        "how digital marketers create ai video ads"
+        "how digital marketers create ai video ads",
+        "video ads"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+digital+marketers+create+ai+video+ads",
       "google_url": "https://www.google.com/search?q=how+digital+marketers+create+ai+video+ads&gl=us&hl=en",
@@ -72195,8 +72325,8 @@
         "https://dreamina.capcut.com/ai-video/how-business-teams-create-ai-marketing-videos"
       ],
       "identity_ids": [
-        "ai marketing videos",
-        "how business teams create ai marketing videos"
+        "how business teams create ai marketing videos",
+        "ai marketing videos"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+business+teams+create+ai+marketing+videos",
       "google_url": "https://www.google.com/search?q=how+business+teams+create+ai+marketing+videos&gl=us&hl=en",
@@ -72253,8 +72383,8 @@
         "https://dreamina.capcut.com/ai-video/guide-to-ai-video-generator-for-business-use"
       ],
       "identity_ids": [
-        "ai video generator for business use",
-        "guide to ai video generator for business use"
+        "guide to ai video generator for business use",
+        "ai video generator for business use"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=guide+to+ai+video+generator+for+business+use",
       "google_url": "https://www.google.com/search?q=guide+to+ai+video+generator+for+business+use&gl=us&hl=en",
@@ -72479,8 +72609,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video tools photo motion guide",
-        "image to video"
+        "image to video",
+        "free image to video tools photo motion guide"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+tools+photo+motion+guide",
       "google_url": "https://www.google.com/search?q=free+image+to+video+tools+photo+motion+guide&gl=us&hl=en",
@@ -72509,8 +72639,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video generator credits faq",
-        "image to video"
+        "image to video",
+        "free image to video generator credits faq"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+generator+credits+faq",
       "google_url": "https://www.google.com/search?q=free+image+to+video+generator+credits+faq&gl=us&hl=en",
@@ -72539,8 +72669,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video generator by job 2026",
-        "image to video"
+        "image to video",
+        "free image to video generator by job 2026"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+generator+by+job+2026",
       "google_url": "https://www.google.com/search?q=free+image+to+video+generator+by+job+2026&gl=us&hl=en",
@@ -72569,8 +72699,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video access credit limits",
-        "image to video"
+        "image to video",
+        "free image to video access credit limits"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+access+credit+limits",
       "google_url": "https://www.google.com/search?q=free+image+to+video+access+credit+limits&gl=us&hl=en",
@@ -72683,8 +72813,8 @@
         "https://dreamina.capcut.com/ai-video/free-ai-video-character-replacement-tools-budget"
       ],
       "identity_ids": [
-        "ai video character replacement tools",
-        "free ai video character replacement tools budget"
+        "free ai video character replacement tools budget",
+        "ai video character replacement tools"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+video+character+replacement+tools+budget",
       "google_url": "https://www.google.com/search?q=free+ai+video+character+replacement+tools+budget&gl=us&hl=en",
@@ -72741,8 +72871,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free ai image to video tools compared",
-        "image to video"
+        "image to video",
+        "free ai image to video tools compared"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+image+to+video+tools+compared",
       "google_url": "https://www.google.com/search?q=free+ai+image+to+video+tools+compared&gl=us&hl=en",
@@ -73023,8 +73153,8 @@
         "https://dreamina.capcut.com/ai-video/realistic-video-with-your-crush-gf"
       ],
       "identity_ids": [
-        "create realistic video with your crush gf",
-        "realistic video with your crush gf"
+        "realistic video with your crush gf",
+        "create realistic video with your crush gf"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=create+realistic+video+with+your+crush+gf",
       "google_url": "https://www.google.com/search?q=create+realistic+video+with+your+crush+gf&gl=us&hl=en",
@@ -73463,8 +73593,8 @@
         "https://dreamina.capcut.com/ai-video/best-free-ai-video-ad-maker-tools"
       ],
       "identity_ids": [
-        "ai video ad maker",
-        "best free ai video ad maker tools"
+        "best free ai video ad maker tools",
+        "ai video ad maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+free+ai+video+ad+maker+tools",
       "google_url": "https://www.google.com/search?q=best+free+ai+video+ad+maker+tools&gl=us&hl=en",
@@ -73493,8 +73623,8 @@
         "https://dreamina.capcut.com/ai-video/video-ads"
       ],
       "identity_ids": [
-        "video ads",
-        "best free ai tools for video ads"
+        "best free ai tools for video ads",
+        "video ads"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+free+ai+tools+for+video+ads",
       "google_url": "https://www.google.com/search?q=best+free+ai+tools+for+video+ads&gl=us&hl=en",
@@ -73917,8 +74047,8 @@
         "https://dreamina.capcut.com/ai-video/best-ai-video-generators-for-tiktok-clips"
       ],
       "identity_ids": [
-        "ai video generators for tiktok clips",
-        "best ai video generators for tiktok clips"
+        "best ai video generators for tiktok clips",
+        "ai video generators for tiktok clips"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+generators+for+tiktok+clips",
       "google_url": "https://www.google.com/search?q=best+ai+video+generators+for+tiktok+clips&gl=us&hl=en",
@@ -74171,8 +74301,8 @@
         "https://dreamina.capcut.com/ai-video/best-ai-video-generator-for-tiktok-and-instagram"
       ],
       "identity_ids": [
-        "ai video generator for tiktok and instagram",
-        "best ai video generator for tiktok and instagram"
+        "best ai video generator for tiktok and instagram",
+        "ai video generator for tiktok and instagram"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+generator+for+tiktok+and+instagram",
       "google_url": "https://www.google.com/search?q=best+ai+video+generator+for+tiktok+and+instagram&gl=us&hl=en",
@@ -75051,8 +75181,8 @@
         "https://dreamina.capcut.com/ai-video/lip-sync"
       ],
       "identity_ids": [
-        "ai lip sync tools for singing and music videos",
-        "lip sync"
+        "lip sync",
+        "ai lip sync tools for singing and music videos"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+lip+sync+tools+for+singing+and+music+videos",
       "google_url": "https://www.google.com/search?q=ai+lip+sync+tools+for+singing+and+music+videos&gl=us&hl=en",
@@ -75081,8 +75211,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "ai image to video tools official guide",
-        "image to video"
+        "image to video",
+        "ai image to video tools official guide"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+image+to+video+tools+official+guide",
       "google_url": "https://www.google.com/search?q=ai+image+to+video+tools+official+guide&gl=us&hl=en",
@@ -75111,8 +75241,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "ai image to video prompts for tiktok",
-        "image to video"
+        "image to video",
+        "ai image to video prompts for tiktok"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+image+to+video+prompts+for+tiktok",
       "google_url": "https://www.google.com/search?q=ai+image+to+video+prompts+for+tiktok&gl=us&hl=en",
@@ -75171,10 +75301,10 @@
         "https://dreamina.capcut.com/ai-video/cartoon-video-generator"
       ],
       "identity_ids": [
+        "cartoon video generator",
         "ai cartoon video generator free without watermark",
         "ai cartoon video generator free",
-        "ai cartoon video generator",
-        "cartoon video generator"
+        "ai cartoon video generator"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+cartoon+video+generator+free+without+watermark",
       "google_url": "https://www.google.com/search?q=ai+cartoon+video+generator+free+without+watermark&gl=us&hl=en",
@@ -75457,8 +75587,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free image to video tools by workflow",
-        "image to video"
+        "image to video",
+        "free image to video tools by workflow"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+image+to+video+tools+by+workflow",
       "google_url": "https://www.google.com/search?q=free+image+to+video+tools+by+workflow&gl=us&hl=en",
@@ -76592,6 +76722,90 @@
       "decision": "NOT_BUILD_APPROVED"
     },
     {
+      "keyword": "this generation rules the nation dance ai",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 36,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/this-generation-rules-the-nation-dance-ai"
+      ],
+      "identity_ids": [
+        "this generation rules the nation dance ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=this+generation+rules+the+nation+dance+ai",
+      "google_url": "https://www.google.com/search?q=this+generation+rules+the+nation+dance+ai&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "magi 2 vs kling 4 vs seedance 2 5",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 36,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://zooop.ai/blog/magi-2-vs-kling-4-vs-seedance-2-5"
+      ],
+      "identity_ids": [
+        "magi 2 vs kling 4 vs seedance 2 5"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=magi+2+vs+kling+4+vs+seedance+2+5",
+      "google_url": "https://www.google.com/search?q=magi+2+vs+kling+4+vs+seedance+2+5&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "how to make will byers dance ai video",
+      "quality_status": "RESEARCH_QUEUE",
+      "noise_reason": null,
+      "score": 36,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.summrs.com/blog/how-to-make-will-byers-dance-ai-video"
+      ],
+      "identity_ids": [
+        "how to make will byers dance ai video"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+make+will+byers+dance+ai+video",
+      "google_url": "https://www.google.com/search?q=how+to+make+will+byers+dance+ai+video&gl=us&hl=en",
+      "serp_status": "NOT_CONFIGURED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
       "keyword": "tough like a gorilla ai lip sync",
       "quality_status": "WATCH_ONLY",
       "noise_reason": null,
@@ -76612,8 +76826,8 @@
         "https://www.media.io/ai/explore/zone/tough-like-a-gorilla-ai-lip-sync"
       ],
       "identity_ids": [
-        "tough like a gorilla ai lip sync",
-        "lip sync"
+        "lip sync",
+        "tough like a gorilla ai lip sync"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=tough+like+a+gorilla+ai+lip+sync",
       "google_url": "https://www.google.com/search?q=tough+like+a+gorilla+ai+lip+sync&gl=us&hl=en",
@@ -77319,6 +77533,84 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+generator+image",
       "google_url": "https://www.google.com/search?q=ai+generator+image&gl=us&hl=en",
+      "serp_status": "NOT_CHECKED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "ai voice generator",
+      "quality_status": "WATCH_ONLY",
+      "noise_reason": null,
+      "score": 30,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "ai logo generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 1,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+voice+generator",
+      "google_url": "https://www.google.com/search?q=ai+voice+generator&gl=us&hl=en",
+      "serp_status": "NOT_CHECKED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "canva ai image generator",
+      "quality_status": "WATCH_ONLY",
+      "noise_reason": null,
+      "score": 30,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "ai logo generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 1,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=canva+ai+image+generator",
+      "google_url": "https://www.google.com/search?q=canva+ai+image+generator&gl=us&hl=en",
+      "serp_status": "NOT_CHECKED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "ai logo generator free without watermark",
+      "quality_status": "WATCH_ONLY",
+      "noise_reason": null,
+      "score": 30,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "ai logo generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 1,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+logo+generator+free+without+watermark",
+      "google_url": "https://www.google.com/search?q=ai+logo+generator+free+without+watermark&gl=us&hl=en",
       "serp_status": "NOT_CHECKED",
       "serp_checked_at": null,
       "serp": {},
@@ -80154,37 +80446,56 @@
       "decision": "NOT_BUILD_APPROVED"
     },
     {
-      "keyword": "darlink ai",
-      "quality_status": "EXCLUDED_NOISE",
-      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
-      "score": 0,
+      "keyword": "google ai image generation study",
+      "quality_status": "WATCH_ONLY",
+      "noise_reason": null,
+      "score": 13,
       "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-12T16:17:11+00:00",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
       "parents": [
-        "ai image",
-        "ai image to video",
-        "ai image to video generator",
-        "ai video",
-        "ai video generator",
-        "image to video ai",
-        "image to video ai free",
-        "video generator"
+        "ai image"
       ],
-      "rising_evidence": 5,
-      "top_evidence": 4,
+      "rising_evidence": 0,
+      "top_evidence": 0,
       "breakout_label": false,
-      "highest_rising_growth_pct": 160.0,
+      "highest_rising_growth_pct": null,
       "trends_geo": "US",
       "trends_window": "now 7-d",
       "source_count": 0,
       "source_urls": [],
       "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=darlink+ai",
-      "google_url": "https://www.google.com/search?q=darlink+ai&gl=us&hl=en",
-      "serp_status": "SKIPPED_NOISE",
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=google+ai+image+generation+study",
+      "google_url": "https://www.google.com/search?q=google+ai+image+generation+study&gl=us&hl=en",
+      "serp_status": "NOT_CHECKED",
       "serp_checked_at": null,
       "serp": {},
-      "decision": "EXCLUDE"
+      "decision": "NOT_BUILD_APPROVED"
+    },
+    {
+      "keyword": "how to get rid of ai overview meme image",
+      "quality_status": "WATCH_ONLY",
+      "noise_reason": null,
+      "score": 2,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "ai image"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+get+rid+of+ai+overview+meme+image",
+      "google_url": "https://www.google.com/search?q=how+to+get+rid+of+ai+overview+meme+image&gl=us&hl=en",
+      "serp_status": "NOT_CHECKED",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "NOT_BUILD_APPROVED"
     },
     {
       "keyword": "kling ai",
@@ -80215,6 +80526,39 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=kling+ai",
       "google_url": "https://www.google.com/search?q=kling+ai&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "darlink ai",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-12T16:17:11+00:00",
+      "parents": [
+        "ai image",
+        "ai image to video",
+        "ai image to video generator",
+        "ai video",
+        "ai video generator",
+        "image to video ai",
+        "image to video ai free",
+        "video generator"
+      ],
+      "rising_evidence": 4,
+      "top_evidence": 4,
+      "breakout_label": false,
+      "highest_rising_growth_pct": 160.0,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=darlink+ai",
+      "google_url": "https://www.google.com/search?q=darlink+ai&gl=us&hl=en",
       "serp_status": "SKIPPED_NOISE",
       "serp_checked_at": null,
       "serp": {},
@@ -80303,34 +80647,6 @@
       "decision": "EXCLUDE"
     },
     {
-      "keyword": "how to get rid of ai overview",
-      "quality_status": "EXCLUDED_NOISE",
-      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
-      "score": 0,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-12T16:17:11+00:00",
-      "parents": [
-        "ai dance",
-        "ai image",
-        "ai music"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 0,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 750.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+get+rid+of+ai+overview",
-      "google_url": "https://www.google.com/search?q=how+to+get+rid+of+ai+overview&gl=us&hl=en",
-      "serp_status": "SKIPPED_NOISE",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "EXCLUDE"
-    },
-    {
       "keyword": "muah ai",
       "quality_status": "EXCLUDED_NOISE",
       "noise_reason": "NO_VIDEO_GENERATION_INTENT",
@@ -80407,58 +80723,6 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=claude",
       "google_url": "https://www.google.com/search?q=claude&gl=us&hl=en",
-      "serp_status": "SKIPPED_NOISE",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "EXCLUDE"
-    },
-    {
-      "keyword": "oahu pier wave power generator",
-      "quality_status": "EXCLUDED_NOISE",
-      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
-      "score": 0,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 0,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 650.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=oahu+pier+wave+power+generator",
-      "google_url": "https://www.google.com/search?q=oahu+pier+wave+power+generator&gl=us&hl=en",
-      "serp_status": "SKIPPED_NOISE",
-      "serp_checked_at": null,
-      "serp": {},
-      "decision": "EXCLUDE"
-    },
-    {
-      "keyword": "secret santa generator",
-      "quality_status": "EXCLUDED_NOISE",
-      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
-      "score": 0,
-      "origin": "RELATED_QUERY",
-      "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "parents": [
-        "generator"
-      ],
-      "rising_evidence": 1,
-      "top_evidence": 0,
-      "breakout_label": false,
-      "highest_rising_growth_pct": 60.0,
-      "trends_geo": "US",
-      "trends_window": "now 7-d",
-      "source_count": 0,
-      "source_urls": [],
-      "identity_ids": [],
-      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=secret+santa+generator",
-      "google_url": "https://www.google.com/search?q=secret+santa+generator&gl=us&hl=en",
       "serp_status": "SKIPPED_NOISE",
       "serp_checked_at": null,
       "serp": {},
@@ -80721,8 +80985,8 @@
         "https://www.media.io/ai/explore/zone/if-i-was-chatgpt-trend"
       ],
       "identity_ids": [
-        "chatgpt trend",
-        "if i was chatgpt trend"
+        "if i was chatgpt trend",
+        "chatgpt trend"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=if+i+was+chatgpt+trend",
       "google_url": "https://www.google.com/search?q=if+i+was+chatgpt+trend&gl=us&hl=en",
@@ -81112,8 +81376,8 @@
         "https://zooop.ai/templates/christmas"
       ],
       "identity_ids": [
-        "christmas",
-        "composing christmas music"
+        "composing christmas music",
+        "christmas"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=composing+christmas+music",
       "google_url": "https://www.google.com/search?q=composing+christmas+music&gl=us&hl=en",
@@ -81173,9 +81437,9 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
+        "best ai video maker for content creators and everyday users",
         "ai video maker",
-        "ai video maker for content creators",
-        "best ai video maker for content creators and everyday users"
+        "ai video maker for content creators"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+maker+for+content+creators+and+everyday+users",
       "google_url": "https://www.google.com/search?q=best+ai+video+maker+for+content+creators+and+everyday+users&gl=us&hl=en",
@@ -81204,8 +81468,8 @@
         "https://zooop.ai/templates/ai-video-maker"
       ],
       "identity_ids": [
-        "ai video maker",
-        "best ai video maker for agencies creating fast client ready videos"
+        "best ai video maker for agencies creating fast client ready videos",
+        "ai video maker"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=best+ai+video+maker+for+agencies+creating+fast+client+ready+videos",
       "google_url": "https://www.google.com/search?q=best+ai+video+maker+for+agencies+creating+fast+client+ready+videos&gl=us&hl=en",
@@ -81263,8 +81527,8 @@
         "https://zooop.ai/templates/halloween"
       ],
       "identity_ids": [
-        "halloween",
-        "animate halloween key art readable event details"
+        "animate halloween key art readable event details",
+        "halloween"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=animate+halloween+key+art+readable+event+details",
       "google_url": "https://www.google.com/search?q=animate+halloween+key+art+readable+event+details&gl=us&hl=en",
@@ -81620,8 +81884,8 @@
         "https://zooop.ai/templates/christmas"
       ],
       "identity_ids": [
-        "christmas",
-        "prompt seen christmas"
+        "prompt seen christmas",
+        "christmas"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=prompt+seen+christmas",
       "google_url": "https://www.google.com/search?q=prompt+seen+christmas&gl=us&hl=en",
@@ -81976,8 +82240,8 @@
         "https://zooop.ai/templates/christmas"
       ],
       "identity_ids": [
-        "chibi christmas heart ai",
-        "christmas"
+        "christmas",
+        "chibi christmas heart ai"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=chibi+christmas+heart+ai",
       "google_url": "https://www.google.com/search?q=chibi+christmas+heart+ai&gl=us&hl=en",
@@ -84736,8 +85000,8 @@
         "https://dreamina.capcut.com/ai-video/what-is-ai-video-inpainting"
       ],
       "identity_ids": [
-        "ai video inpainting",
-        "what is ai video inpainting"
+        "what is ai video inpainting",
+        "ai video inpainting"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=what+is+ai+video+inpainting",
       "google_url": "https://www.google.com/search?q=what+is+ai+video+inpainting&gl=us&hl=en",
@@ -94608,8 +94872,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "free ai image to video tools reference repair control 2026",
-        "image to video"
+        "image to video",
+        "free ai image to video tools reference repair control 2026"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=free+ai+image+to+video+tools+reference+repair+control+2026",
       "google_url": "https://www.google.com/search?q=free+ai+image+to+video+tools+reference+repair+control+2026&gl=us&hl=en",
@@ -95620,8 +95884,8 @@
         "https://dreamina.capcut.com/ai-video/image-to-video"
       ],
       "identity_ids": [
-        "image to video",
-        "dreamina runway kling luma pika image to video comparison 2026"
+        "dreamina runway kling luma pika image to video comparison 2026",
+        "image to video"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=dreamina+runway+kling+luma+pika+image+to+video+comparison+2026",
       "google_url": "https://www.google.com/search?q=dreamina+runway+kling+luma+pika+image+to+video+comparison+2026&gl=us&hl=en",
@@ -99692,8 +99956,8 @@
         "https://dreamina.capcut.com/ai-video/motorcycle-transformation"
       ],
       "identity_ids": [
-        "ai motorcycle transformation",
-        "motorcycle transformation"
+        "motorcycle transformation",
+        "ai motorcycle transformation"
       ],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=ai+motorcycle+transformation",
       "google_url": "https://www.google.com/search?q=ai+motorcycle+transformation&gl=us&hl=en",
@@ -113669,6 +113933,372 @@
       "decision": "EXCLUDE"
     },
     {
+      "keyword": "teardrop sink ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/teardrop-sink-ai-trend"
+      ],
+      "identity_ids": [
+        "teardrop sink ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=teardrop+sink+ai+trend",
+      "google_url": "https://www.google.com/search?q=teardrop+sink+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "real life graphics mod ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/real-life-graphics-mod-ai-trend"
+      ],
+      "identity_ids": [
+        "real life graphics mod ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=real+life+graphics+mod+ai+trend",
+      "google_url": "https://www.google.com/search?q=real+life+graphics+mod+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "q50 sweater weather ai",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.media.io/ai/explore/zone/q50-sweater-weather-ai"
+      ],
+      "identity_ids": [
+        "q50 sweater weather ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=q50+sweater+weather+ai",
+      "google_url": "https://www.google.com/search?q=q50+sweater+weather+ai&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "penguin ice wall couple ai",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/penguin-ice-wall-couple-ai"
+      ],
+      "identity_ids": [
+        "penguin ice wall couple ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=penguin+ice+wall+couple+ai",
+      "google_url": "https://www.google.com/search?q=penguin+ice+wall+couple+ai&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "masha ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/masha-ai-trend"
+      ],
+      "identity_ids": [
+        "masha ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=masha+ai+trend",
+      "google_url": "https://www.google.com/search?q=masha+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "jim friday night dinner ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/jim-friday-night-dinner-ai-trend"
+      ],
+      "identity_ids": [
+        "jim friday night dinner ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=jim+friday+night+dinner+ai+trend",
+      "google_url": "https://www.google.com/search?q=jim+friday+night+dinner+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "how to make to me my x men ai video",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "BAD_LENGTH",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.summrs.com/blog/how-to-make-to-me-my-x-men-ai-video"
+      ],
+      "identity_ids": [
+        "how to make to me my x men ai video"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+make+to+me+my+x+men+ai+video",
+      "google_url": "https://www.google.com/search?q=how+to+make+to+me+my+x+men+ai+video&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "gta 6 shopping spree",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://zooop.ai/templates/video/gta-6-shopping-spree"
+      ],
+      "identity_ids": [
+        "gta 6 shopping spree"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=gta+6+shopping+spree",
+      "google_url": "https://www.google.com/search?q=gta+6+shopping+spree&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "green light portrait ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/green-light-portrait-ai-trend"
+      ],
+      "identity_ids": [
+        "green light portrait ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=green+light+portrait+ai+trend",
+      "google_url": "https://www.google.com/search?q=green+light+portrait+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "dugun duet ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/dugun-duet-ai-trend"
+      ],
+      "identity_ids": [
+        "dugun duet ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=dugun+duet+ai+trend",
+      "google_url": "https://www.google.com/search?q=dugun+duet+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "colors of broken heart ai guide",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://zooop.ai/blog/colors-of-broken-heart-ai-guide",
+        "https://zooop.ai/templates/video/colors-of-broken-heart-ai"
+      ],
+      "identity_ids": [
+        "colors of broken heart ai guide",
+        "colors of broken heart ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=colors+of+broken+heart+ai+guide",
+      "google_url": "https://www.google.com/search?q=colors+of+broken+heart+ai+guide&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "colors of broken heart ai",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://zooop.ai/templates/video/colors-of-broken-heart-ai"
+      ],
+      "identity_ids": [
+        "colors of broken heart ai"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=colors+of+broken+heart+ai",
+      "google_url": "https://www.google.com/search?q=colors+of+broken+heart+ai&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "8 mile rap battle ai trend",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 1,
+      "source_urls": [
+        "https://www.makeviral.ai/templates/8-mile-rap-battle-ai-trend"
+      ],
+      "identity_ids": [
+        "8 mile rap battle ai trend"
+      ],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=8+mile+rap+battle+ai+trend",
+      "google_url": "https://www.google.com/search?q=8+mile+rap+battle+ai+trend&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
       "keyword": "ai video",
       "quality_status": "EXCLUDED_NOISE",
       "noise_reason": "GENERIC_ROOT",
@@ -114721,6 +115351,34 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=talkie+ai",
       "google_url": "https://www.google.com/search?q=talkie+ai&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "how to get rid of ai overview",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-12T16:17:11+00:00",
+      "parents": [
+        "ai dance",
+        "ai image",
+        "ai music"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=how+to+get+rid+of+ai+overview",
+      "google_url": "https://www.google.com/search?q=how+to+get+rid+of+ai+overview&gl=us&hl=en",
       "serp_status": "SKIPPED_NOISE",
       "serp_checked_at": null,
       "serp": {},
@@ -116996,6 +117654,58 @@
       "decision": "EXCLUDE"
     },
     {
+      "keyword": "oahu pier wave power generator",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=oahu+pier+wave+power+generator",
+      "google_url": "https://www.google.com/search?q=oahu+pier+wave+power+generator&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "secret santa generator",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "NO_VIDEO_GENERATION_INTENT",
+      "score": 0,
+      "origin": "RELATED_QUERY",
+      "first_observed_at": "2026-11-15T03:08:36+00:00",
+      "parents": [
+        "generator"
+      ],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=secret+santa+generator",
+      "google_url": "https://www.google.com/search?q=secret+santa+generator&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
       "keyword": "number generator",
       "quality_status": "EXCLUDED_NOISE",
       "noise_reason": "NO_VIDEO_GENERATION_INTENT",
@@ -118103,6 +118813,30 @@
       "identity_ids": [],
       "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=character+voice+generator",
       "google_url": "https://www.google.com/search?q=character+voice+generator&gl=us&hl=en",
+      "serp_status": "SKIPPED_NOISE",
+      "serp_checked_at": null,
+      "serp": {},
+      "decision": "EXCLUDE"
+    },
+    {
+      "keyword": "13",
+      "quality_status": "EXCLUDED_NOISE",
+      "noise_reason": "BAD_LENGTH",
+      "score": 0,
+      "origin": "MONITORED_NAME",
+      "first_observed_at": "2026-11-29",
+      "parents": [],
+      "rising_evidence": 0,
+      "top_evidence": 0,
+      "breakout_label": false,
+      "highest_rising_growth_pct": null,
+      "trends_geo": "US",
+      "trends_window": "now 7-d",
+      "source_count": 0,
+      "source_urls": [],
+      "identity_ids": [],
+      "trends_url": "https://trends.google.com/trends/explore?date=now+7-d&geo=US&q=13",
+      "google_url": "https://www.google.com/search?q=13&gl=us&hl=en",
       "serp_status": "SKIPPED_NOISE",
       "serp_checked_at": null,
       "serp": {},

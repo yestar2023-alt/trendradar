@@ -1,9 +1,9 @@
 # 新词机会报告 · AI 视频
 
-- 检查时间（UTC）：**2026-11-28T04:59:52+00:00**
-- 全部候选节点：**4191**
-- 高优先级：**6**
-- 排除明显噪音：**1359**
+- 检查时间（UTC）：**2026-11-29T03:58:28+00:00**
+- 全部候选节点：**4217**
+- 高优先级：**5**
+- 排除明显噪音：**1373**
 - 本轮真实 SERP 请求：**0**
 - 已核验前十结果：**0**
 - SERP 凭证可用：**否**
@@ -18,16 +18,15 @@
 | [darlink image to video](https://www.google.com/search?q=darlink+image+to+video&gl=us&hl=en) | 90 | 120.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [image to video ai with prompt online free](https://www.google.com/search?q=image+to+video+ai+with+prompt+online+free&gl=us&hl=en) | 84 | 251300.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [image to video ai free unlimited without login](https://www.google.com/search?q=image+to+video+ai+free+unlimited+without+login&gl=us&hl=en) | 79 | 110.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
-| [free ai video generator](https://www.google.com/search?q=free+ai+video+generator&gl=us&hl=en) | 65 | 80.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [ai rapper voice generator free](https://www.google.com/search?q=ai+rapper+voice+generator+free&gl=us&hl=en) | 62 | 19800.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 
 ## 完整分类统计
 | 状态 | 数量 |
 |---|---:|
-| EXCLUDED_NOISE | 1359 |
-| HIGH_PRIORITY_RESEARCH | 6 |
-| RESEARCH_QUEUE | 2692 |
-| WATCH_ONLY | 134 |
+| EXCLUDED_NOISE | 1373 |
+| HIGH_PRIORITY_RESEARCH | 5 |
+| RESEARCH_QUEUE | 2700 |
+| WATCH_ONLY | 139 |
 
 注意：首次观察并不等于关键词刚诞生。仅相关查询暴涨不能证明真实可获得流量。
 未配置 SERPER_API_KEY 时自动保留待验证状态及 Google 搜索链接；不调用付费服务。
