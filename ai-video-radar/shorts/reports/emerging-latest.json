@@ -1,12 +1,50 @@
 {
-  "generated_at": "2026-11-29T01:14:50.289321+00:00",
-  "source_snapshot_at": "2026-11-29T01:14:46Z",
-  "source_video_count": 2099,
-  "published_last_24h_with_channel": 255,
-  "shared_name_groups": 4,
+  "generated_at": "2026-11-29T13:22:56.934323+00:00",
+  "source_snapshot_at": "2026-11-29T13:22:53Z",
+  "source_video_count": 2026,
+  "published_last_24h_with_channel": 149,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
+    {
+      "anchor": "#lifeisbutadream",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "part 8 #love #aivideo #viral #lifeisbutadream",
+          "channel": "HeartTale Shorts",
+          "channel_id": "UCzPjrC_AG9BzaDH0AXLChuQ",
+          "url": "https://www.youtube.com/watch?v=BVnvWyvC66s",
+          "published_at": "2026-11-29T07:10:21Z",
+          "first_seen_at": "2026-11-29T13:22:53Z",
+          "views": 10804,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Ai video #viral #subscribe #football #duet #lifeisbutadream",
+          "channel": "Godwin Victor",
+          "channel_id": "UCqdn7RI483lsSCchj2HaLLg",
+          "url": "https://www.youtube.com/watch?v=4vqXrFPkNXk",
+          "published_at": "2026-11-28T14:51:57Z",
+          "first_seen_at": "2026-11-29T13:22:53Z",
+          "views": 1354,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
     {
       "anchor": "sheru bhai",
       "anchor_type": "phrase",
@@ -14,168 +52,37 @@
       "ai_claimed_channels": 2,
       "video_count": 2,
       "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
+      "classification": "possible_reuploads",
+      "near_duplicate_caption_fraction": 1.0,
       "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
+      "priority_points_not_seo_score": 12,
       "examples": [
         {
-          "title": "SHERU BHAI #explorepage #aivideo #aishorts #sherubhaiai #trending #trend #viral #shorts #reels #ai",
+          "title": "SHERU BHAI #explorepage #aivideo #aishorts #sherubhaiai #trending #trend #viral #reels #shorts #ai",
           "channel": "telugu ai creator ",
           "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
-          "url": "https://www.youtube.com/watch?v=anOdSdVknSw",
-          "published_at": "2026-11-28T02:10:11Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 3303,
-          "observed_growth_per_hour": 56.4,
+          "url": "https://www.youtube.com/watch?v=j3eSq0XM_WY",
+          "published_at": "2026-11-29T10:54:56Z",
+          "first_seen_at": "2026-11-29T13:22:53Z",
+          "views": 1025,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "😱 क्या Sheru Bhai गांव का सरपंच बन पाएगा? 🦁👑 #sheru #sarpanch #ai #aishorts #viralshorts #trend",
-          "channel": "Appna Sheru",
-          "channel_id": "UC5N9116SWeFTZrX_DBdviWg",
-          "url": "https://www.youtube.com/watch?v=TVZhFHZTLRg",
-          "published_at": "2026-11-28T03:40:24Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 9,
-          "observed_growth_per_hour": 0.2,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#sherubhaiai",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "SHERU BHAI #explorepage #aivideo #aishorts #sherubhaiai #trending #trend #viral #shorts #reels #ai",
-          "channel": "telugu ai creator ",
-          "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
-          "url": "https://www.youtube.com/watch?v=anOdSdVknSw",
-          "published_at": "2026-11-28T02:10:11Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 3303,
-          "observed_growth_per_hour": 56.4,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "MI 6 Trophy Loading  #sherubhai #aivideo #hitman #ipl2027#sheru #viral #tranding #trend #sherubhaiai",
-          "channel": "RJ CINEMATIC",
-          "channel_id": "UCnCrQiCffBlAW7v_IAlKvJA",
-          "url": "https://www.youtube.com/watch?v=MK2D3KRJqcg",
-          "published_at": "2026-11-28T05:42:02Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 1260,
-          "observed_growth_per_hour": 0.4,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#drawing",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Dilruba Dilnasheen..❤️|Fact|newsong|#art#ai#aishorts#aivideo  #yt#shorts#short#trend #ytshorts#viral",
-          "channel": "Entertainment zone  ",
-          "channel_id": "UCJTZjHQrxLswhzS0OCU1a1Q",
-          "url": "https://www.youtube.com/watch?v=zpHlj_u3sO4",
-          "published_at": "2026-11-28T01:45:20Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 1218,
-          "observed_growth_per_hour": 26.7,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "doggies bhai on duty #dog #dogvideo #ai #drawing #amazingfacts",
-          "channel": "Mar well",
-          "channel_id": "UCIOKHGa1ZoX_q8vC8dyS7QA",
-          "url": "https://www.youtube.com/watch?v=Z_zdAyKtFec",
-          "published_at": "2026-11-28T05:31:25Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 5,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#explorepage",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "SHERU BHAI #explorepage #aivideo #aishorts #sherubhaiai #trending #trend #viral #shorts #reels #ai",
-          "channel": "telugu ai creator ",
-          "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
-          "url": "https://www.youtube.com/watch?v=anOdSdVknSw",
-          "published_at": "2026-11-28T02:10:11Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 3303,
-          "observed_growth_per_hour": 56.4,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Dilruba Dilnasheen..❤️|Fact|newsong|#art#ai#aishorts#aivideo  #yt#shorts#short#trend #ytshorts#viral",
-          "channel": "Entertainment zone  ",
-          "channel_id": "UCJTZjHQrxLswhzS0OCU1a1Q",
-          "url": "https://www.youtube.com/watch?v=zpHlj_u3sO4",
-          "published_at": "2026-11-28T01:45:20Z",
-          "first_seen_at": "2026-11-28T07:46:42Z",
-          "views": 1218,
-          "observed_growth_per_hour": 26.7,
+          "title": "😎 Sheru Bhai 🔥 | Funny Shorts😂 | Trend Ai video 📈 #funny #comedy #sherubhai #viral #shorts",
+          "channel": "Sheru Bhai",
+          "channel_id": "UCMYXR08MD-WKBLtnWOdGjMQ",
+          "url": "https://www.youtube.com/watch?v=lII3M4Obq7c",
+          "published_at": "2026-11-29T06:54:24Z",
+          "first_seen_at": "2026-11-29T13:22:53Z",
+          "views": 7,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "Who Put Powder In Mbappé’s Drink? 🥤🤔 #mbappe #olise #football",
-      "channel": "Mischief Time",
-      "channel_id": "UC0Badcq36RBDHN-e3N1Papg",
-      "url": "https://www.youtube.com/watch?v=s6_2_SquuOQ",
-      "published_at": "2026-11-28T04:09:27Z",
-      "first_seen_at": "2026-11-28T16:52:59Z",
-      "views": 2194120,
-      "observed_growth_per_hour": 64739.1,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "put powder mbappé drink",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "百万播放候选，仍需验证AI"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
