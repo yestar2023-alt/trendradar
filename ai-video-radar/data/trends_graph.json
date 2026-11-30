@@ -71642,12 +71642,13 @@
         "ai video maker"
       ],
       "first_observed_at": "2026-11-21T04:19:02+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
-      "next_check_at": null,
+      "status": "RATE_LIMITED",
+      "last_checked_at": "2026-11-30T04:32:02+00:00",
+      "next_check_at": "2026-12-01T04:32:02+00:00",
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "error": "Google refused a direct Trends request (HTTP 429)."
     },
     "ez maker ai": {
       "keyword": "ez maker ai",
@@ -79440,7 +79441,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "real life graphics mod ai trend": {
       "keyword": "real life graphics mod ai trend",
@@ -79452,7 +79454,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "q50 sweater weather ai": {
       "keyword": "q50 sweater weather ai",
@@ -79464,7 +79467,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "penguin ice wall couple ai": {
       "keyword": "penguin ice wall couple ai",
@@ -79476,7 +79480,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "new trending template": {
       "keyword": "new trending template",
@@ -79500,7 +79505,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "magi 2 vs kling 4 vs seedance 2 5": {
       "keyword": "magi 2 vs kling 4 vs seedance 2 5",
@@ -79548,7 +79554,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "how to make will byers dance ai video": {
       "keyword": "how to make will byers dance ai video",
@@ -79572,7 +79579,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "gta for girls ai video": {
       "keyword": "gta for girls ai video",
@@ -79596,7 +79604,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "green light portrait ai trend": {
       "keyword": "green light portrait ai trend",
@@ -79608,7 +79617,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "fully chop takis ai video": {
       "keyword": "fully chop takis ai video",
@@ -79644,7 +79654,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "colors of broken heart ai guide": {
       "keyword": "colors of broken heart ai guide",
@@ -79656,7 +79667,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "colors of broken heart ai": {
       "keyword": "colors of broken heart ai",
@@ -79668,7 +79680,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "bassa sababa animation ai trend": {
       "keyword": "bassa sababa animation ai trend",
@@ -79692,13 +79705,291 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "13": {
       "keyword": "13",
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-11-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
+    },
+    "youre gonna work ai trend": {
+      "keyword": "youre gonna work ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "washing machine transition ai trend": {
+      "keyword": "washing machine transition ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "waiter dance ai trend": {
+      "keyword": "waiter dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "two shots of vodka meme guide": {
+      "keyword": "two shots of vodka meme guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "two shots of vodka ai": {
+      "keyword": "two shots of vodka ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "touch my body ai dance": {
+      "keyword": "touch my body ai dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "to me my x men ai trend": {
+      "keyword": "to me my x men ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "super idol 105 ai video": {
+      "keyword": "super idol 105 ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "q50 sweater weather ai trend": {
+      "keyword": "q50 sweater weather ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "lighter transition ai trend": {
+      "keyword": "lighter transition ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "jcpenney photoshoot ai trend": {
+      "keyword": "jcpenney photoshoot ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make super idol ai video": {
+      "keyword": "how to make super idol ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make migos avalanche ai video": {
+      "keyword": "how to make migos avalanche ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make aura farming boat dance ai video": {
+      "keyword": "how to make aura farming boat dance ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "flower in a hurricane dance ai trend": {
+      "keyword": "flower in a hurricane dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "donnie gta6 ai trend": {
+      "keyword": "donnie gta6 ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "blok3 ai trend": {
+      "keyword": "blok3 ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7686184822795980052": {
+      "keyword": "7686184822795980052",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7674035763536858385": {
+      "keyword": "7674035763536858385",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7599067987907267893": {
+      "keyword": "7599067987907267893",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7559006498110639413": {
+      "keyword": "7559006498110639413",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7558938370932477237": {
+      "keyword": "7558938370932477237",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7520690870228716853": {
+      "keyword": "7520690870228716853",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-11-30",
       "status": "QUEUED",
       "last_checked_at": null,
       "next_check_at": null,
@@ -85398,13 +85689,13 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-11-29T03:58:25+00:00",
-    "new_seeds": 26,
-    "attempted": 3,
-    "success": 3,
+    "checked_at": "2026-11-30T04:32:02+00:00",
+    "new_seeds": 23,
+    "attempted": 1,
+    "success": 0,
     "new_terms": 0,
-    "rate_limited": false,
-    "queued": 4166,
+    "rate_limited": true,
+    "queued": 4188,
     "mode": "LIVE_HTTP"
   }
 }
