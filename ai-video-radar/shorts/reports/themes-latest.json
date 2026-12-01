@@ -1,57 +1,10 @@
 {
-  "built_at": "2026-12-01T02:01:10.969554+00:00",
-  "source_snapshot_at": "2026-12-01T02:01:07Z",
-  "snapshot_video_count": 2033,
-  "named_theme_count": 1,
+  "built_at": "2026-12-01T22:37:20.915366+00:00",
+  "source_snapshot_at": "2026-12-01T22:37:18Z",
+  "snapshot_video_count": 1961,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "jhinga_lala",
-      "name": "Jhinga Lala Hu Hu / 印度舞蹈搞笑旧梗",
-      "status": "已有玩法/不算今日新词",
-      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
-      "concept": "跟随现有口号/音乐进行搞笑短舞",
-      "input": "自有授权素材或本人肖像",
-      "risk": "音频版权、模仿素材授权与批量搬运",
-      "caution": "9月已有AI舞蹈作品；多个账号相同标题不等于新趋势首发或真正独立模仿",
-      "existing_before": "2026-09-15",
-      "previous_evidence_url": "https://www.youtube.com/watch?v=hFpsTmThUpo",
-      "videos": 2,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 5258,
-      "first_observed_at": "2026-12-01T02:01:07Z",
-      "examples": [
-        {
-          "video_id": "fq3Lkafi4OU",
-          "title": "Jhinga lala hu hu kaka dada mama 😂#funny​ #comedy​ #dance​ #ai​ #reels​ #youtubeshorts",
-          "url": "https://www.youtube.com/watch?v=fq3Lkafi4OU",
-          "channel": "Cute Raahi's Dairy ",
-          "channel_id": "UCQCAyo0KXiTJcPzWIWAs-Ew",
-          "published_at": "2026-11-30T08:10:00Z",
-          "first_seen_at": "2026-12-01T02:01:07Z",
-          "views": 5258,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "S4QsSAYsmt0",
-          "title": "Jhinga lala hu hu kaka dada mama 😂#funny​ #comedy​ #dance​ #ai​ #reels​ #youtubeshorts",
-          "url": "https://www.youtube.com/watch?v=S4QsSAYsmt0",
-          "channel": "Cute Raahi's Dairy ",
-          "channel_id": "UCQCAyo0KXiTJcPzWIWAs-Ew",
-          "published_at": "2026-11-30T06:30:05Z",
-          "first_seen_at": "2026-12-01T02:01:07Z",
-          "views": 2322,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }
