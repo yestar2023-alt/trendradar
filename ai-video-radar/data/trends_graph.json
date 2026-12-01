@@ -11406,7 +11406,8 @@
         "ai video",
         "ai video generator",
         "free ai video generator",
-        "ai video maker"
+        "ai video maker",
+        "ai image editor"
       ],
       "first_observed_at": "2026-11-12T16:17:11+00:00",
       "status": "QUEUED",
@@ -18999,7 +19000,8 @@
         "free ai image to video",
         "image to video ai generator",
         "free image to video generator",
-        "best image to video ai"
+        "best image to video ai",
+        "ai image editor"
       ],
       "first_observed_at": "2026-11-12T16:17:11+00:00",
       "status": "QUEUED",
@@ -60154,7 +60156,8 @@
       "depth": 1,
       "parents": [
         "ai video generator",
-        "ai logo generator"
+        "ai logo generator",
+        "ai image editor"
       ],
       "first_observed_at": "2026-11-14T03:38:03+00:00",
       "status": "QUEUED",
@@ -61699,7 +61702,8 @@
       "parents": [
         "ai image",
         "ai logo generator",
-        "ai video maker"
+        "ai video maker",
+        "ai image editor"
       ],
       "first_observed_at": "2026-11-15T03:08:36+00:00",
       "status": "QUEUED",
@@ -61738,12 +61742,673 @@
         "free ai image to video generator"
       ],
       "first_observed_at": "2026-11-15T03:08:36+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-01T12:19:13+00:00",
       "next_check_at": null,
-      "rising": [],
-      "top": [],
-      "interest_over_time": []
+      "rising": [
+        {
+          "query": "janitor ai",
+          "value": 110,
+          "formatted_value": "+110%",
+          "link": "https://trends.google.com/trends/explore?q=janitor+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best free ai image editor with no restrictions online",
+          "value": 60,
+          "formatted_value": "+60%",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        }
+      ],
+      "top": [
+        {
+          "query": "free ai",
+          "value": 100,
+          "formatted_value": "100",
+          "link": "https://trends.google.com/trends/explore?q=free+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free image editor",
+          "value": 100,
+          "formatted_value": "100",
+          "link": "https://trends.google.com/trends/explore?q=free+image+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free image editor ai",
+          "value": 99,
+          "formatted_value": "99",
+          "link": "https://trends.google.com/trends/explore?q=free+image+editor+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "image to image",
+          "value": 41,
+          "formatted_value": "41",
+          "link": "https://trends.google.com/trends/explore?q=image+to+image&date=now+7-d&geo=US"
+        },
+        {
+          "query": "photo editor ai",
+          "value": 34,
+          "formatted_value": "34",
+          "link": "https://trends.google.com/trends/explore?q=photo+editor+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "photo editor",
+          "value": 33,
+          "formatted_value": "33",
+          "link": "https://trends.google.com/trends/explore?q=photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor no restrictions",
+          "value": 30,
+          "formatted_value": "30",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+no+restrictions&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai image generator",
+          "value": 21,
+          "formatted_value": "21",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best ai image editor",
+          "value": 19,
+          "formatted_value": "19",
+          "link": "https://trends.google.com/trends/explore?q=best+ai+image+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor no sign up",
+          "value": 17,
+          "formatted_value": "17",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+no+sign+up&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free photo editor",
+          "value": 16,
+          "formatted_value": "16",
+          "link": "https://trends.google.com/trends/explore?q=free+photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai photo editor",
+          "value": 16,
+          "formatted_value": "16",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai video editor",
+          "value": 15,
+          "formatted_value": "15",
+          "link": "https://trends.google.com/trends/explore?q=ai+video+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor free no sign up",
+          "value": 13,
+          "formatted_value": "13",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+free+no+sign+up&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai photo generator",
+          "value": 11,
+          "formatted_value": "11",
+          "link": "https://trends.google.com/trends/explore?q=ai+photo+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "google ai image editor",
+          "value": 9,
+          "formatted_value": "9",
+          "link": "https://trends.google.com/trends/explore?q=google+ai+image+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best free ai image editor",
+          "value": 7,
+          "formatted_value": "7",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai photo editor no restrictions",
+          "value": 4,
+          "formatted_value": "4",
+          "link": "https://trends.google.com/trends/explore?q=ai+photo+editor+no+restrictions&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image generator free no sign up",
+          "value": 3,
+          "formatted_value": "3",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+generator+free+no+sign+up&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image detector",
+          "value": 2,
+          "formatted_value": "2",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+detector&date=now+7-d&geo=US"
+        },
+        {
+          "query": "comfyui",
+          "value": 2,
+          "formatted_value": "2",
+          "link": "https://trends.google.com/trends/explore?q=comfyui&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai image editor with no restrictions online",
+          "value": 2,
+          "formatted_value": "2",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best free ai image editor with no restrictions online",
+          "value": 1,
+          "formatted_value": "1",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        },
+        {
+          "query": "janitor ai",
+          "value": 0,
+          "formatted_value": "<1",
+          "link": "https://trends.google.com/trends/explore?q=janitor+ai&date=now+7-d&geo=US"
+        }
+      ],
+      "interest_over_time": [
+        {
+          "date": "2026-11-27T09:00:00+00:00",
+          "value": 51,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T13:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T14:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T15:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T16:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T17:00:00+00:00",
+          "value": 24,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T18:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T19:00:00+00:00",
+          "value": 33,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T20:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T21:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T22:00:00+00:00",
+          "value": 33,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T23:00:00+00:00",
+          "value": 29,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T00:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T01:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T02:00:00+00:00",
+          "value": 37,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T03:00:00+00:00",
+          "value": 41,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T04:00:00+00:00",
+          "value": 46,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T05:00:00+00:00",
+          "value": 58,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T06:00:00+00:00",
+          "value": 56,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T07:00:00+00:00",
+          "value": 80,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T08:00:00+00:00",
+          "value": 100,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T09:00:00+00:00",
+          "value": 67,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T10:00:00+00:00",
+          "value": 56,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T11:00:00+00:00",
+          "value": 45,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T12:00:00+00:00",
+          "value": 37,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T13:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T14:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T15:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T16:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T17:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T18:00:00+00:00",
+          "value": 32,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T19:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T20:00:00+00:00",
+          "value": 30,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T21:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T22:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T23:00:00+00:00",
+          "value": 31,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T00:00:00+00:00",
+          "value": 30,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T01:00:00+00:00",
+          "value": 33,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T02:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T03:00:00+00:00",
+          "value": 47,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T04:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T05:00:00+00:00",
+          "value": 45,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T06:00:00+00:00",
+          "value": 69,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T07:00:00+00:00",
+          "value": 66,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T08:00:00+00:00",
+          "value": 58,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T09:00:00+00:00",
+          "value": 86,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T10:00:00+00:00",
+          "value": 70,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T12:00:00+00:00",
+          "value": 47,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T13:00:00+00:00",
+          "value": 30,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T14:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T15:00:00+00:00",
+          "value": 39,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T16:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T17:00:00+00:00",
+          "value": 24,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T18:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T19:00:00+00:00",
+          "value": 24,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T20:00:00+00:00",
+          "value": 37,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T21:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T22:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T23:00:00+00:00",
+          "value": 43,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T00:00:00+00:00",
+          "value": 32,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T01:00:00+00:00",
+          "value": 34,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T02:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T03:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T04:00:00+00:00",
+          "value": 39,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T05:00:00+00:00",
+          "value": 56,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T06:00:00+00:00",
+          "value": 53,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T07:00:00+00:00",
+          "value": 71,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T08:00:00+00:00",
+          "value": 52,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T09:00:00+00:00",
+          "value": 65,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T10:00:00+00:00",
+          "value": 43,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T11:00:00+00:00",
+          "value": 43,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T12:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T13:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T14:00:00+00:00",
+          "value": 15,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T15:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T16:00:00+00:00",
+          "value": 24,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T17:00:00+00:00",
+          "value": 18,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T18:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T19:00:00+00:00",
+          "value": 29,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T20:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T21:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T22:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T23:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T00:00:00+00:00",
+          "value": 41,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T01:00:00+00:00",
+          "value": 36,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T02:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T03:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T04:00:00+00:00",
+          "value": 42,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T05:00:00+00:00",
+          "value": 36,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T06:00:00+00:00",
+          "value": 46,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T07:00:00+00:00",
+          "value": 70,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T08:00:00+00:00",
+          "value": 76,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T10:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T11:00:00+00:00",
+          "value": 43,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T12:00:00+00:00",
+          "value": 0,
+          "is_partial": true
+        }
+      ],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "image editor ai": {
       "keyword": "image editor ai",
@@ -61763,7 +62428,8 @@
       "keyword": "ai image detector",
       "depth": 1,
       "parents": [
-        "ai image"
+        "ai image",
+        "ai image editor"
       ],
       "first_observed_at": "2026-11-15T03:08:36+00:00",
       "status": "QUEUED",
@@ -71642,13 +72308,15 @@
         "ai video maker"
       ],
       "first_observed_at": "2026-11-21T04:19:02+00:00",
-      "status": "RATE_LIMITED",
-      "last_checked_at": "2026-11-30T04:32:02+00:00",
-      "next_check_at": "2026-12-01T04:32:02+00:00",
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-01T12:19:13+00:00",
+      "next_check_at": null,
       "rising": [],
       "top": [],
       "interest_over_time": [],
-      "error": "Google refused a direct Trends request (HTTP 429)."
+      "error": "Google refused a direct Trends request (HTTP 429).",
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "ez maker ai": {
       "keyword": "ez maker ai",
@@ -74468,12 +75136,643 @@
         "free ai image to video generator"
       ],
       "first_observed_at": "2026-11-23T04:02:50+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-01T12:19:13+00:00",
       "next_check_at": null,
-      "rising": [],
-      "top": [],
-      "interest_over_time": []
+      "rising": [
+        {
+          "query": "best free ai image editor with no restrictions online",
+          "value": 180,
+          "formatted_value": "+180%",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor free unlimited",
+          "value": 50,
+          "formatted_value": "+50%",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+free+unlimited&date=now+7-d&geo=US"
+        }
+      ],
+      "top": [
+        {
+          "query": "free ai image generator",
+          "value": 100,
+          "formatted_value": "100",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "image generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free image generator",
+          "value": 97,
+          "formatted_value": "97",
+          "link": "https://trends.google.com/trends/explore?q=free+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free image generator ai",
+          "value": 97,
+          "formatted_value": "97",
+          "link": "https://trends.google.com/trends/explore?q=free+image+generator+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "photo editor",
+          "value": 77,
+          "formatted_value": "77",
+          "link": "https://trends.google.com/trends/explore?q=photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "photo editor ai",
+          "value": 75,
+          "formatted_value": "75",
+          "link": "https://trends.google.com/trends/explore?q=photo+editor+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free photo editor",
+          "value": 75,
+          "formatted_value": "75",
+          "link": "https://trends.google.com/trends/explore?q=free+photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai photo editor free",
+          "value": 74,
+          "formatted_value": "74",
+          "link": "https://trends.google.com/trends/explore?q=ai+photo+editor+free&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai photo editor",
+          "value": 74,
+          "formatted_value": "74",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+photo+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor free no sign up",
+          "value": 58,
+          "formatted_value": "58",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+free+no+sign+up&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai video editor",
+          "value": 37,
+          "formatted_value": "37",
+          "link": "https://trends.google.com/trends/explore?q=ai+video+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best free ai image editor",
+          "value": 35,
+          "formatted_value": "35",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai photo generator",
+          "value": 26,
+          "formatted_value": "26",
+          "link": "https://trends.google.com/trends/explore?q=ai+photo+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor free unlimited",
+          "value": 16,
+          "formatted_value": "16",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+free+unlimited&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image editor with prompt free",
+          "value": 15,
+          "formatted_value": "15",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+editor+with+prompt+free&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image generator free no sign up",
+          "value": 15,
+          "formatted_value": "15",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+generator+free+no+sign+up&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai image editor with no restrictions online",
+          "value": 9,
+          "formatted_value": "9",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best free ai image editor with no restrictions online",
+          "value": 6,
+          "formatted_value": "6",
+          "link": "https://trends.google.com/trends/explore?q=best+free+ai+image+editor+with+no+restrictions+online&date=now+7-d&geo=US"
+        }
+      ],
+      "interest_over_time": [
+        {
+          "date": "2026-11-27T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T14:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T16:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T18:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T19:00:00+00:00",
+          "value": 36,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T20:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T21:00:00+00:00",
+          "value": 18,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T22:00:00+00:00",
+          "value": 19,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-27T23:00:00+00:00",
+          "value": 18,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T00:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T01:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T02:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T03:00:00+00:00",
+          "value": 18,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T04:00:00+00:00",
+          "value": 35,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T05:00:00+00:00",
+          "value": 30,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T07:00:00+00:00",
+          "value": 63,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T08:00:00+00:00",
+          "value": 87,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T14:00:00+00:00",
+          "value": 33,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T15:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T16:00:00+00:00",
+          "value": 32,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T19:00:00+00:00",
+          "value": 17,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T20:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T22:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-28T23:00:00+00:00",
+          "value": 19,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T00:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T01:00:00+00:00",
+          "value": 20,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T02:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T03:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T04:00:00+00:00",
+          "value": 31,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T05:00:00+00:00",
+          "value": 36,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T06:00:00+00:00",
+          "value": 39,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T09:00:00+00:00",
+          "value": 100,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T13:00:00+00:00",
+          "value": 40,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T15:00:00+00:00",
+          "value": 37,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T16:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T17:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T19:00:00+00:00",
+          "value": 19,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T20:00:00+00:00",
+          "value": 17,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T21:00:00+00:00",
+          "value": 19,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T22:00:00+00:00",
+          "value": 20,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-29T23:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T00:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T01:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T02:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T03:00:00+00:00",
+          "value": 27,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T04:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T05:00:00+00:00",
+          "value": 45,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T08:00:00+00:00",
+          "value": 92,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T14:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T16:00:00+00:00",
+          "value": 17,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T17:00:00+00:00",
+          "value": 15,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T18:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T19:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T20:00:00+00:00",
+          "value": 14,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T21:00:00+00:00",
+          "value": 14,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T22:00:00+00:00",
+          "value": 18,
+          "is_partial": false
+        },
+        {
+          "date": "2026-11-30T23:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T00:00:00+00:00",
+          "value": 29,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T01:00:00+00:00",
+          "value": 28,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T02:00:00+00:00",
+          "value": 24,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T03:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T04:00:00+00:00",
+          "value": 34,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T05:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T06:00:00+00:00",
+          "value": 45,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-01T12:00:00+00:00",
+          "value": 0,
+          "is_partial": true
+        }
+      ],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "wow you can really dance f1 driver ai trend": {
       "keyword": "wow you can really dance f1 driver ai trend",
@@ -79731,7 +81030,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "washing machine transition ai trend": {
       "keyword": "washing machine transition ai trend",
@@ -79743,7 +81043,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "waiter dance ai trend": {
       "keyword": "waiter dance ai trend",
@@ -79779,7 +81080,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "touch my body ai dance": {
       "keyword": "touch my body ai dance",
@@ -79803,7 +81105,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "super idol 105 ai video": {
       "keyword": "super idol 105 ai video",
@@ -79827,7 +81130,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "lighter transition ai trend": {
       "keyword": "lighter transition ai trend",
@@ -79839,7 +81143,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "jcpenney photoshoot ai trend": {
       "keyword": "jcpenney photoshoot ai trend",
@@ -79911,7 +81216,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "blok3 ai trend": {
       "keyword": "blok3 ai trend",
@@ -79923,7 +81229,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7686184822795980052": {
       "keyword": "7686184822795980052",
@@ -79935,7 +81242,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7674035763536858385": {
       "keyword": "7674035763536858385",
@@ -79947,7 +81255,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7599067987907267893": {
       "keyword": "7599067987907267893",
@@ -79959,7 +81268,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7559006498110639413": {
       "keyword": "7559006498110639413",
@@ -79971,7 +81281,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7558938370932477237": {
       "keyword": "7558938370932477237",
@@ -79983,13 +81294,761 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7520690870228716853": {
       "keyword": "7520690870228716853",
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-11-30",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
+    },
+    "titanic rose boarding ai trend": {
+      "keyword": "titanic rose boarding ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "santa taxi gift ai trend": {
+      "keyword": "santa taxi gift ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "sad couple jhumka ai video": {
+      "keyword": "sad couple jhumka ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "running day clone transition ai trend": {
+      "keyword": "running day clone transition ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "rope couple ai trend": {
+      "keyword": "rope couple ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "pehla pyaar hai trend": {
+      "keyword": "pehla pyaar hai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "navai car trend ai": {
+      "keyword": "navai car trend ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "morning kitten ai trend": {
+      "keyword": "morning kitten ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "little viking ai trend": {
+      "keyword": "little viking ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "jensen huang screwdriver meme": {
+      "keyword": "jensen huang screwdriver meme",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "jensen huang no scrubs ai": {
+      "keyword": "jensen huang no scrubs ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hunger games faces in the sky": {
+      "keyword": "hunger games faces in the sky",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make mariah carey its a wrap ai video": {
+      "keyword": "how to make mariah carey its a wrap ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "horror girlfriend dance": {
+      "keyword": "horror girlfriend dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "home alone new york prank ai trend": {
+      "keyword": "home alone new york prank ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hello december ai trend": {
+      "keyword": "hello december ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "glove knock filter": {
+      "keyword": "glove knock filter",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ghost bride couple ai video": {
+      "keyword": "ghost bride couple ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "gee dance ai trend": {
+      "keyword": "gee dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "funny ai dance barn jump ai trend": {
+      "keyword": "funny ai dance barn jump ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "farm swag walk ai video": {
+      "keyword": "farm swag walk ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "end of beginning ai trend": {
+      "keyword": "end of beginning ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas studio portraits": {
+      "keyword": "christmas studio portraits",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas photobooth duo guide": {
+      "keyword": "christmas photobooth duo guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas photobooth duo": {
+      "keyword": "christmas photobooth duo",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas friends photoshoot guide": {
+      "keyword": "christmas friends photoshoot guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "charlie brown dance ai trend": {
+      "keyword": "charlie brown dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "chandani raat taro ki baraat hai": {
+      "keyword": "chandani raat taro ki baraat hai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "blue varsity jacket ai video": {
+      "keyword": "blue varsity jacket ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "bassa sababa ai animation": {
+      "keyword": "bassa sababa ai animation",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "babydoll ai dance": {
+      "keyword": "babydoll ai dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "baby ganesha krishna ai prompt": {
+      "keyword": "baby ganesha krishna ai prompt",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "aura flex ai video": {
+      "keyword": "aura flex ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "angel bite dance ai trend": {
+      "keyword": "angel bite dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ainsi bas la vida ai trend": {
+      "keyword": "ainsi bas la vida ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai football rap battle": {
+      "keyword": "ai football rap battle",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai christmas talking wishes": {
+      "keyword": "ai christmas talking wishes",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7674098257236118805": {
+      "keyword": "7674098257236118805",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7587303356557774133": {
+      "keyword": "7587303356557774133",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7573721589477297425": {
+      "keyword": "7573721589477297425",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-01",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "janitor ai": {
+      "keyword": "janitor ai",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "best free ai image editor with no restrictions online": {
+      "keyword": "best free ai image editor with no restrictions online",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "free image editor": {
+      "keyword": "free image editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "free image editor ai": {
+      "keyword": "free image editor ai",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "image to image": {
+      "keyword": "image to image",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "photo editor ai": {
+      "keyword": "photo editor ai",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "photo editor": {
+      "keyword": "photo editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai image editor no restrictions": {
+      "keyword": "ai image editor no restrictions",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "best ai image editor": {
+      "keyword": "best ai image editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai image editor no sign up": {
+      "keyword": "ai image editor no sign up",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "free photo editor": {
+      "keyword": "free photo editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "free ai photo editor": {
+      "keyword": "free ai photo editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai image editor free no sign up": {
+      "keyword": "ai image editor free no sign up",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "google ai image editor": {
+      "keyword": "google ai image editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "best free ai image editor": {
+      "keyword": "best free ai image editor",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai photo editor no restrictions": {
+      "keyword": "ai photo editor no restrictions",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai image generator free no sign up": {
+      "keyword": "ai image generator free no sign up",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "comfyui": {
+      "keyword": "comfyui",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "free ai image editor with no restrictions online": {
+      "keyword": "free ai image editor with no restrictions online",
+      "depth": 2,
+      "parents": [
+        "ai image editor"
+      ],
+      "first_observed_at": "2026-12-01T12:19:13+00:00",
       "status": "QUEUED",
       "last_checked_at": null,
       "next_check_at": null,
@@ -85686,16 +87745,224 @@
       "observed_at": "2026-11-28T04:59:48+00:00",
       "formatted_value": "40",
       "value": 40
+    },
+    {
+      "parent": "ai image editor",
+      "child": "janitor ai",
+      "type": "rising",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "+110%",
+      "value": 110
+    },
+    {
+      "parent": "ai image editor",
+      "child": "best free ai image editor with no restrictions online",
+      "type": "rising",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "+60%",
+      "value": 60
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free ai",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "100",
+      "value": 100
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free image editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "100",
+      "value": 100
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free image editor ai",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "99",
+      "value": 99
+    },
+    {
+      "parent": "ai image editor",
+      "child": "image to image",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "41",
+      "value": 41
+    },
+    {
+      "parent": "ai image editor",
+      "child": "photo editor ai",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "34",
+      "value": 34
+    },
+    {
+      "parent": "ai image editor",
+      "child": "photo editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "33",
+      "value": 33
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai image editor no restrictions",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "30",
+      "value": 30
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free ai image generator",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "21",
+      "value": 21
+    },
+    {
+      "parent": "ai image editor",
+      "child": "best ai image editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "19",
+      "value": 19
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai image editor no sign up",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "17",
+      "value": 17
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free photo editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "16",
+      "value": 16
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free ai photo editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "16",
+      "value": 16
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai video editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "15",
+      "value": 15
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai image editor free no sign up",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "13",
+      "value": 13
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai photo generator",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "11",
+      "value": 11
+    },
+    {
+      "parent": "ai image editor",
+      "child": "google ai image editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "9",
+      "value": 9
+    },
+    {
+      "parent": "ai image editor",
+      "child": "best free ai image editor",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "7",
+      "value": 7
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai photo editor no restrictions",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "4",
+      "value": 4
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai image generator free no sign up",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "3",
+      "value": 3
+    },
+    {
+      "parent": "ai image editor",
+      "child": "ai image detector",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "2",
+      "value": 2
+    },
+    {
+      "parent": "ai image editor",
+      "child": "comfyui",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "2",
+      "value": 2
+    },
+    {
+      "parent": "ai image editor",
+      "child": "free ai image editor with no restrictions online",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "2",
+      "value": 2
+    },
+    {
+      "parent": "ai image editor",
+      "child": "best free ai image editor with no restrictions online",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "1",
+      "value": 1
+    },
+    {
+      "parent": "ai image editor",
+      "child": "janitor ai",
+      "type": "top",
+      "observed_at": "2026-12-01T12:19:13+00:00",
+      "formatted_value": "<1",
+      "value": 0
     }
   ],
   "last_run": {
-    "checked_at": "2026-11-30T04:32:02+00:00",
-    "new_seeds": 23,
-    "attempted": 1,
-    "success": 0,
-    "new_terms": 0,
-    "rate_limited": true,
-    "queued": 4188,
+    "checked_at": "2026-12-01T12:19:13+00:00",
+    "new_seeds": 40,
+    "attempted": 3,
+    "success": 3,
+    "new_terms": 19,
+    "rate_limited": false,
+    "queued": 4245,
     "mode": "LIVE_HTTP"
   }
 }
