@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-11-30**
+Report date: **2026-12-01**
 
-- URL rows reviewed: **27**
-- Distinct URL observations: **27**
-- Keyword candidates preserved (including earlier scans): **3877**
-- Keywords without verified Trends evidence: **3877**
+- URL rows reviewed: **49**
+- Distinct URL observations: **49**
+- Keyword candidates preserved (including earlier scans): **3917**
+- Keywords without verified Trends evidence: **3917**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,11 +13,12 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **365 elevator ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/365-elevator-ai-trend
 - **mexico pterodactyl ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/mexico-pterodactyl-ai-trend
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
-- **365 elevator ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/365-elevator-ai-trend
+- **q50 sweater weather ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/q50-sweater-weather-ai
 - **love handstand ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/love-handstand-ai-video
 - **eight legends trend tutorial** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/eight-legends-trend-tutorial
 - **zany dance ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/zany-dance-ai-video
@@ -32,4 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **wwe ai fight video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/wwe-ai-fight-video
 - **wow you can really dance f1 driver ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/wow-you-can-really-dance-f1-driver-ai-trend
 - **stones to castle video editing tutorial** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/stones-to-castle-video-editing-tutorial
-- **ray ray wants answers ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/ray-ray-wants-answers-ai-video
