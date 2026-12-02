@@ -1,9 +1,9 @@
 # 新词机会报告 · AI 视频
 
-- 检查时间（UTC）：**2026-12-01T12:19:17+00:00**
-- 全部候选节点：**4299**
-- 高优先级：**5**
-- 排除明显噪音：**1415**
+- 检查时间（UTC）：**2026-12-02T18:33:48+00:00**
+- 全部候选节点：**4373**
+- 高优先级：**4**
+- 排除明显噪音：**1442**
 - 本轮真实 SERP 请求：**0**
 - 已核验前十结果：**0**
 - SERP 凭证可用：**否**
@@ -15,7 +15,6 @@
 | 关键词 | 研究分 | 相关查询涨幅 | SERP | 决策 |
 |---|---:|---|---|---|
 | [canva ai video generator](https://www.google.com/search?q=canva+ai+video+generator&gl=us&hl=en) | 90 | 60.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
-| [darlink image to video](https://www.google.com/search?q=darlink+image+to+video&gl=us&hl=en) | 90 | 120.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [image to video ai with prompt online free](https://www.google.com/search?q=image+to+video+ai+with+prompt+online+free&gl=us&hl=en) | 84 | 251300.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [image to video ai free unlimited without login](https://www.google.com/search?q=image+to+video+ai+free+unlimited+without+login&gl=us&hl=en) | 79 | 110.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
 | [ai rapper voice generator free](https://www.google.com/search?q=ai+rapper+voice+generator+free&gl=us&hl=en) | 62 | 19800.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
@@ -23,9 +22,9 @@
 ## 完整分类统计
 | 状态 | 数量 |
 |---|---:|
-| EXCLUDED_NOISE | 1415 |
-| HIGH_PRIORITY_RESEARCH | 5 |
-| RESEARCH_QUEUE | 2728 |
+| EXCLUDED_NOISE | 1442 |
+| HIGH_PRIORITY_RESEARCH | 4 |
+| RESEARCH_QUEUE | 2776 |
 | WATCH_ONLY | 151 |
 
 注意：首次观察并不等于关键词刚诞生。仅相关查询暴涨不能证明真实可获得流量。
