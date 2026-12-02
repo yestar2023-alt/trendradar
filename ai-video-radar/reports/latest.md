@@ -1,61 +1,61 @@
-# AI 视频新增词日报 | 2026-12-01（北京时间）
+# AI 视频新增词日报 | 2026-12-03（北京时间）
 
 - 本次完成检查：16 个频道；失败/不可用：4 个频道
-- **有历史快照比对的新 URL：49 条（当日累计，非真实网页发布日期）**
-- **本轮扫描额外发现：49 条 URL**
+- **有历史快照比对的新 URL：119 条（当日累计，非真实网页发布日期）**
+- **本轮扫描额外发现：119 条 URL**
 - **需核实的新关键词候选（跨站均衡核验）：30 个**
-- **本次核验详情页：30 条，覆盖 5 个有候选的来源**（每日归档池 49 条；不限于本次新发现）
-- **本轮原始URL全量明细存档：49 条**（如非零，可查看 `reports/2026-12-01-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
+- **本次核验详情页：30 条，覆盖 4 个有候选的来源**（每日归档池 119 条；不限于本次新发现）
+- **本轮原始URL全量明细存档：119 条**（如非零，可查看 `reports/2026-12-03-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
 
 ## 候选新词（基于 URL 差集，热度尚未核实）
 
 | 首次发现 | 候选规范词 | 网站 | 新出现的链接 | 检测类型 |
 |---|---|---|---|---|
-| 2026-12-01 | the mariah carey it s a wrap ai video duo dance | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-mariah-carey-its-a-wrap-ai-video) | 模板列表首次出现 |
-| 2026-11-22 | capcut new trending song | CapCut Trending | [页面1](https://www.capcut.com/template-detail/Slow-Motion-share-capcut-slowmotion-newtemplate/7399615679307009335) | 模板列表首次出现 |
-| 2026-12-01 | ai football rap battle trend you vs your rival | MakeViral | [页面1](https://www.makeviral.ai/templates/ai-football-rap-battle) | 进入 Sitemap |
-| 2026-12-01 | christmas photoshoot for three friends make a retro video | Zooop | [页面1](https://zooop.ai/blog/christmas-friends-photoshoot-guide) | 进入 Sitemap |
-| 2026-12-01 | 365 elevator ai trend two photo video prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/365-elevator-ai-trend) | 进入 Sitemap |
-| 2026-11-10 | capcut log vul hate h | CapCut Trending | [页面1](https://www.capcut.com/template-detail/attitude-sigma-ncvlogger17-trending-slowmo/7573615359832427792) | 模板列表首次出现 |
-| 2026-12-01 | ainsi bas la vida ai trend lip sync indila s song | MakeViral | [页面1](https://www.makeviral.ai/templates/ainsi-bas-la-vida-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | christmas photo booth strip make four frames from two photos | Zooop | [页面1](https://zooop.ai/blog/christmas-photobooth-duo-guide) | 进入 Sitemap |
-| 2026-12-01 | babydoll ai dance solo duo and pet video prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/babydoll-ai-dance) | 进入 Sitemap |
-| 2026-11-05 | capcut trend | CapCut Trending | [页面1](https://www.capcut.com/template-detail/newtemplate/7674098257236118805) | 模板列表首次出现 |
-| 2026-12-01 | angel bite dance ai trend txt challenge from one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/angel-bite-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | christmas photoshoot ai video for three | Zooop | [页面1](https://zooop.ai/templates/video/christmas-studio-portraits) | 进入 Sitemap |
-| 2026-12-01 | glove knock filter create a playful boxing glove video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/glove-knock-filter) | 进入 Sitemap |
-| 2026-12-01 | capcut rag rag woh | CapCut Trending | [页面1](https://www.capcut.com/template-detail/romanfx-new-template-viral/7573721589477297425) | 模板列表首次出现 |
-| 2026-12-01 | charlie brown dance ai trend peanuts dance from photos | MakeViral | [页面1](https://www.makeviral.ai/templates/charlie-brown-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | ai christmas photo booth strip for two | Zooop | [页面1](https://zooop.ai/templates/image/christmas-photobooth-duo) | 进入 Sitemap |
-| 2026-12-01 | horror girlfriend dance a spooky date with a funny escape | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/horror-girlfriend-dance) | 进入 Sitemap |
-| 2026-11-19 | capcut samjho na x wishes | CapCut Trending | [页面1](https://www.capcut.com/template-detail/slomotemplate-CreateTask-viraltemplate-newtemplate/7564743649842744581) | 模板列表首次出现 |
-| 2026-12-01 | end of beginning ai trend sing the fire pit high note | MakeViral | [页面1](https://www.makeviral.ai/templates/end-of-beginning-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | pehla pyaar hai trend slow motion ai prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/pehla-pyaar-hai-trend) | 模板列表首次出现 |
-| 2026-12-01 | capcut on top new slowmo | CapCut Trending | [页面1](https://www.capcut.com/template-detail/slowmo-gangster-trendcapcut-viraltiktok-fyp/7587303356557774133) | 模板列表首次出现 |
-| 2026-12-01 | funny ai dance trend make your photo do the jump dance | MakeViral | [页面1](https://www.makeviral.ai/templates/funny-ai-dance-barn-jump-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | ai christmas talking wishes avatar greetings | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-christmas-talking-wishes) | 进入 Sitemap |
-| 2026-11-22 | capcut uttay dekh slowmo | CapCut Trending | [页面1](https://www.capcut.com/template-detail/trendingcapcut-viraltiktok-slowmo-gangster-fyp/7589342336199511349) | 模板列表首次出现 |
-| 2026-12-01 | gee dance ai trend girls generation duo from 2 photos | MakeViral | [页面1](https://www.makeviral.ai/templates/gee-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | aura flex ai video patrick jane inspired style | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/aura-flex-ai-video) | 进入 Sitemap |
-| 2026-12-01 | capcut shayri slowmotion | CapCut Trending | [页面1](https://www.capcut.com/template-detail/viral-capcut-slowmo-fyp-trend/7645211341908741396) | 模板列表首次出现 |
-| 2026-12-01 | hello december ai trend your photo in a festive frame | MakeViral | [页面1](https://www.makeviral.ai/templates/hello-december-ai-trend) | 进入 Sitemap |
-| 2026-12-01 | baby ganesha krishna ai prompt a joyful himalayan stream scene | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/baby-ganesha-krishna-ai-prompt) | 进入 Sitemap |
-| 2026-10-23 | capcut trending slowmo | CapCut Trending | [页面1](https://www.capcut.com/template-detail/viral-fyp-foryou/7598593090240269573) | 模板列表首次出现 |
+| 2026-12-03 | the illit it s me ai video 5 people | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-illit-its-me-ai-video) | 进入 Sitemap |
+| 2026-12-03 | aura flex trend flex aura ai video from one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/aura-flex-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | 50 cent ai video ai dance rap video | Media.io | [页面1](https://www.media.io/ai/explore/zone/50-cent-ai-video-generator) | 进入 Sitemap |
+| 2026-12-03 | 500 days of summer trend with an elevator meet cute | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/500-days-of-summer-meme-generator) | 模板列表首次出现 |
+| 2026-12-01 | the mariah carey it s a wrap ai video duo dance | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-mariah-carey-its-a-wrap-ai-video) | 进入 Sitemap |
+| 2026-12-03 | 123 78 dance ai trend do the boynextdoor pair dance | MakeViral | [页面1](https://www.makeviral.ai/templates/boynextdoor-123-78-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | ai celebrity autograph video | Media.io | [页面1](https://www.media.io/ai/explore/zone/ai-celebrity-autograph-signing-video-generator) | 进入 Sitemap |
+| 2026-12-03 | baile de rod y odette ai dance with two friends | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/baile-de-rod-y-odette-ai-dance) | 进入 Sitemap |
+| 2026-12-03 | 아일릿 잇츠미 it s me ai 댄스 영상 만들기 친구 5명 | Summrs | [页面1](https://www.summrs.com/blog/illit-its-me-ai-group-video) | 进入 Sitemap |
+| 2026-12-03 | bratz ai trend turn you and your bestie into dancing dolls | MakeViral | [页面1](https://www.makeviral.ai/templates/bratz-doll-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | anone daisuki dance ai video | Media.io | [页面1](https://www.media.io/ai/explore/zone/anone-daisuki-dance-ai-video-generator) | 进入 Sitemap |
+| 2026-12-03 | desi batman trend make the rural superhero parody | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/desi-batman-trend) | 进入 Sitemap |
+| 2026-12-03 | gta 6 feng shui trend your room with the bed on the ceiling | MakeViral | [页面1](https://www.makeviral.ai/templates/feng-shui-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | babydoll ai dance | Media.io | [页面1](https://www.media.io/ai/explore/zone/babydoll-ai-dance-generator) | 进入 Sitemap |
+| 2026-12-03 | husky presses button make the elevator lobby skit | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/dog-elevator-prank-ai-video) | 模板列表首次出现 |
+| 2026-12-03 | fullychop ai trend takis fully chop ai video from a photo | MakeViral | [页面1](https://www.makeviral.ai/templates/fullychop-ai-trend) | 进入 Sitemap |
+| 2026-11-27 | baile de rod y odette ai dance video | Media.io | [页面1](https://www.media.io/ai/explore/zone/baile-de-rod-y-odette-ai-dance) | 进入 Sitemap |
+| 2026-12-03 | indian christmas music trend ai video prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/indian-christmas-music-trend) | 进入 Sitemap |
+| 2026-12-03 | gta 6 trailer couple ai trend put you two in the trailer | MakeViral | [页面1](https://www.makeviral.ai/templates/gta-6-trailer-couple-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | banana leaf flying ai video prompt | Media.io | [页面1](https://www.media.io/ai/explore/zone/banana-leaf-flying-ai-video-generator) | 进入 Sitemap |
+| 2026-12-03 | laisse tomber les filles trend with a giant eye projection | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/laisse-tomber-les-filles-trend) | 模板列表首次出现 |
+| 2026-12-03 | he wanna pay full price ai trend star in bubu mobile | MakeViral | [页面1](https://www.makeviral.ai/templates/he-wanna-pay-full-price-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | beat it soccer fail ai video prompts | Media.io | [页面1](https://www.media.io/ai/explore/zone/beat-it-soccer-fail-ai-video-trend) | 进入 Sitemap |
+| 2026-12-03 | olly olly ai dance with a loose solo groove | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/olly-olly-ai-dance) | 模板列表首次出现 |
+| 2026-12-03 | i want dreads ai trend told him not to move haircut | MakeViral | [页面1](https://www.makeviral.ai/templates/i-want-dreads-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | brooklyn 99 tell me why ai video trend | Media.io | [页面1](https://www.media.io/ai/explore/zone/brooklyn-99-tell-me-why-ai-video-trend) | 进入 Sitemap |
+| 2026-12-01 | pehla pyaar hai trend slow motion ai prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/pehla-pyaar-hai-trend) | 进入 Sitemap |
+| 2026-12-03 | i want you back dance trend ai duo from your photos | MakeViral | [页面1](https://www.makeviral.ai/templates/i-want-you-back-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | bully maguire dance ai create ai dance videos from photos | Media.io | [页面1](https://www.media.io/ai/explore/zone/bully-maguire-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-03 | santa tell me dance video with a three person holiday routine | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/santa-tell-me-dance) | 模板列表首次出现 |
 
 > 注意：这里的“新增”是自上次**成功快照**以来新增的 URL，不等于网页在当天发布；发现词 ≠ 已确认爆火。
 
 ## 可点开的核查入口（供运营核实趋势和竞品）
 
+- **the illit it s me ai video 5 people**： [TikTok](https://www.tiktok.com/search?q=the+illit+it+s+me+ai+video+5+people) · [YouTube](https://www.youtube.com/results?search_query=the+illit+it+s+me+ai+video+5+people) · [Google](https://www.google.com/search?q=the+illit+it+s+me+ai+video+5+people) · [Google Trends](https://trends.google.com/trends/explore?q=the+illit+it+s+me+ai+video+5+people)
+- **aura flex trend flex aura ai video from one photo**： [TikTok](https://www.tiktok.com/search?q=aura+flex+trend+flex+aura+ai+video+from+one+photo) · [YouTube](https://www.youtube.com/results?search_query=aura+flex+trend+flex+aura+ai+video+from+one+photo) · [Google](https://www.google.com/search?q=aura+flex+trend+flex+aura+ai+video+from+one+photo) · [Google Trends](https://trends.google.com/trends/explore?q=aura+flex+trend+flex+aura+ai+video+from+one+photo)
+- **50 cent ai video ai dance rap video**： [TikTok](https://www.tiktok.com/search?q=50+cent+ai+video+ai+dance+rap+video) · [YouTube](https://www.youtube.com/results?search_query=50+cent+ai+video+ai+dance+rap+video) · [Google](https://www.google.com/search?q=50+cent+ai+video+ai+dance+rap+video) · [Google Trends](https://trends.google.com/trends/explore?q=50+cent+ai+video+ai+dance+rap+video)
+- **500 days of summer trend with an elevator meet cute**： [TikTok](https://www.tiktok.com/search?q=500+days+of+summer+trend+with+an+elevator+meet+cute) · [YouTube](https://www.youtube.com/results?search_query=500+days+of+summer+trend+with+an+elevator+meet+cute) · [Google](https://www.google.com/search?q=500+days+of+summer+trend+with+an+elevator+meet+cute) · [Google Trends](https://trends.google.com/trends/explore?q=500+days+of+summer+trend+with+an+elevator+meet+cute)
 - **the mariah carey it s a wrap ai video duo dance**： [TikTok](https://www.tiktok.com/search?q=the+mariah+carey+it+s+a+wrap+ai+video+duo+dance) · [YouTube](https://www.youtube.com/results?search_query=the+mariah+carey+it+s+a+wrap+ai+video+duo+dance) · [Google](https://www.google.com/search?q=the+mariah+carey+it+s+a+wrap+ai+video+duo+dance) · [Google Trends](https://trends.google.com/trends/explore?q=the+mariah+carey+it+s+a+wrap+ai+video+duo+dance)
-- **capcut new trending song**： [TikTok](https://www.tiktok.com/search?q=capcut+new+trending+song) · [YouTube](https://www.youtube.com/results?search_query=capcut+new+trending+song) · [Google](https://www.google.com/search?q=capcut+new+trending+song) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+new+trending+song)
-- **ai football rap battle trend you vs your rival**： [TikTok](https://www.tiktok.com/search?q=ai+football+rap+battle+trend+you+vs+your+rival) · [YouTube](https://www.youtube.com/results?search_query=ai+football+rap+battle+trend+you+vs+your+rival) · [Google](https://www.google.com/search?q=ai+football+rap+battle+trend+you+vs+your+rival) · [Google Trends](https://trends.google.com/trends/explore?q=ai+football+rap+battle+trend+you+vs+your+rival)
-- **christmas photoshoot for three friends make a retro video**： [TikTok](https://www.tiktok.com/search?q=christmas+photoshoot+for+three+friends+make+a+retro+video) · [YouTube](https://www.youtube.com/results?search_query=christmas+photoshoot+for+three+friends+make+a+retro+video) · [Google](https://www.google.com/search?q=christmas+photoshoot+for+three+friends+make+a+retro+video) · [Google Trends](https://trends.google.com/trends/explore?q=christmas+photoshoot+for+three+friends+make+a+retro+video)
-- **365 elevator ai trend two photo video prompts**： [TikTok](https://www.tiktok.com/search?q=365+elevator+ai+trend+two+photo+video+prompts) · [YouTube](https://www.youtube.com/results?search_query=365+elevator+ai+trend+two+photo+video+prompts) · [Google](https://www.google.com/search?q=365+elevator+ai+trend+two+photo+video+prompts) · [Google Trends](https://trends.google.com/trends/explore?q=365+elevator+ai+trend+two+photo+video+prompts)
-- **capcut log vul hate h**： [TikTok](https://www.tiktok.com/search?q=capcut+log+vul+hate+h) · [YouTube](https://www.youtube.com/results?search_query=capcut+log+vul+hate+h) · [Google](https://www.google.com/search?q=capcut+log+vul+hate+h) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+log+vul+hate+h)
-- **ainsi bas la vida ai trend lip sync indila s song**： [TikTok](https://www.tiktok.com/search?q=ainsi+bas+la+vida+ai+trend+lip+sync+indila+s+song) · [YouTube](https://www.youtube.com/results?search_query=ainsi+bas+la+vida+ai+trend+lip+sync+indila+s+song) · [Google](https://www.google.com/search?q=ainsi+bas+la+vida+ai+trend+lip+sync+indila+s+song) · [Google Trends](https://trends.google.com/trends/explore?q=ainsi+bas+la+vida+ai+trend+lip+sync+indila+s+song)
-- **christmas photo booth strip make four frames from two photos**： [TikTok](https://www.tiktok.com/search?q=christmas+photo+booth+strip+make+four+frames+from+two+photos) · [YouTube](https://www.youtube.com/results?search_query=christmas+photo+booth+strip+make+four+frames+from+two+photos) · [Google](https://www.google.com/search?q=christmas+photo+booth+strip+make+four+frames+from+two+photos) · [Google Trends](https://trends.google.com/trends/explore?q=christmas+photo+booth+strip+make+four+frames+from+two+photos)
-- **babydoll ai dance solo duo and pet video prompts**： [TikTok](https://www.tiktok.com/search?q=babydoll+ai+dance+solo+duo+and+pet+video+prompts) · [YouTube](https://www.youtube.com/results?search_query=babydoll+ai+dance+solo+duo+and+pet+video+prompts) · [Google](https://www.google.com/search?q=babydoll+ai+dance+solo+duo+and+pet+video+prompts) · [Google Trends](https://trends.google.com/trends/explore?q=babydoll+ai+dance+solo+duo+and+pet+video+prompts)
-- **capcut trend**： [TikTok](https://www.tiktok.com/search?q=capcut+trend) · [YouTube](https://www.youtube.com/results?search_query=capcut+trend) · [Google](https://www.google.com/search?q=capcut+trend) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+trend)
+- **123 78 dance ai trend do the boynextdoor pair dance**： [TikTok](https://www.tiktok.com/search?q=123+78+dance+ai+trend+do+the+boynextdoor+pair+dance) · [YouTube](https://www.youtube.com/results?search_query=123+78+dance+ai+trend+do+the+boynextdoor+pair+dance) · [Google](https://www.google.com/search?q=123+78+dance+ai+trend+do+the+boynextdoor+pair+dance) · [Google Trends](https://trends.google.com/trends/explore?q=123+78+dance+ai+trend+do+the+boynextdoor+pair+dance)
+- **ai celebrity autograph video**： [TikTok](https://www.tiktok.com/search?q=ai+celebrity+autograph+video) · [YouTube](https://www.youtube.com/results?search_query=ai+celebrity+autograph+video) · [Google](https://www.google.com/search?q=ai+celebrity+autograph+video) · [Google Trends](https://trends.google.com/trends/explore?q=ai+celebrity+autograph+video)
+- **baile de rod y odette ai dance with two friends**： [TikTok](https://www.tiktok.com/search?q=baile+de+rod+y+odette+ai+dance+with+two+friends) · [YouTube](https://www.youtube.com/results?search_query=baile+de+rod+y+odette+ai+dance+with+two+friends) · [Google](https://www.google.com/search?q=baile+de+rod+y+odette+ai+dance+with+two+friends) · [Google Trends](https://trends.google.com/trends/explore?q=baile+de+rod+y+odette+ai+dance+with+two+friends)
+- **아일릿 잇츠미 it s me ai 댄스 영상 만들기 친구 5명**： [TikTok](https://www.tiktok.com/search?q=%EC%95%84%EC%9D%BC%EB%A6%BF+%EC%9E%87%EC%B8%A0%EB%AF%B8+it+s+me+ai+%EB%8C%84%EC%8A%A4+%EC%98%81%EC%83%81+%EB%A7%8C%EB%93%A4%EA%B8%B0+%EC%B9%9C%EA%B5%AC+5%EB%AA%85) · [YouTube](https://www.youtube.com/results?search_query=%EC%95%84%EC%9D%BC%EB%A6%BF+%EC%9E%87%EC%B8%A0%EB%AF%B8+it+s+me+ai+%EB%8C%84%EC%8A%A4+%EC%98%81%EC%83%81+%EB%A7%8C%EB%93%A4%EA%B8%B0+%EC%B9%9C%EA%B5%AC+5%EB%AA%85) · [Google](https://www.google.com/search?q=%EC%95%84%EC%9D%BC%EB%A6%BF+%EC%9E%87%EC%B8%A0%EB%AF%B8+it+s+me+ai+%EB%8C%84%EC%8A%A4+%EC%98%81%EC%83%81+%EB%A7%8C%EB%93%A4%EA%B8%B0+%EC%B9%9C%EA%B5%AC+5%EB%AA%85) · [Google Trends](https://trends.google.com/trends/explore?q=%EC%95%84%EC%9D%BC%EB%A6%BF+%EC%9E%87%EC%B8%A0%EB%AF%B8+it+s+me+ai+%EB%8C%84%EC%8A%A4+%EC%98%81%EC%83%81+%EB%A7%8C%EB%93%A4%EA%B8%B0+%EC%B9%9C%EA%B5%AC+5%EB%AA%85)
+- **bratz ai trend turn you and your bestie into dancing dolls**： [TikTok](https://www.tiktok.com/search?q=bratz+ai+trend+turn+you+and+your+bestie+into+dancing+dolls) · [YouTube](https://www.youtube.com/results?search_query=bratz+ai+trend+turn+you+and+your+bestie+into+dancing+dolls) · [Google](https://www.google.com/search?q=bratz+ai+trend+turn+you+and+your+bestie+into+dancing+dolls) · [Google Trends](https://trends.google.com/trends/explore?q=bratz+ai+trend+turn+you+and+your+bestie+into+dancing+dolls)
 
 本期不输出未经验证的搜索量、视频播放数，也不为了凑足 Top 3 推荐旧词。
 
@@ -68,11 +68,29 @@
 
 | 候选词 | 月量 | 日量 | Intitle | KD | 所需外链 | KGR | EKGR | KDROI(%) | 数据推算说明 | 市场 | 数据来源/日期 | 状态 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|
+| the illit it s me ai video 5 people | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 50 cent ai video generator | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | the mariah carey it s a wrap ai video duo dance | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 123-78 dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai celebrity autograph video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| baile de rod y odette ai dance with two friends | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 아일릿 잇츠미 it s me ai 댄스 영상 만들기 친구 5명 | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| bratz ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| anone daisuki dance ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| babydoll ai dance | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| fullychop ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| baile de rod y odette ai dance video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| gta 6 trailer couple ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| banana leaf flying ai video prompt | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| he wanna pay full price ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| beat it soccer fail ai video prompts | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| olly olly ai dance with a loose solo groove | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| i want dreads ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| brooklyn 99 tell me why ai video trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| bully maguire dance ai create ai dance videos from photos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | ai football rap battle trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | 365 elevator ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | ainsi bas la vida ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| babydoll ai dance | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | angel bite dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | christmas photoshoot ai video for three | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | charlie brown dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
@@ -90,24 +108,6 @@
 | the migos avalanche ai video with three people | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | two shots of vodka meme ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | the super idol ai video with two people | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| flower in a hurricane dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| jcpenney photoshoot trend ai | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| lighter transition ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| q50 sweater weather ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| to me, my x-men ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| touch my body dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| waiter dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| washing machine transition ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| the to me my x men ai video the rallying cry | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 8 mile rap battle ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| colors of broken heart ai | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| eye on you j quellin ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| the will byers dance ai video with two people | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| bassa sababa animation ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| gta for girls ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| fully chop takis ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| düğün düeti ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| love handstand ai video template | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 
 可通过 \`data/keyword_metrics.csv\` 导入真实数据。全自动付费取数需单独启用，未启用时不编造数字。
 
@@ -115,16 +115,16 @@
 
 | 来源 | Sitemap | 模板/榜单列表 |
 |---|---|---|
-| Summrs | 133 relevant URLs in sitemap | 42 links from 2/2 listings |
+| Summrs | 136 relevant URLs in sitemap | 42 links from 2/2 listings |
 | TikTok Creative Center | not a sitemap-based feed | no server-rendered template links (possibly JS/login) |
 | CapCut Trending | not a sitemap-based feed | 70 links from 1/1 listings |
 | Viggle Meme | 9 relevant URLs in sitemap | 3 links from 1/1 listings |
 | Higgsfield Viral | 184 relevant URLs in sitemap | 27 links from 2/2 listings |
-| MakeViral | 803 relevant URLs in sitemap | 786 links from 2/2 listings |
+| MakeViral | 818 relevant URLs in sitemap | 801 links from 2/2 listings |
 | Zooop | 349 relevant URLs in sitemap | 98 links from 2/2 listings |
 | PixVerse | 0 relevant URLs in sitemap | no server-rendered template links (possibly JS/login) |
-| Media.io | 3160 relevant URLs in sitemap | 169 links from 3/3 listings |
-| Dreamina | 3158 relevant URLs in sitemap | 34 links from 2/2 listings |
+| Media.io | 3234 relevant URLs in sitemap | 167 links from 3/3 listings |
+| Dreamina | 3175 relevant URLs in sitemap | 38 links from 2/2 listings |
 
 逐站采集详情及基线/不可用状态见 [health-latest.csv](health-latest.csv)。频道不可用不等于 0 新增。
 
