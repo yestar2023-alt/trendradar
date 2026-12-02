@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-02 06:37
-- 数据库视频：1961；24小时内且有频道ID的非教程候选：145
-- 自动发现跨账号同名/同词线索：0
+- 最新成功快照（北京）：2026-12-03 05:33
+- 数据库视频：1777；24小时内且有频道ID的非教程候选：123
+- 自动发现跨账号同名/同词线索：2
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,7 +13,28 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-本轮没有足够具体且由两个独立作者共同使用的名字或标签。
+### 1. google flow
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Edit With Nitin | [Viral Dhanush Trend: Dhanush AI Video Prompt with Google Flow (Free)](https://www.youtube.com/watch?v=cvtdi6D5-q4) | 2026-12-02 21:47 | 2026-12-03 05:33 | 141 | 待多次采样 | 作者文字自述AI |
+| Jack AI | [Turn Simple Prompts Into VIRAL Giant Animal Videos! (ChatGPT + Google Flow)](https://www.youtube.com/watch?v=2wiYMsSXiiU) | 2026-12-02 06:16 | 2026-12-03 05:33 | 57 | 待多次采样 | 作者文字自述AI |
+
+### 2. #vairalvideo
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| STRUGGLE GMR | [bhai log ai video kaisa laga 🙏#viral #trending #vairalvideo #trend](https://www.youtube.com/watch?v=BihbAq93Xhk) | 2026-12-02 21:37 | 2026-12-03 05:33 | 6 | 待多次采样 | 作者文字自述AI |
+| Aicreations  | [#ai #anime #aivideo #aishorts #vairalvideo #trending #trendingshorts #trend #trendingvideo #values](https://www.youtube.com/watch?v=MFHLjgKggCE) | 2026-12-03 02:00 | 2026-12-03 05:33 | 4 | 待多次采样 | 作者文字自述AI |
+
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |

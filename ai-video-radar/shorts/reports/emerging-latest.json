@@ -1,11 +1,90 @@
 {
-  "generated_at": "2026-12-01T22:37:21.033850+00:00",
-  "source_snapshot_at": "2026-12-01T22:37:18Z",
-  "source_video_count": 1961,
-  "published_last_24h_with_channel": 145,
-  "shared_name_groups": 0,
+  "generated_at": "2026-12-02T21:33:16.706167+00:00",
+  "source_snapshot_at": "2026-12-02T21:33:14Z",
+  "source_video_count": 1777,
+  "published_last_24h_with_channel": 123,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [],
+  "cross_creator_groups": [
+    {
+      "anchor": "google flow",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Viral Dhanush Trend: Dhanush AI Video Prompt with Google Flow (Free)",
+          "channel": "Edit With Nitin",
+          "channel_id": "UCd6tQ6VBnAgQbBdyKY7-5og",
+          "url": "https://www.youtube.com/watch?v=cvtdi6D5-q4",
+          "published_at": "2026-12-02T13:47:30Z",
+          "first_seen_at": "2026-12-02T21:33:14Z",
+          "views": 141,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Turn Simple Prompts Into VIRAL Giant Animal Videos! (ChatGPT + Google Flow)",
+          "channel": "Jack AI",
+          "channel_id": "UCa5QQFEclbfyM46pwOwd_9w",
+          "url": "https://www.youtube.com/watch?v=2wiYMsSXiiU",
+          "published_at": "2026-12-01T22:16:14Z",
+          "first_seen_at": "2026-12-02T21:33:14Z",
+          "views": 57,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "turn"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "#vairalvideo",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "bhai log ai video kaisa laga 🙏#viral #trending #vairalvideo #trend",
+          "channel": "STRUGGLE GMR",
+          "channel_id": "UCEYGsMTRZDeQYNBmqMpM6nA",
+          "url": "https://www.youtube.com/watch?v=BihbAq93Xhk",
+          "published_at": "2026-12-02T13:37:12Z",
+          "first_seen_at": "2026-12-02T21:33:14Z",
+          "views": 6,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#ai #anime #aivideo #aishorts #vairalvideo #trending #trendingshorts #trend #trendingvideo #values",
+          "channel": "Aicreations ",
+          "channel_id": "UCDbJh1zfLM2K_yfV5MyYJjA",
+          "url": "https://www.youtube.com/watch?v=MFHLjgKggCE",
+          "published_at": "2026-12-02T18:00:58Z",
+          "first_seen_at": "2026-12-02T21:33:14Z",
+          "views": 4,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    }
+  ],
   "high_velocity_single_creator_watchlist": []
 }
