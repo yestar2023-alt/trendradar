@@ -1,6 +1,6 @@
 # AI 视频上游信号报告（YouTube Data API 试运行）
 
-- 抓取时间（北京时间）：2026-12-02 21:50
+- 抓取时间（北京时间）：2026-12-04 02:05
 - 成功频道：1/1
 - 失败/未配置频道：0/1
 - 经成功历史快照对比的首次观察视频：1
@@ -15,7 +15,7 @@
 
 | 首次观察（北京） | 原视频发布时间（北京） | 来源 | 链接 | 当前播放量 | 上次采样至今增长 |
 |---|---|---|---|---:|---:|
-| 2026-12-02 21:50 | 2026-12-02 08:31 | League of Legends Official | [rock solid #leagueoflegends #malphite](https://www.youtube.com/watch?v=50sxG0pt4x0) | 43248 | — |
+| 2026-12-04 02:05 | 2026-12-03 01:00 | League of Legends Official | [the buffest cannon minion of all time @Thebausffs](https://www.youtube.com/watch?v=D48_yLa0EJg) | 464931 | — |
 
 ## 审核规则
 
