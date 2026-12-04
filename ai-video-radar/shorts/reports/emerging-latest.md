@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-03 05:33
-- 数据库视频：1777；24小时内且有频道ID的非教程候选：123
-- 自动发现跨账号同名/同词线索：2
+- 最新成功快照（北京）：2026-12-04 09:04
+- 数据库视频：1649；24小时内且有频道ID的非教程候选：147
+- 自动发现跨账号同名/同词线索：4
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,27 +13,53 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. google flow
+### 1. all characters
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：7；其中AI文字自述频道：6；视频：7
+- 相同动作词：无；主文案复用比例：43%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Your Vishu | [🔥 Mr Bean All Cartoon Characters In Real Life / Real Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=2aPYrpO87pg) | 2026-12-03 20:02 | 2026-12-04 09:04 | 4671 | 待多次采样 | 作者文字自述AI |
+| Chhiya Toons | [Mr Bean All Cartoon Characters In Real Life / Real Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=8ShxxOmqaLE) | 2026-12-03 19:02 | 2026-12-04 09:04 | 2657 | 待多次采样 | 作者文字自述AI |
+| Official Uma_5c | [🔥 Mr Bean All Cartoon Characters in Real Life 😍 / Cute Child Look 👶 / AI Transformation ✨ Part 2](https://www.youtube.com/watch?v=jGE_IPnAVX0) | 2026-12-03 15:53 | 2026-12-04 09:04 | 684 | 待多次采样 | 作者文字自述AI |
+| Subham Varma official | [Shiva All Cartoon Characters Baby Version // Cute Baby Transformation / AI Cartoon](https://www.youtube.com/watch?v=6FbK-_orT-0) | 2026-12-03 13:35 | 2026-12-04 09:04 | 564 | 待多次采样 | AI制作未验证 |
+
+### 2. mr bean all characters
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：6；其中AI文字自述频道：6；视频：6
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Your Vishu | [🔥 Mr Bean All Cartoon Characters In Real Life / Real Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=2aPYrpO87pg) | 2026-12-03 20:02 | 2026-12-04 09:04 | 4671 | 待多次采样 | 作者文字自述AI |
+| Chhiya Toons | [Mr Bean All Cartoon Characters In Real Life / Real Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=8ShxxOmqaLE) | 2026-12-03 19:02 | 2026-12-04 09:04 | 2657 | 待多次采样 | 作者文字自述AI |
+| Official Uma_5c | [🔥 Mr Bean All Cartoon Characters in Real Life 😍 / Cute Child Look 👶 / AI Transformation ✨ Part 2](https://www.youtube.com/watch?v=jGE_IPnAVX0) | 2026-12-03 15:53 | 2026-12-04 09:04 | 684 | 待多次采样 | 作者文字自述AI |
+| Rajveer Yadav | [Mr. Bean All Characters in Real Life 😱 / Real Child Look Transformation / AI Generated Cartoon](https://www.youtube.com/watch?v=BsFWmdsNxPA) | 2026-12-03 13:08 | 2026-12-04 09:04 | 538 | 待多次采样 | 作者文字自述AI |
+
+### 3. bheem characters as barbie
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Edit With Nitin | [Viral Dhanush Trend: Dhanush AI Video Prompt with Google Flow (Free)](https://www.youtube.com/watch?v=cvtdi6D5-q4) | 2026-12-02 21:47 | 2026-12-03 05:33 | 141 | 待多次采样 | 作者文字自述AI |
-| Jack AI | [Turn Simple Prompts Into VIRAL Giant Animal Videos! (ChatGPT + Google Flow)](https://www.youtube.com/watch?v=2wiYMsSXiiU) | 2026-12-02 06:16 | 2026-12-03 05:33 | 57 | 待多次采样 | 作者文字自述AI |
+| SADIQIX | [Chhota Bheem Characters as Barbie Girl ♀️💖 / Bheem, Chutki, Kalia & Dholu Bholu Barbie Version](https://www.youtube.com/watch?v=-geb52AsXUQ) | 2026-12-03 12:54 | 2026-12-04 09:04 | 2361 | 待多次采样 | 作者文字自述AI |
+| SK TOONS | [Chhota Bheem Characters as Barbie Girls 😱😍 / Funny AI Transformation #shorts ](https://www.youtube.com/watch?v=4-bxqLpuWbw) | 2026-12-03 11:31 | 2026-12-04 09:04 | 119 | 待多次采样 | 作者文字自述AI |
 
-### 2. #vairalvideo
+### 4. bean all characters superhero
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| STRUGGLE GMR | [bhai log ai video kaisa laga 🙏#viral #trending #vairalvideo #trend](https://www.youtube.com/watch?v=BihbAq93Xhk) | 2026-12-02 21:37 | 2026-12-03 05:33 | 6 | 待多次采样 | 作者文字自述AI |
-| Aicreations  | [#ai #anime #aivideo #aishorts #vairalvideo #trending #trendingshorts #trend #trendingvideo #values](https://www.youtube.com/watch?v=MFHLjgKggCE) | 2026-12-03 02:00 | 2026-12-03 05:33 | 4 | 待多次采样 | 作者文字自述AI |
+| TURN TO REAL | [🔥 Mr Bean All Cartoon Characters In Real Life Superhero Look / Ai Generated Transformation ](https://www.youtube.com/watch?v=5ZAQqkM9_qU) | 2026-12-03 16:45 | 2026-12-04 09:04 | 283 | 待多次采样 | 作者文字自述AI |
+| Enjoyment_Mithun | [🔥 Mr Bean Cartoon All Characters In Superhero Version // Cartoon Ai Transformation](https://www.youtube.com/watch?v=xNJ7-8mRoEc) | 2026-12-03 13:30 | 2026-12-04 09:04 | 133 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
