@@ -1,11 +1,136 @@
 {
-  "generated_at": "2026-12-04T13:52:56.234278+00:00",
-  "source_snapshot_at": "2026-12-04T13:52:53Z",
-  "source_video_count": 1548,
-  "published_last_24h_with_channel": 157,
-  "shared_name_groups": 0,
+  "generated_at": "2026-12-04T23:15:11.972047+00:00",
+  "source_snapshot_at": "2026-12-04T23:15:08Z",
+  "source_video_count": 1592,
+  "published_last_24h_with_channel": 164,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [],
+  "cross_creator_groups": [
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 5,
+      "ai_claimed_channels": 4,
+      "video_count": 5,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.2,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "The Secret to Viral Sheru Bhai AI Reels Revealed 🤫🦁 #SheruBhai #AIContent #Shorts",
+          "channel": "TALKONITESH ",
+          "channel_id": "UC6MdyYFuUWw1NM8QJ7IQsew",
+          "url": "https://www.youtube.com/watch?v=NxLV39AoWJ0",
+          "published_at": "2026-12-04T02:51:33Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 2098,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "sheru bhai ka AI video 🦁 #viral #facts #sherubhaiai #aivideo #newtrend",
+          "channel": "Sheru_bhai_million",
+          "channel_id": "UCm0R5AT2oyp0g0b2l5uzNqw",
+          "url": "https://www.youtube.com/watch?v=vhr57bkmZMo",
+          "published_at": "2026-12-04T06:00:07Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 1310,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru bhai 😎🥰 | #shorts #viral #lovestory #ai #video #trend #song",
+          "channel": "Funwithsakura17",
+          "channel_id": "UCCW3Y431wg2NSdqqXDCvOiw",
+          "url": "https://www.youtube.com/watch?v=ru4nWLsUsdA",
+          "published_at": "2026-12-04T15:10:49Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 343,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "🦁 Sheru Bhai with trend 🍀# #aivideo # #trendingshorts #trend",
+          "channel": "Sheru_Bhai_trend ",
+          "channel_id": "UCAybz6RUKVap6yD2ZazGHrg",
+          "url": "https://www.youtube.com/watch?v=bd3Ij3WK1sI",
+          "published_at": "2026-12-04T15:27:26Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 33,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#dailyvlog",
+      "anchor_type": "tag",
+      "unique_channels": 3,
+      "ai_claimed_channels": 2,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Bikin gua panik aja!! #dellaseptt #comedy #dailyvlog #funny #funnyvideo #prank #trending #viral",
+          "channel": "Della Septiani",
+          "channel_id": "UCXp6Lje3TSxwWM4syrH3fEQ",
+          "url": "https://www.youtube.com/watch?v=r6K4I59H5sw",
+          "published_at": "2026-12-04T04:48:58Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 1460748,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "#youtubeshorts #trending #shorts #vlogger #vlog #dailyvlog #dailylife #aishorts #aivideo #ai #trend",
+          "channel": "Dimpal Aggrawal",
+          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
+          "url": "https://www.youtube.com/watch?v=dfCnSEhWSaU",
+          "published_at": "2026-12-04T16:14:23Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 63,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🌃 Poetic Elegance in a Midnight Saree #youtubeshorts #dailyvlog #trending #vlogger #aivideo #trend",
+          "channel": "Dimpal Agrawal",
+          "channel_id": "UC7Cm0pEEnHT4qoKLvBc2KfA",
+          "url": "https://www.youtube.com/watch?v=SEn1zQTENHY",
+          "published_at": "2026-12-04T16:04:04Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 54,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#youtubeshorts #dailyvlog #daillylife #vlogger #trending #aivideo #aishorts #ai #vlog #trend #shorts",
+          "channel": "Dimpal Aggrawal",
+          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
+          "url": "https://www.youtube.com/watch?v=e9nSawZd1OM",
+          "published_at": "2026-12-04T16:10:20Z",
+          "first_seen_at": "2026-12-04T23:15:08Z",
+          "views": 27,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    }
+  ],
   "high_velocity_single_creator_watchlist": []
 }
