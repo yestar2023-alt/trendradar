@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-05T07:44:32.564884+00:00",
-  "source_snapshot_at": "2026-12-05T07:44:29Z",
-  "snapshot_video_count": 1523,
-  "named_theme_count": 1,
+  "built_at": "2026-12-05T17:13:28.432774+00:00",
+  "source_snapshot_at": "2026-12-05T17:13:23Z",
+  "snapshot_video_count": 1537,
+  "named_theme_count": 2,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
   "themes": [
@@ -19,23 +19,56 @@
       "previous_evidence_url": "https://www.makeviral.ai/templates/gangnam-style-ai-dance",
       "videos": 1,
       "channel_count": 1,
-      "claimed_ai_creations": 1,
-      "independent_claimed_creator_count": 1,
-      "max_observed_views": 1680,
-      "first_observed_at": "2026-12-05T07:44:29Z",
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 34291,
+      "first_observed_at": "2026-12-05T17:13:23Z",
       "examples": [
         {
-          "video_id": "fRbFrz1mUoQ",
-          "title": "When a Cat Goes Gangnam Style! 😎🐱 | Cocoa's Epic Dance #Shorts #funnycats #catdance",
-          "url": "https://www.youtube.com/watch?v=fRbFrz1mUoQ",
-          "channel": "Tabby Coffee and Cocoa",
-          "channel_id": "UCmQ0zbZFMgwDf1YZQOrjQ0Q",
-          "published_at": "2026-12-04T10:32:59Z",
-          "first_seen_at": "2026-12-05T07:44:29Z",
-          "views": 1680,
+          "video_id": "k4uBUEuqHPc",
+          "title": "Gangnam Style Dance Remake by an AI Girl Group 🐎🔥 #shorts",
+          "url": "https://www.youtube.com/watch?v=k4uBUEuqHPc",
+          "channel": "ET",
+          "channel_id": "UCO344elXum9ZmyUueqO30og",
+          "published_at": "2026-12-05T04:35:38Z",
+          "first_seen_at": "2026-12-05T17:13:23Z",
+          "views": 34291,
           "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字/标签自述AI",
-          "creative_claimed": true
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    },
+    {
+      "theme_id": "jhinga_lala",
+      "name": "Jhinga Lala Hu Hu / 印度舞蹈搞笑旧梗",
+      "status": "已有玩法/不算今日新词",
+      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
+      "concept": "跟随现有口号/音乐进行搞笑短舞",
+      "input": "自有授权素材或本人肖像",
+      "risk": "音频版权、模仿素材授权与批量搬运",
+      "caution": "9月已有AI舞蹈作品；多个账号相同标题不等于新趋势首发或真正独立模仿",
+      "existing_before": "2026-09-15",
+      "previous_evidence_url": "https://www.youtube.com/watch?v=hFpsTmThUpo",
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 2232,
+      "first_observed_at": "2026-12-05T17:13:23Z",
+      "examples": [
+        {
+          "video_id": "3U0edR4hHxk",
+          "title": "Jhinga lala hu hu kaka dada mama 😂#funny​ #comedy​ #dance​ #ai​ #reels​ #youtubeshorts",
+          "url": "https://www.youtube.com/watch?v=3U0edR4hHxk",
+          "channel": "Cute Raahi's Dairy ",
+          "channel_id": "UCQCAyo0KXiTJcPzWIWAs-Ew",
+          "published_at": "2026-12-05T00:00:33Z",
+          "first_seen_at": "2026-12-05T17:13:23Z",
+          "views": 2232,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
         }
       ]
     }
