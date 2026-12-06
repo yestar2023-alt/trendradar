@@ -1,77 +1,10 @@
 {
-  "built_at": "2026-12-06T01:40:56.327830+00:00",
-  "source_snapshot_at": "2026-12-06T01:40:52Z",
-  "snapshot_video_count": 1619,
-  "named_theme_count": 2,
+  "built_at": "2026-12-06T13:28:50.317247+00:00",
+  "source_snapshot_at": "2026-12-06T13:28:46Z",
+  "snapshot_video_count": 1520,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "car_restoration",
-      "name": "Car Transformation / 废车变超跑",
-      "status": "仅候选/尚未确认新玩法",
-      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
-      "concept": "车辆从废旧到崭新的视觉变化",
-      "input": "一张车辆照片",
-      "risk": "汽车品牌/Logo 商标与真实维修误导",
-      "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
-      "existing_before": null,
-      "previous_evidence_url": null,
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 1639,
-      "first_observed_at": "2026-12-06T01:40:52Z",
-      "examples": [
-        {
-          "video_id": "77fkHbIQIAk",
-          "title": "From Muddy to Spotless! 😱🚗 | Incredible AI Car Transformation 🔥 #Shorts",
-          "url": "https://www.youtube.com/watch?v=77fkHbIQIAk",
-          "channel": "SBH TECH 35",
-          "channel_id": "UCy55jfVFWXTGrAS_6PE3sWQ",
-          "published_at": "2026-12-05T10:30:03Z",
-          "first_seen_at": "2026-12-06T01:40:52Z",
-          "views": 1639,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        }
-      ]
-    },
-    {
-      "theme_id": "gangnam_trio",
-      "name": "Gangnam Style AI Dance / 三人轮流跳舞",
-      "status": "已有玩法/不算今日新词",
-      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
-      "concept": "三人轮流跟随舞蹈动作",
-      "input": "一至三张成年人授权照片",
-      "risk": "歌曲音乐版权与原舞蹈素材授权",
-      "caution": "商业生成器已经存在；不能把同歌的不同舞蹈自动合并为单一模板",
-      "existing_before": "2026-10-12",
-      "previous_evidence_url": "https://www.makeviral.ai/templates/gangnam-style-ai-dance",
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 38194,
-      "first_observed_at": "2026-12-05T17:13:23Z",
-      "examples": [
-        {
-          "video_id": "k4uBUEuqHPc",
-          "title": "Gangnam Style Dance Remake by an AI Girl Group 🐎🔥 #shorts",
-          "url": "https://www.youtube.com/watch?v=k4uBUEuqHPc",
-          "channel": "ET",
-          "channel_id": "UCO344elXum9ZmyUueqO30og",
-          "published_at": "2026-12-05T04:35:38Z",
-          "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 38194,
-          "observed_growth_per_hour": 461.5,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }
