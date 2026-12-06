@@ -1,16 +1,16 @@
 # Free Google Trends Related Queries graph
 
-Checked: 2026-12-05T04:45:16+00:00
+Checked: 2026-12-06T04:19:40+00:00
 
 - Mode: LIVE_HTTP
-- New seed names imported: 23
-- Provider calls attempted: 1
-- Successful requests: 0
-- New related-query nodes: 0
-- Pending requests: 4413
-- Google throttled this run: True
-- Total graph nodes: 4469
-- Total parent-child edges: 737
+- New seed names imported: 11
+- Provider calls attempted: 3
+- Successful requests: 3
+- New related-query nodes: 1
+- Pending requests: 4423
+- Google throttled this run: False
+- Total graph nodes: 4481
+- Total parent-child edges: 745
 
 A Google Trends relative-interest value is NOT search volume.
 A related search query is NOT itself a verified SEO or build opportunity.
@@ -18,14 +18,6 @@ If a provider fails or returns no query, search demand is UNKNOWN, not zero.
 
 ## Recent discovered related queries (display only)
 
-- ai image editor -> photo editor ai (top, 34)
-- ai image editor -> photo editor (top, 33)
-- ai image editor -> ai image editor no restrictions (top, 30)
-- ai image editor -> free ai image generator (top, 21)
-- ai image editor -> best ai image editor (top, 19)
-- ai image editor -> ai image editor no sign up (top, 17)
-- ai image editor -> free photo editor (top, 16)
-- ai image editor -> free ai photo editor (top, 16)
 - ai image editor -> ai video editor (top, 15)
 - ai image editor -> ai image editor free no sign up (top, 13)
 - ai image editor -> ai photo generator (top, 11)
@@ -38,3 +30,11 @@ If a provider fails or returns no query, search demand is UNKNOWN, not zero.
 - ai image editor -> free ai image editor with no restrictions online (top, 2)
 - ai image editor -> best free ai image editor with no restrictions online (top, 1)
 - ai image editor -> janitor ai (top, <1)
+- gemini ai video generator -> seedance 2.5 (rising, Breakout)
+- gemini ai video generator -> google flow (rising, +100%)
+- gemini ai video generator -> claude ai (rising, +60%)
+- gemini ai video generator -> free ai video generator (top, 100)
+- gemini ai video generator -> claude ai (top, 16)
+- gemini ai video generator -> claude (top, 12)
+- gemini ai video generator -> google flow (top, 11)
+- gemini ai video generator -> seedance 2.5 (top, 3)

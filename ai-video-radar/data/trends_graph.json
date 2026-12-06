@@ -12178,7 +12178,8 @@
         "ai model",
         "ai animation",
         "ai logo generator",
-        "free ai video generator"
+        "free ai video generator",
+        "gemini ai video generator"
       ],
       "first_observed_at": "2026-11-12T16:17:11+00:00",
       "status": "QUEUED",
@@ -13779,7 +13780,8 @@
         "image to video ai generator",
         "free image to video generator",
         "best image to video ai",
-        "ai voice generator"
+        "ai voice generator",
+        "gemini ai video generator"
       ],
       "first_observed_at": "2026-11-12T16:17:11+00:00",
       "status": "CHECKED",
@@ -19839,7 +19841,8 @@
       "depth": 1,
       "parents": [
         "ai model",
-        "ai video maker"
+        "ai video maker",
+        "gemini ai video generator"
       ],
       "first_observed_at": "2026-11-13T08:52:42+00:00",
       "status": "QUEUED",
@@ -20251,7 +20254,8 @@
       "parents": [
         "ai animation",
         "free ai video generator",
-        "ai video maker"
+        "ai video maker",
+        "gemini ai video generator"
       ],
       "first_observed_at": "2026-11-13T08:52:42+00:00",
       "status": "QUEUED",
@@ -43228,13 +43232,65 @@
         "ai video generator"
       ],
       "first_observed_at": "2026-11-13",
-      "status": "RATE_LIMITED",
-      "last_checked_at": "2026-12-04T11:41:32+00:00",
-      "next_check_at": "2026-12-05T11:41:32+00:00",
-      "rising": [],
-      "top": [],
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-06T04:19:40+00:00",
+      "next_check_at": null,
+      "rising": [
+        {
+          "query": "seedance 2.5",
+          "value": 120650,
+          "formatted_value": "Breakout",
+          "link": "https://trends.google.com/trends/explore?q=seedance+2.5&date=now+7-d&geo=US"
+        },
+        {
+          "query": "google flow",
+          "value": 100,
+          "formatted_value": "+100%",
+          "link": "https://trends.google.com/trends/explore?q=google+flow&date=now+7-d&geo=US"
+        },
+        {
+          "query": "claude ai",
+          "value": 60,
+          "formatted_value": "+60%",
+          "link": "https://trends.google.com/trends/explore?q=claude+ai&date=now+7-d&geo=US"
+        }
+      ],
+      "top": [
+        {
+          "query": "free ai video generator",
+          "value": 100,
+          "formatted_value": "100",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+video+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "claude ai",
+          "value": 16,
+          "formatted_value": "16",
+          "link": "https://trends.google.com/trends/explore?q=claude+ai&date=now+7-d&geo=US"
+        },
+        {
+          "query": "claude",
+          "value": 12,
+          "formatted_value": "12",
+          "link": "https://trends.google.com/trends/explore?q=claude&date=now+7-d&geo=US"
+        },
+        {
+          "query": "google flow",
+          "value": 11,
+          "formatted_value": "11",
+          "link": "https://trends.google.com/trends/explore?q=google+flow&date=now+7-d&geo=US"
+        },
+        {
+          "query": "seedance 2.5",
+          "value": 3,
+          "formatted_value": "3",
+          "link": "https://trends.google.com/trends/explore?q=seedance+2.5&date=now+7-d&geo=US"
+        }
+      ],
       "interest_over_time": [],
-      "error": "Google refused a direct Trends request (HTTP 429)."
+      "error": "Google refused a direct Trends request (HTTP 429).",
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "gemini ai cinematic video prompt": {
       "keyword": "gemini ai cinematic video prompt",
@@ -57993,12 +58049,515 @@
         "ai voice generator"
       ],
       "first_observed_at": "2026-11-13",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-06T04:19:40+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [
+        {
+          "date": "2026-12-02T01:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T03:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T04:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T05:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T11:00:00+00:00",
+          "value": 100,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T19:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T20:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-02T23:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T00:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T01:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T03:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T04:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T05:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T19:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T20:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-03T23:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T00:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T01:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T03:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T04:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T05:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T19:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T20:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-04T23:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T00:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T01:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T03:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T04:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T05:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T06:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T07:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T17:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T19:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T20:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-05T23:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-06T00:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-06T01:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-06T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-06T03:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-06T04:00:00+00:00",
+          "value": 0,
+          "is_partial": true
+        }
+      ],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "ai character video editor": {
       "keyword": "ai character video editor",
@@ -60653,12 +61212,14 @@
         "ai gif"
       ],
       "first_observed_at": "2026-11-14T03:38:03+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-06T04:19:40+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "ai gifs": {
       "keyword": "ai gifs",
@@ -84203,6 +84764,153 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
+    },
+    "srk ai couple dance trend": {
+      "keyword": "srk ai couple dance trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "put the robot back on ai trend": {
+      "keyword": "put the robot back on ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "one day i will be just a memory ai trend": {
+      "keyword": "one day i will be just a memory ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "my 2026 exit song ai trend": {
+      "keyword": "my 2026 exit song ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "merry christmas everybody dance ai trend": {
+      "keyword": "merry christmas everybody dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "kiss n tell dance ai": {
+      "keyword": "kiss n tell dance ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "greys anatomy ai dance trend": {
+      "keyword": "greys anatomy ai dance trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "giant pet hug ai video guide": {
+      "keyword": "giant pet hug ai video guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "giant pet hug ai video": {
+      "keyword": "giant pet hug ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "funtik dancing cat ai trend": {
+      "keyword": "funtik dancing cat ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "cat vibing meme ai trend": {
+      "keyword": "cat vibing meme ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-06",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "google flow": {
+      "keyword": "google flow",
+      "depth": 1,
+      "parents": [
+        "gemini ai video generator"
+      ],
+      "first_observed_at": "2026-12-06T04:19:40+00:00",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
       "interest_over_time": []
     }
   },
@@ -90102,16 +90810,80 @@
       "observed_at": "2026-12-01T12:19:13+00:00",
       "formatted_value": "<1",
       "value": 0
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "seedance 2.5",
+      "type": "rising",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "Breakout",
+      "value": 120650
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "google flow",
+      "type": "rising",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "+100%",
+      "value": 100
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "claude ai",
+      "type": "rising",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "+60%",
+      "value": 60
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "free ai video generator",
+      "type": "top",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "100",
+      "value": 100
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "claude ai",
+      "type": "top",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "16",
+      "value": 16
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "claude",
+      "type": "top",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "12",
+      "value": 12
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "google flow",
+      "type": "top",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "11",
+      "value": 11
+    },
+    {
+      "parent": "gemini ai video generator",
+      "child": "seedance 2.5",
+      "type": "top",
+      "observed_at": "2026-12-06T04:19:40+00:00",
+      "formatted_value": "3",
+      "value": 3
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-05T04:45:16+00:00",
-    "new_seeds": 23,
-    "attempted": 1,
-    "success": 0,
-    "new_terms": 0,
-    "rate_limited": true,
-    "queued": 4413,
+    "checked_at": "2026-12-06T04:19:40+00:00",
+    "new_seeds": 11,
+    "attempted": 3,
+    "success": 3,
+    "new_terms": 1,
+    "rate_limited": false,
+    "queued": 4423,
     "mode": "LIVE_HTTP"
   }
 }
