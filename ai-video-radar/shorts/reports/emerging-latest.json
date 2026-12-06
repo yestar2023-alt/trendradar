@@ -1,11 +1,191 @@
 {
-  "generated_at": "2026-12-06T13:28:50.412264+00:00",
-  "source_snapshot_at": "2026-12-06T13:28:46Z",
-  "source_video_count": 1520,
-  "published_last_24h_with_channel": 170,
-  "shared_name_groups": 0,
+  "generated_at": "2026-12-06T22:46:30.733998+00:00",
+  "source_snapshot_at": "2026-12-06T22:46:27Z",
+  "source_video_count": 1594,
+  "published_last_24h_with_channel": 183,
+  "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [],
-  "high_velocity_single_creator_watchlist": []
+  "cross_creator_groups": [
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 4,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.25,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Sheru Bhai Ki Daadhi Kaat Di! 😱 | National Beard Championship AI Animated Story #ai #sheru #anime",
+          "channel": "Ai_Sphere5",
+          "channel_id": "UCCmxAigxx0tI03UP8Z_WcaQ",
+          "url": "https://www.youtube.com/watch?v=rc9hyT-9sAE",
+          "published_at": "2026-12-06T02:14:47Z",
+          "first_seen_at": "2026-12-06T13:28:46Z",
+          "views": 269152,
+          "observed_growth_per_hour": 28088.5,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🐯🔥 Create This Viral Sheru Bhai Love Story AI Video FREE! ❤️ #viral #sheru #lovestory",
+          "channel": "Aman Makes Things",
+          "channel_id": "UCpK9l8ll88nWcXqpMNHZHng",
+          "url": "https://www.youtube.com/watch?v=rJpHp2vEy8E",
+          "published_at": "2026-12-06T05:48:21Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 1810,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru bhai vs Rai star 👑 dono ke beech hai ek zabardast fan following challenge #viralreels #trend",
+          "channel": "ayeni gaming ff",
+          "channel_id": "UC-Y0-dGLFoEknrYW_Zh8m6g",
+          "url": "https://www.youtube.com/watch?v=fIgm1LX2bU0",
+          "published_at": "2026-12-06T14:30:26Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 613,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "SHERU BHAI JAIL MAI 😎🔥 #aivideo #trending #explore #explorepage #today #trend #viralvideos #viral",
+          "channel": "SHERU BHAI 😎🔥",
+          "channel_id": "UCAcc58PffRat8uZISh37b0w",
+          "url": "https://www.youtube.com/watch?v=I88u6G1bXYI",
+          "published_at": "2026-12-06T16:10:14Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 21,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#explorepage",
+      "anchor_type": "tag",
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Untitled New ai video 📸📸 #explore #trending #trend #explorepage #youtubeshorts #youtube #aishorts",
+          "channel": "Basic ff",
+          "channel_id": "UCA12L5bn9cpShEfDtgoKFtg",
+          "url": "https://www.youtube.com/watch?v=V2k0yiwLnBY",
+          "published_at": "2026-12-06T15:54:55Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 151,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "SHERU BHAI JAIL MAI 😎🔥 #aivideo #trending #explore #explorepage #today #trend #viralvideos #viral",
+          "channel": "SHERU BHAI 😎🔥",
+          "channel_id": "UCAcc58PffRat8uZISh37b0w",
+          "url": "https://www.youtube.com/watch?v=I88u6G1bXYI",
+          "published_at": "2026-12-06T16:10:14Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 21,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Dilruba Dilnasheen..❤️|Fact|newsong|#cakemaking#ai#aivideo #yt#shorts#short#trend #ytshorts#viral",
+          "channel": "Entertainment zone  ",
+          "channel_id": "UCJTZjHQrxLswhzS0OCU1a1Q",
+          "url": "https://www.youtube.com/watch?v=S6qO0munyf4",
+          "published_at": "2026-12-06T16:45:27Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 2,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#dailyvlog",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "possible_reuploads",
+      "near_duplicate_caption_fraction": 1.0,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 12,
+      "examples": [
+        {
+          "title": "#youtubeshorts #shorts #aivideo #aishorts #ai #trending #vlogger #vlog #dailyvlog #dailylife #trend",
+          "channel": "Dimpal Agrawal",
+          "channel_id": "UC7Cm0pEEnHT4qoKLvBc2KfA",
+          "url": "https://www.youtube.com/watch?v=x1JVKNc91IE",
+          "published_at": "2026-12-06T14:53:39Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 138,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#youtubeshorts #shorts #trending #trend #aivideo #aishorts #ai #dailyvlog #dailylife #vlogger #vlog",
+          "channel": "Dimpal Aggrawal",
+          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
+          "url": "https://www.youtube.com/watch?v=RKZzbjH08UM",
+          "published_at": "2026-12-06T14:05:42Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 73,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#youtubeshorts #dailyvlog #trending #vlogger #vlog #aivideo #dailylife #shorts #aishorts #trend #ai",
+          "channel": "Dimpal Aggrawal",
+          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
+          "url": "https://www.youtube.com/watch?v=vKuoo_hBaFE",
+          "published_at": "2026-12-06T14:44:16Z",
+          "first_seen_at": "2026-12-06T22:46:27Z",
+          "views": 2,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    }
+  ],
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "Sheru Bhai Ki Daadhi Kaat Di! 😱 | National Beard Championship AI Animated Story #ai #sheru #anime",
+      "channel": "Ai_Sphere5",
+      "channel_id": "UCCmxAigxx0tI03UP8Z_WcaQ",
+      "url": "https://www.youtube.com/watch?v=rc9hyT-9sAE",
+      "published_at": "2026-12-06T02:14:47Z",
+      "first_seen_at": "2026-12-06T13:28:46Z",
+      "views": 269152,
+      "observed_growth_per_hour": 28088.5,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "sheru bhai ki daadhi",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }
