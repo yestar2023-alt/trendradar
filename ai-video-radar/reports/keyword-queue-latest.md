@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-05**
+Report date: **2026-12-06**
 
-- URL rows reviewed: **30**
-- Distinct URL observations: **30**
-- Keyword candidates preserved (including earlier scans): **4087**
-- Keywords without verified Trends evidence: **4087**
+- URL rows reviewed: **12**
+- Distinct URL observations: **12**
+- Keyword candidates preserved (including earlier scans): **4098**
+- Keywords without verified Trends evidence: **4098**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -20,6 +20,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
+- **roast me spotify wrapped ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/roast-me-spotify-wrapped-ai
 - **4 wishes ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/4-wishes-ai-trend
 - **teach me how to dougie ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://dreamina.capcut.com/ai-video/teach-me-how-to-dougie-ai
 - **snake ai video prompt** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/snake-ai-video-prompt
@@ -32,4 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **eye on you jquellin ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/eye-on-you-jquellin-ai-video
 - **come and get it ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/come-and-get-it-ai-video
 - **cat singing happy birthday ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/cat-singing-happy-birthday-ai-video
-- **can i help you miss ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/can-i-help-you-miss-ai-video

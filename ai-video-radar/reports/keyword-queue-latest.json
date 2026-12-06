@@ -1,10 +1,10 @@
 {
-  "checked_date": "2026-12-05",
-  "input_url_rows": 30,
-  "unique_urls_in_batch": 30,
-  "audited_url_rows": 30,
-  "unique_keywords_in_ledger": 4087,
-  "pending_trends": 4087,
+  "checked_date": "2026-12-06",
+  "input_url_rows": 12,
+  "unique_urls_in_batch": 12,
+  "audited_url_rows": 12,
+  "unique_keywords_in_ledger": 4098,
+  "pending_trends": 4098,
   "keywords": {
     "hunger games faces in the sky": {
       "keyword": "hunger games faces in the sky",
@@ -233,6 +233,32 @@
           "url": "https://dreamina.capcut.com/ai-video/old-town-road-ai-video",
           "source": "Dreamina",
           "first_observed_date": "2026-11-15",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "roast me spotify wrapped ai": {
+      "keyword": "roast me spotify wrapped ai",
+      "first_observed_date": "2026-12-04",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/roast-me-spotify-wrapped-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-04",
+          "channel": "listing"
+        },
+        {
+          "url": "https://www.makeviral.ai/templates/roast-me-spotify-wrapped-ai",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
           "channel": "sitemap"
         }
       ]
@@ -2135,6 +2161,215 @@
         }
       ]
     },
+    "srk ai couple dance trend": {
+      "keyword": "srk ai couple dance trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/srk-ai-couple-dance-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "put the robot back on ai trend": {
+      "keyword": "put the robot back on ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/put-the-robot-back-on-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "one day i will be just a memory ai trend": {
+      "keyword": "one day i will be just a memory ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/one-day-i-will-be-just-a-memory-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "my 2026 exit song ai trend": {
+      "keyword": "my 2026 exit song ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/my-2026-exit-song-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "merry christmas everybody dance ai trend": {
+      "keyword": "merry christmas everybody dance ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/merry-christmas-everybody-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "kiss n tell dance ai": {
+      "keyword": "kiss n tell dance ai",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/kiss-n-tell-dance-ai",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "greys anatomy ai dance trend": {
+      "keyword": "greys anatomy ai dance trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/greys-anatomy-ai-dance-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "giant pet hug ai video guide": {
+      "keyword": "giant pet hug ai video guide",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/giant-pet-hug-ai-video-guide",
+          "source": "Zooop",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "giant pet hug ai video": {
+      "keyword": "giant pet hug ai video",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/giant-pet-hug-ai-video",
+          "source": "Zooop",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "funtik dancing cat ai trend": {
+      "keyword": "funtik dancing cat ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/funtik-dancing-cat-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "cat vibing meme ai trend": {
+      "keyword": "cat vibing meme ai trend",
+      "first_observed_date": "2026-12-06",
+      "last_observed_date": "2026-12-06",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/cat-vibing-meme-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-06",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "what is ai drama and how it works": {
       "keyword": "what is ai drama and how it works",
       "first_observed_date": "2026-12-04",
@@ -2974,25 +3209,6 @@
           "source": "MakeViral",
           "first_observed_date": "2026-12-04",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "roast me spotify wrapped ai": {
-      "keyword": "roast me spotify wrapped ai",
-      "first_observed_date": "2026-12-04",
-      "last_observed_date": "2026-12-04",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/roast-me-spotify-wrapped-ai",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-04",
-          "channel": "listing"
         }
       ]
     },
