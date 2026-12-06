@@ -1,7 +1,7 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-06 01:13
-- 数据库视频：1537；24小时内且有频道ID的非教程候选：191
+- 最新成功快照（北京）：2026-12-06 09:40
+- 数据库视频：1619；24小时内且有频道ID的非教程候选：204
 - 自动发现跨账号同名/同词线索：3
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
@@ -16,17 +16,17 @@
 ### 1. #cosplay
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：8；其中AI文字自述频道：4；视频：8
-- 相同动作词：无；主文案复用比例：12%；人工复核优先级分：35/100（并非SEO评分）
+- 独立频道：5；其中AI文字自述频道：4；视频：5
+- 相同动作词：无；主文案复用比例：20%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Eliason Henniger | [Her Little Jumps Are So Cute 😭🍭 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=_b4Mxbj_0Fg) | 2026-12-05 10:56 | 2026-12-06 01:13 | 25726 | 待多次采样 | 作者文字自述AI |
-| Denia Dozes Off | [Diamond ring or a grass ring? Denia chose... 💍 #Shorts](https://www.youtube.com/watch?v=ScswPef00nc) | 2026-12-05 07:26 | 2026-12-06 01:13 | 18715 | 待多次采样 | AI制作未验证 |
-| Aemeath Online | [Diamond ring or a grass ring? Aemeath chose... 💍 #Shorts](https://www.youtube.com/watch?v=IcGgtrQTKRw) | 2026-12-05 07:19 | 2026-12-06 01:13 | 17492 | 待多次采样 | AI制作未验证 |
-| Master Qingxiao | [Diamond ring or a grass ring? Qingxiao chose... 💍 #Shorts](https://www.youtube.com/watch?v=mhjqefkr2ZI) | 2026-12-05 07:21 | 2026-12-06 01:13 | 8929 | 待多次采样 | AI制作未验证 |
+| Eliason Henniger | [Her Little Jumps Are So Cute 😭🍭 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=_b4Mxbj_0Fg) | 2026-12-05 10:56 | 2026-12-06 01:13 | 56881 | 3,683.5 | 作者文字自述AI |
+| Flammone | [DA DOVE ARRIVA IL GAMBERETTO POLLO? #minecraft #gaming #didyouknow #meme #art](https://www.youtube.com/watch?v=Rhy5ScylvNw) | 2026-12-05 21:00 | 2026-12-06 09:40 | 16201 | 待多次采样 | AI制作未验证 |
+| Wyatt Hart | [Wait Until You See Who Ate It First 🦊🍪😂 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=yZdoJXf7B08) | 2026-12-05 13:32 | 2026-12-06 01:13 | 11679 | 966.7 | 作者文字自述AI |
+| Oliver Davis | [She Was Already Too Late 🦊🍪😭 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=GPZNvigakfs) | 2026-12-05 13:30 | 2026-12-06 01:13 | 10811 | 833.8 | 作者文字自述AI |
 
-### 2. sheru bhai
+### 2. all characters
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -34,19 +34,19 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Mimo_ai_4u | [Sheru bhai Aura🦁🤑 #sherubhaiai #ai #sheru #comedyshorts #viral #shorts](https://www.youtube.com/watch?v=h7ompiOKrDE) | 2026-12-05 09:24 | 2026-12-05 15:44 | 10074 | 854.6 | 作者文字自述AI |
-| Shaurya Singh | [Sheru bhai Dance 😂 #viral #trending #ai #avee_player #shorts #fyp](https://www.youtube.com/watch?v=r43Jb3-5xSs) | 2026-12-05 10:24 | 2026-12-06 01:13 | 1347 | 待多次采样 | 作者文字自述AI |
+| Tushar Longus Tv | [Motu Patlu All Characters in Baby Version! 👶😍 / Cutest AI Transformation](https://www.youtube.com/watch?v=xc-ZXD748Yw) | 2026-12-05 11:56 | 2026-12-06 09:40 | 1131 | 待多次采样 | 作者文字自述AI |
+| Your Arya Toons 2.0      ▷4.5 lakh  2 hours ago... | [🔥 Mr Bean All Cartoon Characters In Real Life  / Real Police Look / Ai Generated Transformation ](https://www.youtube.com/watch?v=A8NkrVvL7uQ) | 2026-12-05 11:30 | 2026-12-06 09:40 | 536 | 待多次采样 | 作者文字自述AI |
 
-### 3. #biscuit
+### 3. sheru bhai
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Oliver Davis | [She Was Already Too Late 🦊🍪😭 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=GPZNvigakfs) | 2026-12-05 13:30 | 2026-12-06 01:13 | 3759 | 待多次采样 | 作者文字自述AI |
-| Wyatt Hart | [Wait Until You See Who Ate It First 🦊🍪😂 #shorts #wutheringwaves #cosplay](https://www.youtube.com/watch?v=yZdoJXf7B08) | 2026-12-05 13:32 | 2026-12-06 01:13 | 3503 | 待多次采样 | 作者文字自述AI |
+| Sajju Vibes | [Mowgli With Sheru Bhai 🦁/ Ai Transformation / Sheru Bhai / Mowgli ](https://www.youtube.com/watch?v=rmxKsdfKWlI) | 2026-12-05 10:32 | 2026-12-06 09:40 | 1916 | 待多次采样 | 作者文字自述AI |
+| Shaurya Singh | [Sheru bhai Dance 😂 #viral #trending #ai #avee_player #shorts #fyp](https://www.youtube.com/watch?v=r43Jb3-5xSs) | 2026-12-05 10:24 | 2026-12-06 01:13 | 1345 | -0.2 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 

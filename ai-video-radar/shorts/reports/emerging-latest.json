@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T17:13:28.545922+00:00",
-  "source_snapshot_at": "2026-12-05T17:13:23Z",
-  "source_video_count": 1537,
-  "published_last_24h_with_channel": 191,
+  "generated_at": "2026-12-06T01:40:56.423650+00:00",
+  "source_snapshot_at": "2026-12-06T01:40:52Z",
+  "source_video_count": 1619,
+  "published_last_24h_with_channel": 204,
   "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
@@ -10,12 +10,12 @@
     {
       "anchor": "#cosplay",
       "anchor_type": "tag",
-      "unique_channels": 8,
+      "unique_channels": 5,
       "ai_claimed_channels": 4,
-      "video_count": 8,
+      "video_count": 5,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.12,
+      "near_duplicate_caption_fraction": 0.2,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
@@ -26,47 +26,85 @@
           "url": "https://www.youtube.com/watch?v=_b4Mxbj_0Fg",
           "published_at": "2026-12-05T02:56:25Z",
           "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 25726,
-          "observed_growth_per_hour": null,
+          "views": 56881,
+          "observed_growth_per_hour": 3683.5,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "jump"
           ]
         },
         {
-          "title": "Diamond ring or a grass ring? Denia chose... 💍 #Shorts",
-          "channel": "Denia Dozes Off",
-          "channel_id": "UCDckQD7SoeMxKewix77aK5w",
-          "url": "https://www.youtube.com/watch?v=ScswPef00nc",
-          "published_at": "2026-12-04T23:26:00Z",
-          "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 18715,
+          "title": "DA DOVE ARRIVA IL GAMBERETTO POLLO? #minecraft #gaming #didyouknow #meme #art",
+          "channel": "Flammone",
+          "channel_id": "UCchonzZVuD1TaV00mg4uBeQ",
+          "url": "https://www.youtube.com/watch?v=Rhy5ScylvNw",
+          "published_at": "2026-12-05T13:00:24Z",
+          "first_seen_at": "2026-12-06T01:40:52Z",
+          "views": 16201,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
         {
-          "title": "Diamond ring or a grass ring? Aemeath chose... 💍 #Shorts",
-          "channel": "Aemeath Online",
-          "channel_id": "UC5eZq8E9hsEXSzxfHOwqhRg",
-          "url": "https://www.youtube.com/watch?v=IcGgtrQTKRw",
-          "published_at": "2026-12-04T23:19:01Z",
+          "title": "Wait Until You See Who Ate It First 🦊🍪😂 #shorts #wutheringwaves #cosplay",
+          "channel": "Wyatt Hart",
+          "channel_id": "UCMgrzD4bIA7XUd_W9fgsDhQ",
+          "url": "https://www.youtube.com/watch?v=yZdoJXf7B08",
+          "published_at": "2026-12-05T05:32:54Z",
           "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 17492,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
+          "views": 11679,
+          "observed_growth_per_hour": 966.7,
+          "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Diamond ring or a grass ring? Qingxiao chose... 💍 #Shorts",
-          "channel": "Master Qingxiao",
-          "channel_id": "UCgEij_4sysRUi5Pnv35zp_w",
-          "url": "https://www.youtube.com/watch?v=mhjqefkr2ZI",
-          "published_at": "2026-12-04T23:21:50Z",
+          "title": "She Was Already Too Late 🦊🍪😭 #shorts #wutheringwaves #cosplay",
+          "channel": "Oliver Davis",
+          "channel_id": "UCKx6rwNOXI9lATXEMIxiPug",
+          "url": "https://www.youtube.com/watch?v=GPZNvigakfs",
+          "published_at": "2026-12-05T05:30:59Z",
           "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 8929,
+          "views": 10811,
+          "observed_growth_per_hour": 833.8,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Motu Patlu All Characters in Baby Version! 👶😍 | Cutest AI Transformation",
+          "channel": "Tushar Longus Tv",
+          "channel_id": "UC2C_GAUs-EIXq4AzTrfnMeA",
+          "url": "https://www.youtube.com/watch?v=xc-ZXD748Yw",
+          "published_at": "2026-12-05T03:56:55Z",
+          "first_seen_at": "2026-12-06T01:40:52Z",
+          "views": 1131,
           "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🔥 Mr Bean All Cartoon Characters In Real Life  | Real Police Look | Ai Generated Transformation ",
+          "channel": "Your Arya Toons 2.0      ▷4.5 lakh  2 hours ago...",
+          "channel_id": "UCmXeEGKMPds6G9DGOv-a-0A",
+          "url": "https://www.youtube.com/watch?v=A8NkrVvL7uQ",
+          "published_at": "2026-12-05T03:30:24Z",
+          "first_seen_at": "2026-12-06T01:40:52Z",
+          "views": 536,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
@@ -84,16 +122,18 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "Sheru bhai Aura🦁🤑 #sherubhaiai #ai #sheru #comedyshorts #viral #shorts",
-          "channel": "Mimo_ai_4u",
-          "channel_id": "UCDWlNY4NBaXV4sUF14rRZOQ",
-          "url": "https://www.youtube.com/watch?v=h7ompiOKrDE",
-          "published_at": "2026-12-05T01:24:28Z",
-          "first_seen_at": "2026-12-05T07:44:29Z",
-          "views": 10074,
-          "observed_growth_per_hour": 854.6,
+          "title": "Mowgli With Sheru Bhai 🦁| Ai Transformation | Sheru Bhai | Mowgli ",
+          "channel": "Sajju Vibes",
+          "channel_id": "UCf32uC1TkoHJH1r8hrpXvhg",
+          "url": "https://www.youtube.com/watch?v=rmxKsdfKWlI",
+          "published_at": "2026-12-05T02:32:59Z",
+          "first_seen_at": "2026-12-06T01:40:52Z",
+          "views": 1916,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
-          "actions": []
+          "actions": [
+            "transform"
+          ]
         },
         {
           "title": "Sheru bhai Dance 😂 #viral #trending #ai #avee_player #shorts #fyp",
@@ -102,50 +142,12 @@
           "url": "https://www.youtube.com/watch?v=r43Jb3-5xSs",
           "published_at": "2026-12-05T02:24:29Z",
           "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 1347,
-          "observed_growth_per_hour": null,
+          "views": 1345,
+          "observed_growth_per_hour": -0.2,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "dance"
           ]
-        }
-      ]
-    },
-    {
-      "anchor": "#biscuit",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "She Was Already Too Late 🦊🍪😭 #shorts #wutheringwaves #cosplay",
-          "channel": "Oliver Davis",
-          "channel_id": "UCKx6rwNOXI9lATXEMIxiPug",
-          "url": "https://www.youtube.com/watch?v=GPZNvigakfs",
-          "published_at": "2026-12-05T05:30:59Z",
-          "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 3759,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Wait Until You See Who Ate It First 🦊🍪😂 #shorts #wutheringwaves #cosplay",
-          "channel": "Wyatt Hart",
-          "channel_id": "UCMgrzD4bIA7XUd_W9fgsDhQ",
-          "url": "https://www.youtube.com/watch?v=yZdoJXf7B08",
-          "published_at": "2026-12-05T05:32:54Z",
-          "first_seen_at": "2026-12-05T17:13:23Z",
-          "views": 3503,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
         }
       ]
     }
