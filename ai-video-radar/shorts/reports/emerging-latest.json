@@ -1,262 +1,28 @@
 {
-  "generated_at": "2026-12-07T08:07:37.182755+00:00",
-  "source_snapshot_at": "2026-12-07T08:07:33Z",
-  "source_video_count": 1644,
-  "published_last_24h_with_channel": 219,
-  "shared_name_groups": 5,
-  "independent_claimed_and_same_action_candidates": 2,
+  "generated_at": "2026-12-07T21:52:18.243969+00:00",
+  "source_snapshot_at": "2026-12-07T21:52:14Z",
+  "source_video_count": 1726,
+  "published_last_24h_with_channel": 163,
+  "shared_name_groups": 0,
+  "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [
+  "cross_creator_groups": [],
+  "high_velocity_single_creator_watchlist": [
     {
-      "anchor": "experience wwe superstars",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [
-        "transform"
-      ],
-      "classification": "potential_same_action",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 88.0,
-      "examples": [
-        {
-          "title": "who was real your experience WWE Superstars AI Transformation 🤯🔥 Who Is Your Favorite?",
-          "channel": "Waqas skills ",
-          "channel_id": "UCDWSRUDaoreA3AHE5PE6ruw",
-          "url": "https://www.youtube.com/watch?v=XUNkbyS6S4k",
-          "published_at": "2026-12-06T14:45:32Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 14955,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "transform"
-          ]
-        },
-        {
-          "title": "who was real your experience WWE Superstars AI Transformation 🔥 Who Looks Best?",
-          "channel": "Talha Armani.20M viwes.2 hour\n\n\n\n\n...",
-          "channel_id": "UCaoKYLz9_DHPch50DMm7hAQ",
-          "url": "https://www.youtube.com/watch?v=mFgs52OwMEE",
-          "published_at": "2026-12-06T14:45:39Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 9433,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "transform"
-          ]
-        }
-      ]
-    },
-    {
-      "anchor": "characters gender",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [
-        "swap"
-      ],
-      "classification": "potential_same_action",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 86.8,
-      "examples": [
-        {
-          "title": "Despicable Me Characters Gender Swap 😱 | Male to Female & Female to Male AI Transformation",
-          "channel": "Real AI",
-          "channel_id": "UCqdkmqLlw1k_ZCVNtpi4HEQ",
-          "url": "https://www.youtube.com/watch?v=B9tUiLel8IA",
-          "published_at": "2026-12-06T16:40:43Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 5040,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "swap"
-          ]
-        },
-        {
-          "title": "Looney Tunes characters gender swapped | Gender-swap | AI Transformation | cartoon ",
-          "channel": "SwapAI",
-          "channel_id": "UCwk5WfbcbMEhmDeUBa3XcMg",
-          "url": "https://www.youtube.com/watch?v=LiWJm1jZGhE",
-          "published_at": "2026-12-06T16:30:35Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 1173,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "swap"
-          ]
-        }
-      ]
-    },
-    {
-      "anchor": "#explorepage",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Untitled New ai video 📸📸 #explore #trending #trend #explorepage #youtubeshorts #youtube #aishorts",
-          "channel": "Basic ff",
-          "channel_id": "UCA12L5bn9cpShEfDtgoKFtg",
-          "url": "https://www.youtube.com/watch?v=V2k0yiwLnBY",
-          "published_at": "2026-12-06T15:54:55Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 197,
-          "observed_growth_per_hour": 4.9,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "SHERU BHAI JAIL MAI 😎🔥 #aivideo #trending #explore #explorepage #today #trend #viralvideos #viral",
-          "channel": "SHERU BHAI 😎🔥",
-          "channel_id": "UCAcc58PffRat8uZISh37b0w",
-          "url": "https://www.youtube.com/watch?v=I88u6G1bXYI",
-          "published_at": "2026-12-06T16:10:14Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 21,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Dilruba Dilnasheen..❤️|Fact|newsong|#cakemaking#ai#aivideo #yt#shorts#short#trend #ytshorts#viral",
-          "channel": "Entertainment zone  ",
-          "channel_id": "UCJTZjHQrxLswhzS0OCU1a1Q",
-          "url": "https://www.youtube.com/watch?v=S6qO0munyf4",
-          "published_at": "2026-12-06T16:45:27Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 8,
-          "observed_growth_per_hour": 0.6,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "sheru bhai",
-      "anchor_type": "phrase",
-      "unique_channels": 4,
-      "ai_claimed_channels": 2,
-      "video_count": 4,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.25,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Sheru Bhai Ka Ye Naya Avatar Dekhkar Hairaan Ho Jaoge 😱🔥 | AI Character Transformation",
-          "channel": "VILLANX07",
-          "channel_id": "UCztAo0rBYhRY9bFqSmQkjSQ",
-          "url": "https://www.youtube.com/watch?v=VAM07Cm6mvs",
-          "published_at": "2026-12-07T03:58:32Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 23217,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
-          "channel": "@karan_2K",
-          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
-          "url": "https://www.youtube.com/watch?v=q9Ar1vCekCk",
-          "published_at": "2026-12-07T01:30:30Z",
-          "first_seen_at": "2026-12-07T08:07:33Z",
-          "views": 3245,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "Sheru bhai vs Rai star 👑 dono ke beech hai ek zabardast fan following challenge #viralreels #trend",
-          "channel": "ayeni gaming ff",
-          "channel_id": "UC-Y0-dGLFoEknrYW_Zh8m6g",
-          "url": "https://www.youtube.com/watch?v=fIgm1LX2bU0",
-          "published_at": "2026-12-06T14:30:26Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 1138,
-          "observed_growth_per_hour": 56.1,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "SHERU BHAI JAIL MAI 😎🔥 #aivideo #trending #explore #explorepage #today #trend #viralvideos #viral",
-          "channel": "SHERU BHAI 😎🔥",
-          "channel_id": "UCAcc58PffRat8uZISh37b0w",
-          "url": "https://www.youtube.com/watch?v=I88u6G1bXYI",
-          "published_at": "2026-12-06T16:10:14Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 21,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#vlogger",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "possible_reuploads",
-      "near_duplicate_caption_fraction": 1.0,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 12,
-      "examples": [
-        {
-          "title": "#youtubeshorts #shorts #aivideo #aishorts #ai #trending #vlogger #vlog #dailyvlog #dailylife #trend",
-          "channel": "Dimpal Agrawal",
-          "channel_id": "UC7Cm0pEEnHT4qoKLvBc2KfA",
-          "url": "https://www.youtube.com/watch?v=x1JVKNc91IE",
-          "published_at": "2026-12-06T14:53:39Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 175,
-          "observed_growth_per_hour": 4.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "#youtubeshorts #shorts #trending #trend #aivideo #aishorts #ai #dailyvlog #dailylife #vlogger #vlog",
-          "channel": "Dimpal Aggrawal",
-          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
-          "url": "https://www.youtube.com/watch?v=RKZzbjH08UM",
-          "published_at": "2026-12-06T14:05:42Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 109,
-          "observed_growth_per_hour": 3.8,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "#youtubeshorts #dailyvlog #trending #vlogger #vlog #aivideo #dailylife #shorts #aishorts #trend #ai",
-          "channel": "Dimpal Aggrawal",
-          "channel_id": "UCp_XpJSR5rxgB93i89fIZbQ",
-          "url": "https://www.youtube.com/watch?v=vKuoo_hBaFE",
-          "published_at": "2026-12-06T14:44:16Z",
-          "first_seen_at": "2026-12-06T22:46:27Z",
-          "views": 4,
-          "observed_growth_per_hour": 0.2,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
+      "title": "Jalan amblas. #minirescue #3danimation #aianimation #jalan #ekskavator #youtubeshorts",
+      "channel": "Wilizul Ai Animation ",
+      "channel_id": "UCQCIllKsXBM_KG7bRnXnr3g",
+      "url": "https://www.youtube.com/watch?v=F9ACMnf5M50",
+      "published_at": "2026-12-07T01:23:55Z",
+      "first_seen_at": "2026-12-07T21:52:14Z",
+      "views": 150260,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "jalan amblas",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
     }
-  ],
-  "high_velocity_single_creator_watchlist": []
+  ]
 }
