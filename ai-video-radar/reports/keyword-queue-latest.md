@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-06**
+Report date: **2026-12-07**
 
-- URL rows reviewed: **12**
-- Distinct URL observations: **12**
-- Keyword candidates preserved (including earlier scans): **4098**
-- Keywords without verified Trends evidence: **4098**
+- URL rows reviewed: **22**
+- Distinct URL observations: **22**
+- Keyword candidates preserved (including earlier scans): **4116**
+- Keywords without verified Trends evidence: **4116**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.

@@ -1,43 +1,52 @@
-# AI 视频新增词日报 | 2026-12-06（北京时间）
+# AI 视频新增词日报 | 2026-12-07（北京时间）
 
 - 本次完成检查：16 个频道；失败/不可用：4 个频道
-- **有历史快照比对的新 URL：12 条（当日累计，非真实网页发布日期）**
-- **本轮扫描额外发现：12 条 URL**
-- **需核实的新关键词候选（跨站均衡核验）：12 个**
-- **本次核验详情页：12 条，覆盖 2 个有候选的来源**（每日归档池 12 条；不限于本次新发现）
-- **本轮原始URL全量明细存档：12 条**（如非零，可查看 `reports/2026-12-06-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
+- **有历史快照比对的新 URL：22 条（当日累计，非真实网页发布日期）**
+- **本轮扫描额外发现：22 条 URL**
+- **需核实的新关键词候选（跨站均衡核验）：21 个**
+- **本次核验详情页：22 条，覆盖 2 个有候选的来源**（每日归档池 22 条；不限于本次新发现）
+- **本轮原始URL全量明细存档：22 条**（如非零，可查看 `reports/2026-12-07-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
 
 ## 候选新词（基于 URL 差集，热度尚未核实）
 
 | 首次发现 | 候选规范词 | 网站 | 新出现的链接 | 检测类型 |
 |---|---|---|---|---|
-| 2026-12-06 | cat vibing to ievan polkka ai trend drum or be the cat | MakeViral | [页面1](https://www.makeviral.ai/templates/cat-vibing-meme-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | giant pet hug ai video guide | Zooop | [页面1](https://zooop.ai/blog/giant-pet-hug-ai-video-guide) | 进入 Sitemap |
-| 2026-12-06 | funtik cat makeup ai trend your pet sings in a gown | MakeViral | [页面1](https://www.makeviral.ai/templates/funtik-dancing-cat-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | giant pet ai video giant cat dog hug | Zooop | [页面1](https://zooop.ai/templates/video/giant-pet-hug-ai-video) | 进入 Sitemap |
-| 2026-12-06 | grey s anatomy ai trend do the doctor dance from one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/greys-anatomy-ai-dance-trend) | 进入 Sitemap |
-| 2026-12-06 | kiss n tell dance ai trend do the aespa dance from a photo | MakeViral | [页面1](https://www.makeviral.ai/templates/kiss-n-tell-dance-ai) | 进入 Sitemap |
-| 2026-12-06 | merry christmas everybody dance ai trend duo pop up | MakeViral | [页面1](https://www.makeviral.ai/templates/merry-christmas-everybody-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | my 2026 exit song ai photo trend walk out of 2026 | MakeViral | [页面1](https://www.makeviral.ai/templates/my-2026-exit-song-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | one day i will be just a memory ai trend vanish effect | MakeViral | [页面1](https://www.makeviral.ai/templates/one-day-i-will-be-just-a-memory-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | put the robot back on gta 6 lucia anxiety rant ai trend | MakeViral | [页面1](https://www.makeviral.ai/templates/put-the-robot-back-on-ai-trend) | 进入 Sitemap |
-| 2026-12-06 | fake spotify wrapped ai trend roast me wrapped video | MakeViral | [页面1](https://www.makeviral.ai/templates/roast-me-spotify-wrapped-ai) | 进入 Sitemap |
-| 2026-12-06 | srk ai dance trend ai couple dance from two photos | MakeViral | [页面1](https://www.makeviral.ai/templates/srk-ai-couple-dance-trend) | 进入 Sitemap |
+| 2026-11-13 | capcut udaariyan trending | CapCut Trending | [页面1](https://www.capcut.com/template-detail/INSTrendChallenge-trends-trending-hindi-hindisongs/7596665246337600785) | 模板列表首次出现 |
+| 2026-12-07 | 2027 fire trend light the giant 2027 with a lighter | MakeViral | [页面1](https://www.makeviral.ai/templates/2027-fire-ai-trend) | 进入 Sitemap |
+| 2026-11-04 | capcut instagram trending | CapCut Trending | [页面1](https://www.capcut.com/template-detail/Instagram-Trending-Attitude-Lyrics-Template-trending/7633506639957675284) | 模板列表首次出现 |
+| 2026-12-07 | car out of the truck ai trend машина выезжает из фуры | MakeViral | [页面1](https://www.makeviral.ai/templates/car-out-of-truck-snow-ai-trend) | 进入 Sitemap |
+| 2026-11-10 | capcut hd slowmotion | CapCut Trending | [页面1](https://www.capcut.com/template-detail/New-Trending-HD-SlowMotion-irfanedits-viralcapcut/7489269752792223037) | 模板列表首次出现 |
+| 2026-12-07 | dod dance ai trend do the viral tiktok duo dance | MakeViral | [页面1](https://www.makeviral.ai/templates/dod-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-07 | capcut eena meena collage | CapCut Trending | [页面1](https://www.capcut.com/template-detail/TrendChallenge-collage-trending-instagram-hindi/7600287690608708865) | 模板列表首次出现 |
+| 2026-12-07 | elf shower scene ai trend buddy and jovie duet with you | MakeViral | [页面1](https://www.makeviral.ai/templates/elf-shower-scene-ai-trend) | 进入 Sitemap |
+| 2026-11-22 | capcut sada clan | CapCut Trending | [页面1](https://www.capcut.com/template-detail/capcut-viralcapcut/7603006981598661905) | 模板列表首次出现 |
+| 2026-12-07 | filoso ai trend sing kane rodriguez s party song | MakeViral | [页面1](https://www.makeviral.ai/templates/filoso-ai-trend) | 进入 Sitemap |
+| 2026-10-26 | capcut new trend | CapCut Trending | [页面1](https://www.capcut.com/template-detail/fyp-trend-viral-foryou/7544744015539801397) | 模板列表首次出现 |
+| 2026-12-07 | illit it s me ai trend who s your bias dance | MakeViral | [页面1](https://www.makeviral.ai/templates/illit-its-me-ai-dance) | 进入 Sitemap |
+| 2026-12-07 | capcut hotellobby | CapCut Trending | [页面1](https://www.capcut.com/template-detail/hotellobby-migos-aifillter-trendingtiktokk-rap/7690891076369960244) | 模板列表首次出现 |
+| 2026-12-07 | najha hop ai trend do the viral roblox emote dance as you | MakeViral | [页面1](https://www.makeviral.ai/templates/najha-hop-ai-trend) | 进入 Sitemap |
+| 2026-12-07 | capcut viral dance | CapCut Trending | [页面1](https://www.capcut.com/template-detail/meme-funny-fyp-trend-viral/7601558149723737360) | 模板列表首次出现 |
+| 2026-12-07 | one hand odell ai trend pet obj catch photo maker | MakeViral | [页面1](https://www.makeviral.ai/templates/obj-catch-ai-trend) | 进入 Sitemap |
+| 2026-11-30 | capcut work from home | CapCut Trending | [页面1](https://www.capcut.com/template-detail/no1fuunn-viral-dance-trend-fyp/7520690870228716853) [页面2](https://www.capcut.com/template-detail/no1fuunn-viral-dance-trend-fyp/7558938370932477237) | 模板列表首次出现 |
+| 2026-12-07 | paris dance ai trend the suit dance at the eiffel tower | MakeViral | [页面1](https://www.makeviral.ai/templates/paris-suit-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-07 | teri shoshon mein ai trend day to night car transition | MakeViral | [页面1](https://www.makeviral.ai/templates/teri-shoshon-mein-ai-trend) | 进入 Sitemap |
+| 2026-12-07 | capcut dost ki gf | CapCut Trending | [页面1](https://www.capcut.com/template-detail/trend-foryou-viral/7591899502240451841) | 模板列表首次出现 |
+| 2026-12-07 | capcut new trend gota | CapCut Trending | [页面1](https://www.capcut.com/template-detail/viral-fyp-foryou/7519181473182780725) | 模板列表首次出现 |
 
 > 注意：这里的“新增”是自上次**成功快照**以来新增的 URL，不等于网页在当天发布；发现词 ≠ 已确认爆火。
 
 ## 可点开的核查入口（供运营核实趋势和竞品）
 
-- **cat vibing to ievan polkka ai trend drum or be the cat**： [TikTok](https://www.tiktok.com/search?q=cat+vibing+to+ievan+polkka+ai+trend+drum+or+be+the+cat) · [YouTube](https://www.youtube.com/results?search_query=cat+vibing+to+ievan+polkka+ai+trend+drum+or+be+the+cat) · [Google](https://www.google.com/search?q=cat+vibing+to+ievan+polkka+ai+trend+drum+or+be+the+cat) · [Google Trends](https://trends.google.com/trends/explore?q=cat+vibing+to+ievan+polkka+ai+trend+drum+or+be+the+cat)
-- **giant pet hug ai video guide**： [TikTok](https://www.tiktok.com/search?q=giant+pet+hug+ai+video+guide) · [YouTube](https://www.youtube.com/results?search_query=giant+pet+hug+ai+video+guide) · [Google](https://www.google.com/search?q=giant+pet+hug+ai+video+guide) · [Google Trends](https://trends.google.com/trends/explore?q=giant+pet+hug+ai+video+guide)
-- **funtik cat makeup ai trend your pet sings in a gown**： [TikTok](https://www.tiktok.com/search?q=funtik+cat+makeup+ai+trend+your+pet+sings+in+a+gown) · [YouTube](https://www.youtube.com/results?search_query=funtik+cat+makeup+ai+trend+your+pet+sings+in+a+gown) · [Google](https://www.google.com/search?q=funtik+cat+makeup+ai+trend+your+pet+sings+in+a+gown) · [Google Trends](https://trends.google.com/trends/explore?q=funtik+cat+makeup+ai+trend+your+pet+sings+in+a+gown)
-- **giant pet ai video giant cat dog hug**： [TikTok](https://www.tiktok.com/search?q=giant+pet+ai+video+giant+cat+dog+hug) · [YouTube](https://www.youtube.com/results?search_query=giant+pet+ai+video+giant+cat+dog+hug) · [Google](https://www.google.com/search?q=giant+pet+ai+video+giant+cat+dog+hug) · [Google Trends](https://trends.google.com/trends/explore?q=giant+pet+ai+video+giant+cat+dog+hug)
-- **grey s anatomy ai trend do the doctor dance from one photo**： [TikTok](https://www.tiktok.com/search?q=grey+s+anatomy+ai+trend+do+the+doctor+dance+from+one+photo) · [YouTube](https://www.youtube.com/results?search_query=grey+s+anatomy+ai+trend+do+the+doctor+dance+from+one+photo) · [Google](https://www.google.com/search?q=grey+s+anatomy+ai+trend+do+the+doctor+dance+from+one+photo) · [Google Trends](https://trends.google.com/trends/explore?q=grey+s+anatomy+ai+trend+do+the+doctor+dance+from+one+photo)
-- **kiss n tell dance ai trend do the aespa dance from a photo**： [TikTok](https://www.tiktok.com/search?q=kiss+n+tell+dance+ai+trend+do+the+aespa+dance+from+a+photo) · [YouTube](https://www.youtube.com/results?search_query=kiss+n+tell+dance+ai+trend+do+the+aespa+dance+from+a+photo) · [Google](https://www.google.com/search?q=kiss+n+tell+dance+ai+trend+do+the+aespa+dance+from+a+photo) · [Google Trends](https://trends.google.com/trends/explore?q=kiss+n+tell+dance+ai+trend+do+the+aespa+dance+from+a+photo)
-- **merry christmas everybody dance ai trend duo pop up**： [TikTok](https://www.tiktok.com/search?q=merry+christmas+everybody+dance+ai+trend+duo+pop+up) · [YouTube](https://www.youtube.com/results?search_query=merry+christmas+everybody+dance+ai+trend+duo+pop+up) · [Google](https://www.google.com/search?q=merry+christmas+everybody+dance+ai+trend+duo+pop+up) · [Google Trends](https://trends.google.com/trends/explore?q=merry+christmas+everybody+dance+ai+trend+duo+pop+up)
-- **my 2026 exit song ai photo trend walk out of 2026**： [TikTok](https://www.tiktok.com/search?q=my+2026+exit+song+ai+photo+trend+walk+out+of+2026) · [YouTube](https://www.youtube.com/results?search_query=my+2026+exit+song+ai+photo+trend+walk+out+of+2026) · [Google](https://www.google.com/search?q=my+2026+exit+song+ai+photo+trend+walk+out+of+2026) · [Google Trends](https://trends.google.com/trends/explore?q=my+2026+exit+song+ai+photo+trend+walk+out+of+2026)
-- **one day i will be just a memory ai trend vanish effect**： [TikTok](https://www.tiktok.com/search?q=one+day+i+will+be+just+a+memory+ai+trend+vanish+effect) · [YouTube](https://www.youtube.com/results?search_query=one+day+i+will+be+just+a+memory+ai+trend+vanish+effect) · [Google](https://www.google.com/search?q=one+day+i+will+be+just+a+memory+ai+trend+vanish+effect) · [Google Trends](https://trends.google.com/trends/explore?q=one+day+i+will+be+just+a+memory+ai+trend+vanish+effect)
-- **put the robot back on gta 6 lucia anxiety rant ai trend**： [TikTok](https://www.tiktok.com/search?q=put+the+robot+back+on+gta+6+lucia+anxiety+rant+ai+trend) · [YouTube](https://www.youtube.com/results?search_query=put+the+robot+back+on+gta+6+lucia+anxiety+rant+ai+trend) · [Google](https://www.google.com/search?q=put+the+robot+back+on+gta+6+lucia+anxiety+rant+ai+trend) · [Google Trends](https://trends.google.com/trends/explore?q=put+the+robot+back+on+gta+6+lucia+anxiety+rant+ai+trend)
+- **capcut udaariyan trending**： [TikTok](https://www.tiktok.com/search?q=capcut+udaariyan+trending) · [YouTube](https://www.youtube.com/results?search_query=capcut+udaariyan+trending) · [Google](https://www.google.com/search?q=capcut+udaariyan+trending) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+udaariyan+trending)
+- **2027 fire trend light the giant 2027 with a lighter**： [TikTok](https://www.tiktok.com/search?q=2027+fire+trend+light+the+giant+2027+with+a+lighter) · [YouTube](https://www.youtube.com/results?search_query=2027+fire+trend+light+the+giant+2027+with+a+lighter) · [Google](https://www.google.com/search?q=2027+fire+trend+light+the+giant+2027+with+a+lighter) · [Google Trends](https://trends.google.com/trends/explore?q=2027+fire+trend+light+the+giant+2027+with+a+lighter)
+- **capcut instagram trending**： [TikTok](https://www.tiktok.com/search?q=capcut+instagram+trending) · [YouTube](https://www.youtube.com/results?search_query=capcut+instagram+trending) · [Google](https://www.google.com/search?q=capcut+instagram+trending) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+instagram+trending)
+- **car out of the truck ai trend машина выезжает из фуры**： [TikTok](https://www.tiktok.com/search?q=car+out+of+the+truck+ai+trend+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0+%D0%B2%D1%8B%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D1%82+%D0%B8%D0%B7+%D1%84%D1%83%D1%80%D1%8B) · [YouTube](https://www.youtube.com/results?search_query=car+out+of+the+truck+ai+trend+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0+%D0%B2%D1%8B%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D1%82+%D0%B8%D0%B7+%D1%84%D1%83%D1%80%D1%8B) · [Google](https://www.google.com/search?q=car+out+of+the+truck+ai+trend+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0+%D0%B2%D1%8B%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D1%82+%D0%B8%D0%B7+%D1%84%D1%83%D1%80%D1%8B) · [Google Trends](https://trends.google.com/trends/explore?q=car+out+of+the+truck+ai+trend+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0+%D0%B2%D1%8B%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D1%82+%D0%B8%D0%B7+%D1%84%D1%83%D1%80%D1%8B)
+- **capcut hd slowmotion**： [TikTok](https://www.tiktok.com/search?q=capcut+hd+slowmotion) · [YouTube](https://www.youtube.com/results?search_query=capcut+hd+slowmotion) · [Google](https://www.google.com/search?q=capcut+hd+slowmotion) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+hd+slowmotion)
+- **dod dance ai trend do the viral tiktok duo dance**： [TikTok](https://www.tiktok.com/search?q=dod+dance+ai+trend+do+the+viral+tiktok+duo+dance) · [YouTube](https://www.youtube.com/results?search_query=dod+dance+ai+trend+do+the+viral+tiktok+duo+dance) · [Google](https://www.google.com/search?q=dod+dance+ai+trend+do+the+viral+tiktok+duo+dance) · [Google Trends](https://trends.google.com/trends/explore?q=dod+dance+ai+trend+do+the+viral+tiktok+duo+dance)
+- **capcut eena meena collage**： [TikTok](https://www.tiktok.com/search?q=capcut+eena+meena+collage) · [YouTube](https://www.youtube.com/results?search_query=capcut+eena+meena+collage) · [Google](https://www.google.com/search?q=capcut+eena+meena+collage) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+eena+meena+collage)
+- **elf shower scene ai trend buddy and jovie duet with you**： [TikTok](https://www.tiktok.com/search?q=elf+shower+scene+ai+trend+buddy+and+jovie+duet+with+you) · [YouTube](https://www.youtube.com/results?search_query=elf+shower+scene+ai+trend+buddy+and+jovie+duet+with+you) · [Google](https://www.google.com/search?q=elf+shower+scene+ai+trend+buddy+and+jovie+duet+with+you) · [Google Trends](https://trends.google.com/trends/explore?q=elf+shower+scene+ai+trend+buddy+and+jovie+duet+with+you)
+- **capcut sada clan**： [TikTok](https://www.tiktok.com/search?q=capcut+sada+clan) · [YouTube](https://www.youtube.com/results?search_query=capcut+sada+clan) · [Google](https://www.google.com/search?q=capcut+sada+clan) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+sada+clan)
+- **filoso ai trend sing kane rodriguez s party song**： [TikTok](https://www.tiktok.com/search?q=filoso+ai+trend+sing+kane+rodriguez+s+party+song) · [YouTube](https://www.youtube.com/results?search_query=filoso+ai+trend+sing+kane+rodriguez+s+party+song) · [Google](https://www.google.com/search?q=filoso+ai+trend+sing+kane+rodriguez+s+party+song) · [Google Trends](https://trends.google.com/trends/explore?q=filoso+ai+trend+sing+kane+rodriguez+s+party+song)
 
 本期不输出未经验证的搜索量、视频播放数，也不为了凑足 Top 3 推荐旧词。
 
@@ -50,6 +59,15 @@
 
 | 候选词 | 月量 | 日量 | Intitle | KD | 所需外链 | KGR | EKGR | KDROI(%) | 数据推算说明 | 市场 | 数据来源/日期 | 状态 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|
+| car out of the truck ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| dod dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| elf shower scene ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| filoso ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| illit it's me ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| najha hop ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| one hand odell ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| paris dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| teri shoshon mein ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | cat vibing to ievan polkka ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | giant pet ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | funtik cat makeup ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
@@ -81,15 +99,6 @@
 | 4 wishes ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | 2026 to 2027 ai trend with a rolling year reveal | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | ai soldier transformation trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| a dj in the kitchen ai video from one photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| baile de rod y odette ai dance video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| bakery flour prank ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| can i help you miss ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| winter car ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| dj in the kitchen ai video from your photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| cat singing happy birthday ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| link up with the homies cat ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| eye on you j quellin ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 
 可通过 \`data/keyword_metrics.csv\` 导入真实数据。全自动付费取数需单独启用，未启用时不编造数字。
 
@@ -102,7 +111,7 @@
 | CapCut Trending | not a sitemap-based feed | 70 links from 1/1 listings |
 | Viggle Meme | 9 relevant URLs in sitemap | 3 links from 1/1 listings |
 | Higgsfield Viral | 184 relevant URLs in sitemap | 27 links from 2/2 listings |
-| MakeViral | 854 relevant URLs in sitemap | 837 links from 2/2 listings |
+| MakeViral | 864 relevant URLs in sitemap | 847 links from 2/2 listings |
 | Zooop | 357 relevant URLs in sitemap | 98 links from 2/2 listings |
 | PixVerse | 0 relevant URLs in sitemap | no server-rendered template links (possibly JS/login) |
 | Media.io | 3234 relevant URLs in sitemap | 166 links from 3/3 listings |
