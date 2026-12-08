@@ -1,30 +1,214 @@
 {
-  "generated_at": "2026-12-08T10:55:02.198172+00:00",
-  "source_snapshot_at": "2026-12-08T10:54:58Z",
-  "source_video_count": 1758,
-  "published_last_24h_with_channel": 174,
-  "shared_name_groups": 0,
+  "generated_at": "2026-12-08T23:31:56.273204+00:00",
+  "source_snapshot_at": "2026-12-08T23:31:53Z",
+  "source_video_count": 1860,
+  "published_last_24h_with_channel": 154,
+  "shared_name_groups": 5,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [],
-  "high_velocity_single_creator_watchlist": [
+  "cross_creator_groups": [
     {
-      "title": "She Stood on a Bottle Tower Then Her Partner Flew 😳 #shorts",
-      "channel": "Gasp Factory",
-      "channel_id": "UCmnZWm-FBm6kGvLnvt-atlQ",
-      "url": "https://www.youtube.com/watch?v=2SwR-wyDP58",
-      "published_at": "2026-12-07T15:26:31Z",
-      "first_seen_at": "2026-12-08T10:54:58Z",
-      "views": 290206,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [
-        "fly"
-      ],
-      "suggested_search_phrase_unverified": "bottle tower then partner",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "SHERU BHAI PART-11 #explorepage #aivideo #aishorts #sherubhaiai#trending #trend#viral #reels #shorts",
+          "channel": "telugu ai creator ",
+          "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
+          "url": "https://www.youtube.com/watch?v=LLnBflkmEDo",
+          "published_at": "2026-12-08T13:33:53Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 639,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Create This Viral Sheru Bhai AI Video in 30 Seconds! 🔥 #trendingshorts",
+          "channel": "Techy RN",
+          "channel_id": "UCwVMMt9Ur97fYF5pgCxVzNA",
+          "url": "https://www.youtube.com/watch?v=GeCj8rOgMfA",
+          "published_at": "2026-12-08T03:45:06Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 502,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru bhai new trend video banao ai se bilkul free me🦁🦁#aivideo#sherubhaiai#techchannel#youtubevideo",
+          "channel": "Tech Kashar",
+          "channel_id": "UCc8_pbNcuXMDBjz5Vpd6png",
+          "url": "https://www.youtube.com/watch?v=pCkmkIsXkE8",
+          "published_at": "2026-12-08T19:37:39Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 1,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "aura farming",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Viral Aura Farming AI Video Apni Photo Se 😎 Google Flow AI Trend #shorts",
+          "channel": "Assad Bhai",
+          "channel_id": "UCo3uvHcCVdsv7faYKMWGF0A",
+          "url": "https://www.youtube.com/watch?v=I6XZ5igsaz0",
+          "published_at": "2026-12-08T10:00:19Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 989,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Trending Aura Farming viral trend video editing | Instagram trending aura farming ai video editing 😎",
+          "channel": "SonnuSky",
+          "channel_id": "UCqsKLQyRJBk-Th7VZbbbHNg",
+          "url": "https://www.youtube.com/watch?v=H0zl_Gw-Rd0",
+          "published_at": "2026-12-08T11:00:37Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 12,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "sheru bai",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🤣Sheru Bai Trend–Tamil Comedy Atrocities_49#aivideo#aishorts#shortsfeed#youtubeshorts#sherubai#viral",
+          "channel": "90kidsgamingpro",
+          "channel_id": "UCdG2yPGZvaQzM87BUiiO-aw",
+          "url": "https://www.youtube.com/watch?v=W34JE50Vbi8",
+          "published_at": "2026-12-08T15:01:50Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 5272,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🤣Sheru Bai Trend–Tamil Comedy #aivideo #aishorts #shortsfeed #youtubeshorts #sherubai #viral",
+          "channel": "__riyaz1",
+          "channel_id": "UCnGfNNmF8yLYEE8zxogH5cw",
+          "url": "https://www.youtube.com/watch?v=qXi_HrNNqmk",
+          "published_at": "2026-12-08T19:26:29Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 0,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#islamicvideo",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Islamic video short #bayan #islamicvideo #video #shorts #aigenerated #trending",
+          "channel": "Gulrej vines real video",
+          "channel_id": "UCNgQ2qzF85Pdzm9rerWQyGw",
+          "url": "https://www.youtube.com/watch?v=FwZ4goHZrqo",
+          "published_at": "2026-12-08T02:07:07Z",
+          "first_seen_at": "2026-12-08T10:54:58Z",
+          "views": 214222,
+          "observed_growth_per_hour": 16243.3,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Surah Alam Nashrah Tilawat❤️ #viral #islamicreminder #islamicvideo #aivideo",
+          "channel": "AI Ki Duniya",
+          "channel_id": "UCnxDhiYLeSIqL5xXSZQ001Q",
+          "url": "https://www.youtube.com/watch?v=K_8p1lNFVJE",
+          "published_at": "2026-12-08T16:19:14Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 1138,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#sherubhaiai",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "SHERU BHAI PART-11 #explorepage #aivideo #aishorts #sherubhaiai#trending #trend#viral #reels #shorts",
+          "channel": "telugu ai creator ",
+          "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
+          "url": "https://www.youtube.com/watch?v=LLnBflkmEDo",
+          "published_at": "2026-12-08T13:33:53Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 639,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "SUBSCRIBE FOR MORE 🥵. #sherubhaiai #aivideo #cartoon #cleaning #satisfyingcleaning #trending #trend",
+          "channel": "coool",
+          "channel_id": "UCgExpXNkaW5v3oIIzkStOvQ",
+          "url": "https://www.youtube.com/watch?v=dlkWn4MwUF8",
+          "published_at": "2026-12-08T15:41:21Z",
+          "first_seen_at": "2026-12-08T23:31:53Z",
+          "views": 5,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
     }
-  ]
+  ],
+  "high_velocity_single_creator_watchlist": []
 }
