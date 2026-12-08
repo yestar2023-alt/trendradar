@@ -1,7 +1,7 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-08 05:52
-- 数据库视频：1726；24小时内且有频道ID的非教程候选：163
+- 最新成功快照（北京）：2026-12-08 18:54
+- 数据库视频：1758；24小时内且有频道ID的非教程候选：174
 - 自动发现跨账号同名/同词线索：0
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
@@ -18,7 +18,7 @@
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Wilizul Ai Animation  | [Jalan amblas. #minirescue #3danimation #aianimation #jalan #ekskavator #youtubeshorts](https://www.youtube.com/watch?v=F9ACMnf5M50) | 10万级早期观察，不是爆款 | 2026-12-07 09:23 | 2026-12-08 05:52 | 150260 | 待二次采样 |
+| Gasp Factory | [She Stood on a Bottle Tower Then Her Partner Flew 😳 #shorts](https://www.youtube.com/watch?v=2SwR-wyDP58) | 10万级早期观察，不是爆款 | 2026-12-07 23:26 | 2026-12-08 18:54 | 290206 | 待二次采样 |
 
 ## 人工核验清单
 
