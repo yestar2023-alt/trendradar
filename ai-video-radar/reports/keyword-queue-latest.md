@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-07**
+Report date: **2026-12-08**
 
-- URL rows reviewed: **22**
-- Distinct URL observations: **22**
-- Keyword candidates preserved (including earlier scans): **4116**
-- Keywords without verified Trends evidence: **4116**
+- URL rows reviewed: **111**
+- Distinct URL observations: **111**
+- Keyword candidates preserved (including earlier scans): **4191**
+- Keywords without verified Trends evidence: **4191**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,6 +13,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **one man army ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/one-man-army-ai-trend
 - **hunger games faces in the sky** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/hunger-games-faces-in-the-sky
 - **kung fu turkey ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kung-fu-turkey-ai-trend
 - **365 elevator ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/365-elevator-ai-trend
@@ -20,16 +21,15 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
+- **youre gonna work ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/youre-gonna-work-ai-trend
+- **yes tokyo ai dance** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/yes-tokyo-ai-dance
+- **yacht boarding fail ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/yacht-boarding-fail-ai-trend
+- **will byers dance ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/will-byers-dance-ai
+- **to me my x men ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/to-me-my-x-men-ai-trend
+- **show you off ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/show-you-off-ai-trend
+- **run around the earth ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/run-around-the-earth-ai-trend
 - **roast me spotify wrapped ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/roast-me-spotify-wrapped-ai
-- **4 wishes ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/4-wishes-ai-trend
-- **teach me how to dougie ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://dreamina.capcut.com/ai-video/teach-me-how-to-dougie-ai
-- **snake ai video prompt** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/snake-ai-video-prompt
-- **second day of boxing ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://zooop.ai/templates/video/second-day-of-boxing-ai
-- **red carpet dance ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/red-carpet-dance-ai-video
-- **q50 sweater weather ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/q50-sweater-weather-ai
-- **no i aint crazy yb ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/no-i-aint-crazy-yb-ai-trend
-- **he wanna pay full price ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/he-wanna-pay-full-price-ai-trend
-- **fully chop takis ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/fully-chop-takis-ai-video
-- **eye on you jquellin ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/eye-on-you-jquellin-ai-video
-- **come and get it ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/come-and-get-it-ai-video
-- **cat singing happy birthday ai video** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/cat-singing-happy-birthday-ai-video
+- **pet taekwondo kick ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/pet-taekwondo-kick-ai-trend
+- **pet revenge smash phone ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pet-revenge-smash-phone-ai-trend
+- **palm beach pete ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/palm-beach-pete-ai-trend
+- **obj catch ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/obj-catch-ai-trend
