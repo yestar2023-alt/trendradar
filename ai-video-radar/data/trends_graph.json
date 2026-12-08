@@ -78888,12 +78888,13 @@
         "best image to video ai"
       ],
       "first_observed_at": "2026-11-25T05:42:34+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
-      "next_check_at": null,
+      "status": "RATE_LIMITED",
+      "last_checked_at": "2026-12-08T08:38:18+00:00",
+      "next_check_at": "2026-12-09T08:38:18+00:00",
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "error": "Google refused a direct Trends request (HTTP 429)."
     },
     "villain trend ai": {
       "keyword": "villain trend ai",
@@ -85974,7 +85975,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "paris suit dance ai trend": {
       "keyword": "paris suit dance ai trend",
@@ -85998,7 +86000,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "najha hop ai trend": {
       "keyword": "najha hop ai trend",
@@ -86010,7 +86013,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "illit its me ai dance": {
       "keyword": "illit its me ai dance",
@@ -86034,7 +86038,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "elf shower scene ai trend": {
       "keyword": "elf shower scene ai trend",
@@ -86046,7 +86051,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "dod dance ai trend": {
       "keyword": "dod dance ai trend",
@@ -86070,7 +86076,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7690891076369960244": {
       "keyword": "7690891076369960244",
@@ -86082,7 +86089,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7633506639957675284": {
       "keyword": "7633506639957675284",
@@ -86094,7 +86102,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7601558149723737360": {
       "keyword": "7601558149723737360",
@@ -86106,7 +86115,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7600287690608708865": {
       "keyword": "7600287690608708865",
@@ -86118,7 +86128,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7591899502240451841": {
       "keyword": "7591899502240451841",
@@ -86130,7 +86141,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7544744015539801397": {
       "keyword": "7544744015539801397",
@@ -86142,7 +86154,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7519181473182780725": {
       "keyword": "7519181473182780725",
@@ -86154,7 +86167,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7489269752792223037": {
       "keyword": "7489269752792223037",
@@ -86166,13 +86180,915 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "2027 fire ai trend": {
       "keyword": "2027 fire ai trend",
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-07",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
+    },
+    "will byers dance ai": {
+      "keyword": "will byers dance ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "pet taekwondo kick ai trend": {
+      "keyword": "pet taekwondo kick ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "palm beach pete ai trend": {
+      "keyword": "palm beach pete ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "dilruba dilnasheen ai dance": {
+      "keyword": "dilruba dilnasheen ai dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "you gone give it back ai video": {
+      "keyword": "you gone give it back ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "yes indeed ai trend": {
+      "keyword": "yes indeed ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "wwe smackdown ai video": {
+      "keyword": "wwe smackdown ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "winter wonderland ai dance": {
+      "keyword": "winter wonderland ai dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "white christmas outfit ai trend": {
+      "keyword": "white christmas outfit ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "wedding mic duet ai video generator": {
+      "keyword": "wedding mic duet ai video generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "walking in a winter wonderland dance": {
+      "keyword": "walking in a winter wonderland dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "waaa karate cat": {
+      "keyword": "waaa karate cat",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "waaa cat meme guide": {
+      "keyword": "waaa cat meme guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "visulora ai prompts": {
+      "keyword": "visulora ai prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "videos collage maker": {
+      "keyword": "videos collage maker",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "tory lanez freestyle ai": {
+      "keyword": "tory lanez freestyle ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "three steps above heaven ai video": {
+      "keyword": "three steps above heaven ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "theres such a difference between us ai trend": {
+      "keyword": "theres such a difference between us ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "the mentalist ai trend": {
+      "keyword": "the mentalist ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "supermodel sza overlay ai trend": {
+      "keyword": "supermodel sza overlay ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "super mana maarsolla capcut template": {
+      "keyword": "super mana maarsolla capcut template",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "spider man cafeteria scene ai trend": {
+      "keyword": "spider man cafeteria scene ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "sheru bhai love story ai video prompt": {
+      "keyword": "sheru bhai love story ai video prompt",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "shehnai shehnai grass hair ai video": {
+      "keyword": "shehnai shehnai grass hair ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "shake it off subway trio ai video": {
+      "keyword": "shake it off subway trio ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "secret sniper ai trend": {
+      "keyword": "secret sniper ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "santa taxi ai video trend": {
+      "keyword": "santa taxi ai video trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "santa taxi ai video": {
+      "keyword": "santa taxi ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "santa gift ai trend": {
+      "keyword": "santa gift ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "rose love video trend": {
+      "keyword": "rose love video trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "republic day prompts for men": {
+      "keyword": "republic day prompts for men",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "republic day prompts for girls": {
+      "keyword": "republic day prompts for girls",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "republic day baby photoshoot prompts": {
+      "keyword": "republic day baby photoshoot prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "promptsref ai prompts": {
+      "keyword": "promptsref ai prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "promptsnap ai prompts": {
+      "keyword": "promptsnap ai prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "prompt seen 26 january": {
+      "keyword": "prompt seen 26 january",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "one day little viking ai trend": {
+      "keyword": "one day little viking ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "loura ai prompts": {
+      "keyword": "loura ai prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "im rich youre poor ai trend": {
+      "keyword": "im rich youre poor ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hunger games dance ai": {
+      "keyword": "hunger games dance ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to write a multi episode ai short drama script": {
+      "keyword": "how to write a multi episode ai short drama script",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make sobxrbe freestyle ai video": {
+      "keyword": "how to make sobxrbe freestyle ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make day day act up ai video": {
+      "keyword": "how to make day day act up ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hello december ai video trend": {
+      "keyword": "hello december ai video trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "heart frame portrait ai": {
+      "keyword": "heart frame portrait ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "gta 6 boat getaway ai trend": {
+      "keyword": "gta 6 boat getaway ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "grim reaper knocks on the door ai trend": {
+      "keyword": "grim reaper knocks on the door ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "gita jayanti ai photo editing prompts": {
+      "keyword": "gita jayanti ai photo editing prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "girl and a zombie dance ai": {
+      "keyword": "girl and a zombie dance ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ghost bride couple ai video generator": {
+      "keyword": "ghost bride couple ai video generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "funny ai jump dance generator": {
+      "keyword": "funny ai jump dance generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "firefighter photo ai trend": {
+      "keyword": "firefighter photo ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "feng shui ai trend generator": {
+      "keyword": "feng shui ai trend generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "face reveal ai video prompt": {
+      "keyword": "face reveal ai video prompt",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ebrio de amor trend": {
+      "keyword": "ebrio de amor trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "desiprompt ai prompts": {
+      "keyword": "desiprompt ai prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "desi boy instagram stylish prompts": {
+      "keyword": "desi boy instagram stylish prompts",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "death comes for grandmas cat ai": {
+      "keyword": "death comes for grandmas cat ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "dancing chihuahua ai trend": {
+      "keyword": "dancing chihuahua ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "da boi freestyle ai video": {
+      "keyword": "da boi freestyle ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas ice queen ai trend": {
+      "keyword": "christmas ice queen ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas gift box ai video guide": {
+      "keyword": "christmas gift box ai video guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas gift box ai trend": {
+      "keyword": "christmas gift box ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "christmas box fell off truck": {
+      "keyword": "christmas box fell off truck",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "chatgpt republic day prompts html": {
+      "keyword": "chatgpt republic day prompts html",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "cat middle finger ai video": {
+      "keyword": "cat middle finger ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "buyno golova ai video trend": {
+      "keyword": "buyno golova ai video trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "bubble spotify story ai photo generator": {
+      "keyword": "bubble spotify story ai photo generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "blue snowflake portrait ai": {
+      "keyword": "blue snowflake portrait ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "barbie girl dance ai": {
+      "keyword": "barbie girl dance ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "baki prisoners meme ai video generator": {
+      "keyword": "baki prisoners meme ai video generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "bakery flour prank ai video generator": {
+      "keyword": "bakery flour prank ai video generator",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai werewolf selfie": {
+      "keyword": "ai werewolf selfie",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "ai action monster fight trend": {
+      "keyword": "ai action monster fight trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "123 78 dance ai trend": {
+      "keyword": "123 78 dance ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-08",
       "status": "QUEUED",
       "last_checked_at": null,
       "next_check_at": null,
@@ -92184,13 +93100,13 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-07T04:41:43+00:00",
-    "new_seeds": 18,
-    "attempted": 3,
-    "success": 3,
+    "checked_at": "2026-12-08T08:38:18+00:00",
+    "new_seeds": 75,
+    "attempted": 1,
+    "success": 0,
     "new_terms": 0,
-    "rate_limited": false,
-    "queued": 4439,
+    "rate_limited": true,
+    "queued": 4513,
     "mode": "LIVE_HTTP"
   }
 }
