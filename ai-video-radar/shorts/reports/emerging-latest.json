@@ -1,96 +1,72 @@
 {
-  "generated_at": "2026-12-08T23:31:56.273204+00:00",
-  "source_snapshot_at": "2026-12-08T23:31:53Z",
-  "source_video_count": 1860,
-  "published_last_24h_with_channel": 154,
-  "shared_name_groups": 5,
+  "generated_at": "2026-12-09T11:19:58.294569+00:00",
+  "source_snapshot_at": "2026-12-09T11:19:55Z",
+  "source_video_count": 1942,
+  "published_last_24h_with_channel": 214,
+  "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
       "anchor": "sheru bhai",
       "anchor_type": "phrase",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
+      "unique_channels": 6,
+      "ai_claimed_channels": 4,
+      "video_count": 7,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
+      "near_duplicate_caption_fraction": 0.43,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "SHERU BHAI PART-11 #explorepage #aivideo #aishorts #sherubhaiai#trending #trend#viral #reels #shorts",
-          "channel": "telugu ai creator ",
-          "channel_id": "UCP4rMGAPTd7M3UbNjQ6tInA",
-          "url": "https://www.youtube.com/watch?v=LLnBflkmEDo",
-          "published_at": "2026-12-08T13:33:53Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 639,
+          "title": "Honey Bunny With Sheru Bhai🐯| Ai Transformation | Sheru Bhai Honey Bunny",
+          "channel": "vishun kelvin",
+          "channel_id": "UCjuwMK4TvyTxO0U9evRDCLQ",
+          "url": "https://www.youtube.com/watch?v=3LuHpVEqXsQ",
+          "published_at": "2026-12-08T12:32:41Z",
+          "first_seen_at": "2026-12-09T11:19:55Z",
+          "views": 7064,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts​ #sheru​​ #oggy​​ #happy​​",
+          "channel": "Debasish Das",
+          "channel_id": "UCfAINeHeqFAjfqrgIUeJRrw",
+          "url": "https://www.youtube.com/watch?v=04N8BOjT9ow",
+          "published_at": "2026-12-08T13:00:26Z",
+          "first_seen_at": "2026-12-09T11:19:55Z",
+          "views": 1293,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Honey Bunny With Sheru Bhai 🤯💥 | AI Transformation | All Honey Bunny Characters With Sheru Bhai ",
+          "channel": "UP TOONS HINDI ",
+          "channel_id": "UC-lGLNF9KTce_nXYIOFbLEA",
+          "url": "https://www.youtube.com/watch?v=JJAdTp6FE3I",
+          "published_at": "2026-12-08T13:00:38Z",
+          "first_seen_at": "2026-12-09T11:19:55Z",
+          "views": 1079,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Create This Viral Sheru Bhai AI Video in 30 Seconds! 🔥 #trendingshorts",
-          "channel": "Techy RN",
-          "channel_id": "UCwVMMt9Ur97fYF5pgCxVzNA",
-          "url": "https://www.youtube.com/watch?v=GeCj8rOgMfA",
-          "published_at": "2026-12-08T03:45:06Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 502,
+          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
+          "channel": "@karan_2K",
+          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
+          "url": "https://www.youtube.com/watch?v=PSTQU5YO1bo",
+          "published_at": "2026-12-08T15:31:56Z",
+          "first_seen_at": "2026-12-09T11:19:55Z",
+          "views": 992,
           "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Sheru bhai new trend video banao ai se bilkul free me🦁🦁#aivideo#sherubhaiai#techchannel#youtubevideo",
-          "channel": "Tech Kashar",
-          "channel_id": "UCc8_pbNcuXMDBjz5Vpd6png",
-          "url": "https://www.youtube.com/watch?v=pCkmkIsXkE8",
-          "published_at": "2026-12-08T19:37:39Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 1,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "aura farming",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Viral Aura Farming AI Video Apni Photo Se 😎 Google Flow AI Trend #shorts",
-          "channel": "Assad Bhai",
-          "channel_id": "UCo3uvHcCVdsv7faYKMWGF0A",
-          "url": "https://www.youtube.com/watch?v=I6XZ5igsaz0",
-          "published_at": "2026-12-08T10:00:19Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 989,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Trending Aura Farming viral trend video editing | Instagram trending aura farming ai video editing 😎",
-          "channel": "SonnuSky",
-          "channel_id": "UCqsKLQyRJBk-Th7VZbbbHNg",
-          "url": "https://www.youtube.com/watch?v=H0zl_Gw-Rd0",
-          "published_at": "2026-12-08T11:00:37Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 12,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
+          "ai_evidence": "AI制作未验证",
           "actions": []
         }
       ]
@@ -114,8 +90,8 @@
           "url": "https://www.youtube.com/watch?v=W34JE50Vbi8",
           "published_at": "2026-12-08T15:01:50Z",
           "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 5272,
-          "observed_growth_per_hour": null,
+          "views": 22930,
+          "observed_growth_per_hour": 1496.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -127,44 +103,6 @@
           "published_at": "2026-12-08T19:26:29Z",
           "first_seen_at": "2026-12-08T23:31:53Z",
           "views": 0,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#islamicvideo",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Islamic video short #bayan #islamicvideo #video #shorts #aigenerated #trending",
-          "channel": "Gulrej vines real video",
-          "channel_id": "UCNgQ2qzF85Pdzm9rerWQyGw",
-          "url": "https://www.youtube.com/watch?v=FwZ4goHZrqo",
-          "published_at": "2026-12-08T02:07:07Z",
-          "first_seen_at": "2026-12-08T10:54:58Z",
-          "views": 214222,
-          "observed_growth_per_hour": 16243.3,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Surah Alam Nashrah Tilawat❤️ #viral #islamicreminder #islamicvideo #aivideo",
-          "channel": "AI Ki Duniya",
-          "channel_id": "UCnxDhiYLeSIqL5xXSZQ001Q",
-          "url": "https://www.youtube.com/watch?v=K_8p1lNFVJE",
-          "published_at": "2026-12-08T16:19:14Z",
-          "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 1138,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -190,8 +128,8 @@
           "url": "https://www.youtube.com/watch?v=LLnBflkmEDo",
           "published_at": "2026-12-08T13:33:53Z",
           "first_seen_at": "2026-12-08T23:31:53Z",
-          "views": 639,
-          "observed_growth_per_hour": null,
+          "views": 856,
+          "observed_growth_per_hour": 18.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -203,7 +141,7 @@
           "published_at": "2026-12-08T15:41:21Z",
           "first_seen_at": "2026-12-08T23:31:53Z",
           "views": 5,
-          "observed_growth_per_hour": null,
+          "observed_growth_per_hour": 0.0,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
