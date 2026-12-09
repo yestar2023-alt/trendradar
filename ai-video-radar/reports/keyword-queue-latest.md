@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-08**
+Report date: **2026-12-09**
 
-- URL rows reviewed: **111**
-- Distinct URL observations: **111**
-- Keyword candidates preserved (including earlier scans): **4191**
-- Keywords without verified Trends evidence: **4191**
+- URL rows reviewed: **45**
+- Distinct URL observations: **45**
+- Keyword candidates preserved (including earlier scans): **4228**
+- Keywords without verified Trends evidence: **4228**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -21,6 +21,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
+- **dancing chihuahua ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/dancing-chihuahua-ai-trend
 - **youre gonna work ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/youre-gonna-work-ai-trend
 - **yes tokyo ai dance** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/yes-tokyo-ai-dance
 - **yacht boarding fail ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/yacht-boarding-fail-ai-trend
@@ -32,4 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **pet taekwondo kick ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/pet-taekwondo-kick-ai-trend
 - **pet revenge smash phone ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pet-revenge-smash-phone-ai-trend
 - **palm beach pete ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/palm-beach-pete-ai-trend
-- **obj catch ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/obj-catch-ai-trend
