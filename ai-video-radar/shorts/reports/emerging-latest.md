@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-10 10:59
-- 数据库视频：1974；24小时内且有频道ID的非教程候选：143
-- 自动发现跨账号同名/同词线索：1
+- 最新成功快照（北京）：2026-12-11 03:40
+- 数据库视频：1901；24小时内且有频道ID的非教程候选：146
+- 自动发现跨账号同名/同词线索：3
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -17,20 +17,45 @@
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：9；其中AI文字自述频道：5；视频：9
-- 相同动作词：无；主文案复用比例：11%；人工复核优先级分：35/100（并非SEO评分）
+- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| RAJKISHOR MAHTO OFFICIAL  | [😱 Shiva All Characters in Real Life ll 4K Transformation / Wedding Life Part 1](https://www.youtube.com/watch?v=3Y-y2TVKEuc) | 2026-12-09 12:31 | 2026-12-10 10:59 | 13399 | 待多次采样 | AI制作未验证 |
-| R.D Rocks | [🤯Chhota Bheem All Characters in Barbie Doll Life 🎀/ AI Transformation part-2 / Dholakpur Barbie Look](https://www.youtube.com/watch?v=iiIVWyXC1XE) | 2026-12-09 14:30 | 2026-12-10 10:59 | 1953 | 待多次采样 | 作者文字自述AI |
-| Epicora Stories | [😱 Rudra All Characters in Real Life ll 4K Transformation / Wedding Life Part 1 💍❤️](https://www.youtube.com/watch?v=OktqhEtVi9A) | 2026-12-09 13:52 | 2026-12-10 10:59 | 1834 | 待多次采样 | AI制作未验证 |
-| Cartoon Life • 5.3M views • 8 hours ago...  | [🔥Shiva Cartoon All Characters In Army officer version / Cartoon Life VS Army Life @CartoonLifeeditz ](https://www.youtube.com/watch?v=MBpF6mz77as) | 2026-12-09 11:00 | 2026-12-10 10:59 | 1403 | 待多次采样 | AI制作未验证 |
+| Epicora Stories | [😱 Shiva All Characters in Real Life ll 4K Transformation / Wedding Life Part 4 💍❤️](https://www.youtube.com/watch?v=2g5OEBCM_Mk) | 2026-12-10 13:21 | 2026-12-11 03:40 | 25166 | 待多次采样 | AI制作未验证 |
+| harveer cartoon | [🔥 Motu Patlu All Characters in Bhikhari Life Version 😱 / AI Cartoon Transformation](https://www.youtube.com/watch?v=vPqdtQrq4SM) | 2026-12-10 12:30 | 2026-12-11 03:40 | 5828 | 待多次采样 | 作者文字自述AI |
+| Toon Reality | [🔥 Little Singham All Characters Become Snake Look 🐍 / Snake Look Transformation! 🐍](https://www.youtube.com/watch?v=1Gfp01oMSvQ) | 2026-12-10 14:26 | 2026-12-11 03:40 | 2434 | 待多次采样 | AI制作未验证 |
+| Real Toon Zero | [Shiva Cartoon All Characters Zombie Version / All Characters Zombie Transformation #shivacartoon](https://www.youtube.com/watch?v=_B8-ie88H0Q) | 2026-12-10 14:30 | 2026-12-11 03:40 | 1251 | 待多次采样 | AI制作未验证 |
+
+### 2. shiva all characters
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：5；其中AI文字自述频道：2；视频：5
+- 相同动作词：无；主文案复用比例：60%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Epicora Stories | [😱 Shiva All Characters in Real Life ll 4K Transformation / Wedding Life Part 4 💍❤️](https://www.youtube.com/watch?v=2g5OEBCM_Mk) | 2026-12-10 13:21 | 2026-12-11 03:40 | 25166 | 待多次采样 | AI制作未验证 |
+| Real Toon Zero | [Shiva Cartoon All Characters Zombie Version / All Characters Zombie Transformation #shivacartoon](https://www.youtube.com/watch?v=_B8-ie88H0Q) | 2026-12-10 14:30 | 2026-12-11 03:40 | 1251 | 待多次采样 | AI制作未验证 |
+| Experiment With Village  | [😱 Shiva All Characters in Real Life ll 4K Transformation / sadi life doolha Life Part 2 💍❤️](https://www.youtube.com/watch?v=SKWXzIWUHjY) | 2026-12-10 10:38 | 2026-12-11 03:40 | 653 | 待多次采样 | 作者文字自述AI |
+| Toons Duniya | [😱 Shiva All Characters in Real Life ll 4K Transformation / Wedding Life  💍❤️](https://www.youtube.com/watch?v=iJT952hlUgU) | 2026-12-10 13:30 | 2026-12-11 03:40 | 481 | 待多次采样 | AI制作未验证 |
+
+### 3. marco rubio
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| ABC News 4 | [Marco Rubio reacts to the AI memes he's seen of himself](https://www.youtube.com/watch?v=pEDzhBDMqRQ) | 2026-12-10 11:22 | 2026-12-11 03:40 | 7305 | 待多次采样 | 作者文字自述AI |
+| ABC 33/40 | [Marco Rubio on AI memes of his family](https://www.youtube.com/watch?v=4q5Z3pHLhlg) | 2026-12-10 07:28 | 2026-12-11 03:40 | 1935 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
+| GTA 6 UNCUT | [13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 #shorts](https://www.youtube.com/watch?v=SKGzwSSbsQ0) | 百万播放候选，仍需验证AI | 2026-12-10 07:00 | 2026-12-11 03:40 | 2189314 | 待二次采样 |
+| The Best Nails USA | [AI nail designs are not for the WEAK 🤣🙌✨ #nails #meme #fun #manicure #aimemes #funnails #nailart](https://www.youtube.com/watch?v=WxLMeOVw6mg) | 10万级早期观察，不是爆款 | 2026-12-10 08:14 | 2026-12-11 03:40 | 508696 | 待二次采样 |
 
 ## 人工核验清单
 

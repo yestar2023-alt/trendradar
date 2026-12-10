@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-10T02:59:34.443985+00:00",
-  "source_snapshot_at": "2026-12-10T02:59:31Z",
-  "snapshot_video_count": 1974,
+  "built_at": "2026-12-10T19:40:50.701367+00:00",
+  "source_snapshot_at": "2026-12-10T19:40:48Z",
+  "snapshot_video_count": 1901,
   "named_theme_count": 1,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
@@ -17,22 +17,48 @@
       "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
       "existing_before": null,
       "previous_evidence_url": null,
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 1018,
-      "first_observed_at": "2026-12-10T02:59:31Z",
+      "videos": 3,
+      "channel_count": 3,
+      "claimed_ai_creations": 1,
+      "independent_claimed_creator_count": 1,
+      "max_observed_views": 1380,
+      "first_observed_at": "2026-12-10T19:40:48Z",
       "examples": [
         {
-          "video_id": "q-Oo34kJ7-c",
-          "title": "Suzuki Fronx Modified 🔥 | NEON CHAMELEON DUAL-TONE | AI Car Transformation",
-          "url": "https://www.youtube.com/watch?v=q-Oo34kJ7-c",
+          "video_id": "B_gwXtkFRK8",
+          "title": "MARUTI SUZUKI BALENO GT RS 🌧️🔥 MONSOON EDITION | AI Car Transformation | TORQEN.BUILDS",
+          "url": "https://www.youtube.com/watch?v=B_gwXtkFRK8",
           "channel": "TORQEN BUILDS",
           "channel_id": "UCpqV7EkqXvDmM7poWmIMiFA",
-          "published_at": "2026-12-09T08:00:18Z",
-          "first_seen_at": "2026-12-10T02:59:31Z",
-          "views": 1018,
+          "published_at": "2026-12-10T07:45:28Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1380,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        },
+        {
+          "video_id": "gY-UXqujfzI",
+          "title": "😱 INSANE Mahindra Scorpio Modification! 🔥 | AI Generated Car Transformation #Shorts#MahindraScorpio",
+          "url": "https://www.youtube.com/watch?v=gY-UXqujfzI",
+          "channel": "NOOB AI01",
+          "channel_id": "UCUU41oWpKXevI5YFmET1n6w",
+          "published_at": "2026-12-10T03:38:40Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1377,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字/标签自述AI",
+          "creative_claimed": true
+        },
+        {
+          "video_id": "n6qEYZrt5So",
+          "title": "Maruti Suzuki Baleno AI Assembly 😱🔥 | Dream Car Transformation #shorts",
+          "url": "https://www.youtube.com/watch?v=n6qEYZrt5So",
+          "channel": "Neon Auto AI",
+          "channel_id": "UCU7HMrC6IGFhZv8-ysSm0rA",
+          "published_at": "2026-12-10T10:41:19Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1249,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
@@ -40,5 +66,15 @@
       ]
     }
   ],
-  "unmatched_creative_candidates": []
+  "unmatched_creative_candidates": [
+    {
+      "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 #shorts",
+      "url": "https://www.youtube.com/watch?v=SKGzwSSbsQ0",
+      "views": 2189314,
+      "channel": "GTA 6 UNCUT",
+      "first_seen_at": "2026-12-10T19:40:48Z",
+      "published_at": "2026-12-09T23:00:23Z",
+      "observed_growth_per_hour": null
+    }
+  ]
 }

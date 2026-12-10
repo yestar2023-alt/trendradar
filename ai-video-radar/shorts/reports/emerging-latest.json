@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T02:59:34.562346+00:00",
-  "source_snapshot_at": "2026-12-10T02:59:31Z",
-  "source_video_count": 1974,
-  "published_last_24h_with_channel": 143,
-  "shared_name_groups": 1,
+  "generated_at": "2026-12-10T19:40:50.777227+00:00",
+  "source_snapshot_at": "2026-12-10T19:40:48Z",
+  "source_video_count": 1901,
+  "published_last_24h_with_channel": 146,
+  "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
@@ -15,18 +15,18 @@
       "video_count": 9,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.11,
+      "near_duplicate_caption_fraction": 0.33,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "😱 Shiva All Characters in Real Life ll 4K Transformation | Wedding Life Part 1",
-          "channel": "RAJKISHOR MAHTO OFFICIAL ",
-          "channel_id": "UCxKqO3WFkmGTrPUl2Q8KIOQ",
-          "url": "https://www.youtube.com/watch?v=3Y-y2TVKEuc",
-          "published_at": "2026-12-09T04:31:00Z",
-          "first_seen_at": "2026-12-10T02:59:31Z",
-          "views": 13399,
+          "title": "😱 Shiva All Characters in Real Life ll 4K Transformation | Wedding Life Part 4 💍❤️",
+          "channel": "Epicora Stories",
+          "channel_id": "UCMk5PR8-356V9-pGmh8VITQ",
+          "url": "https://www.youtube.com/watch?v=2g5OEBCM_Mk",
+          "published_at": "2026-12-10T05:21:46Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 25166,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": [
@@ -34,13 +34,89 @@
           ]
         },
         {
-          "title": "🤯Chhota Bheem All Characters in Barbie Doll Life 🎀| AI Transformation part-2 | Dholakpur Barbie Look",
-          "channel": "R.D Rocks",
-          "channel_id": "UCHr1Ftgi62t5hCFrgOJJTsw",
-          "url": "https://www.youtube.com/watch?v=iiIVWyXC1XE",
-          "published_at": "2026-12-09T06:30:23Z",
-          "first_seen_at": "2026-12-10T02:59:31Z",
-          "views": 1953,
+          "title": "🔥 Motu Patlu All Characters in Bhikhari Life Version 😱 | AI Cartoon Transformation",
+          "channel": "harveer cartoon",
+          "channel_id": "UCTYD5fgJvzbriWClWfaXNKA",
+          "url": "https://www.youtube.com/watch?v=vPqdtQrq4SM",
+          "published_at": "2026-12-10T04:30:18Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 5828,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🔥 Little Singham All Characters Become Snake Look 🐍 | Snake Look Transformation! 🐍",
+          "channel": "Toon Reality",
+          "channel_id": "UCaIlGrXRzhOTh6e1qv8rxDA",
+          "url": "https://www.youtube.com/watch?v=1Gfp01oMSvQ",
+          "published_at": "2026-12-10T06:26:18Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 2434,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Shiva Cartoon All Characters Zombie Version | All Characters Zombie Transformation #shivacartoon",
+          "channel": "Real Toon Zero",
+          "channel_id": "UCGWKbr28aXenTCrVxl7ZUbg",
+          "url": "https://www.youtube.com/watch?v=_B8-ie88H0Q",
+          "published_at": "2026-12-10T06:30:25Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1251,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "shiva all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 5,
+      "ai_claimed_channels": 2,
+      "video_count": 5,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.6,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "😱 Shiva All Characters in Real Life ll 4K Transformation | Wedding Life Part 4 💍❤️",
+          "channel": "Epicora Stories",
+          "channel_id": "UCMk5PR8-356V9-pGmh8VITQ",
+          "url": "https://www.youtube.com/watch?v=2g5OEBCM_Mk",
+          "published_at": "2026-12-10T05:21:46Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 25166,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Shiva Cartoon All Characters Zombie Version | All Characters Zombie Transformation #shivacartoon",
+          "channel": "Real Toon Zero",
+          "channel_id": "UCGWKbr28aXenTCrVxl7ZUbg",
+          "url": "https://www.youtube.com/watch?v=_B8-ie88H0Q",
+          "published_at": "2026-12-10T06:30:25Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1251,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "😱 Shiva All Characters in Real Life ll 4K Transformation | sadi life doolha Life Part 2 💍❤️",
+          "channel": "Experiment With Village ",
+          "channel_id": "UCro8VRCXVoCwiEIbimMQ_4g",
+          "url": "https://www.youtube.com/watch?v=SKWXzIWUHjY",
+          "published_at": "2026-12-10T02:38:10Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 653,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": [
@@ -48,33 +124,92 @@
           ]
         },
         {
-          "title": "😱 Rudra All Characters in Real Life ll 4K Transformation | Wedding Life Part 1 💍❤️",
-          "channel": "Epicora Stories",
-          "channel_id": "UCMk5PR8-356V9-pGmh8VITQ",
-          "url": "https://www.youtube.com/watch?v=OktqhEtVi9A",
-          "published_at": "2026-12-09T05:52:24Z",
-          "first_seen_at": "2026-12-10T02:59:31Z",
-          "views": 1834,
+          "title": "😱 Shiva All Characters in Real Life ll 4K Transformation | Wedding Life  💍❤️",
+          "channel": "Toons Duniya",
+          "channel_id": "UCAWRpOAz-Xt7gewa5C45jjg",
+          "url": "https://www.youtube.com/watch?v=iJT952hlUgU",
+          "published_at": "2026-12-10T05:30:49Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 481,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": [
             "transform"
           ]
+        }
+      ]
+    },
+    {
+      "anchor": "marco rubio",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Marco Rubio reacts to the AI memes he's seen of himself",
+          "channel": "ABC News 4",
+          "channel_id": "UCunkVlKjHWCJ6OKfffus19Q",
+          "url": "https://www.youtube.com/watch?v=pEDzhBDMqRQ",
+          "published_at": "2026-12-10T03:22:12Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 7305,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
         },
         {
-          "title": "🔥Shiva Cartoon All Characters In Army officer version | Cartoon Life VS Army Life @CartoonLifeeditz ",
-          "channel": "Cartoon Life • 5.3M views • 8 hours ago... ",
-          "channel_id": "UC5rpXBniYkcr_1bhxwhUAog",
-          "url": "https://www.youtube.com/watch?v=MBpF6mz77as",
-          "published_at": "2026-12-09T03:00:21Z",
-          "first_seen_at": "2026-12-10T02:59:31Z",
-          "views": 1403,
+          "title": "Marco Rubio on AI memes of his family",
+          "channel": "ABC 33/40",
+          "channel_id": "UCIul30v9pU1JxKx6jlI7wBA",
+          "url": "https://www.youtube.com/watch?v=4q5Z3pHLhlg",
+          "published_at": "2026-12-09T23:28:35Z",
+          "first_seen_at": "2026-12-10T19:40:48Z",
+          "views": 1935,
           "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
+          "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 #shorts",
+      "channel": "GTA 6 UNCUT",
+      "channel_id": "UCkpmwewf6_s1oX1duZS1SfA",
+      "url": "https://www.youtube.com/watch?v=SKGzwSSbsQ0",
+      "published_at": "2026-12-09T23:00:23Z",
+      "first_seen_at": "2026-12-10T19:40:48Z",
+      "views": 2189314,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "loyalty everyone left trevor",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "百万播放候选，仍需验证AI"
+    },
+    {
+      "title": "AI nail designs are not for the WEAK 🤣🙌✨ #nails #meme #fun #manicure #aimemes #funnails #nailart",
+      "channel": "The Best Nails USA",
+      "channel_id": "UCXbF6lSs3Cm3TSMptR1MEyw",
+      "url": "https://www.youtube.com/watch?v=WxLMeOVw6mg",
+      "published_at": "2026-12-10T00:14:07Z",
+      "first_seen_at": "2026-12-10T19:40:48Z",
+      "views": 508696,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "nail designs weak",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }
