@@ -1,16 +1,16 @@
 # 最近24小时 AI 短视频：百万爆款候选（未核验画面）
 
-- 北京时间：2026-12-09 19:19
-- 视频发布时间窗口：2026-12-08 19:19 — 2026-12-09 19:19（北京时间）
+- 北京时间：2026-12-10 10:59
+- 视频发布时间窗口：2026-12-09 10:59 — 2026-12-10 10:59（北京时间）
 - 本轮搜索成功率：3/3；失败：0
-- 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：49条
+- 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：47条
 - 其中只靠作者合成内容声明（标题/标签无AI词）检出的百万候选：0条
-- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：220
-- 全部候选中单条观看量≥1,000,000的视频：56（含非AI/未验证AI内容）
+- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：146
+- 全部候选中单条观看量≥1,000,000的视频：45（含非AI/未验证AI内容）
 - **百万爆款 AI/合成媒体候选：0**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
-- **其他百万播放待核验视频：56**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
+- **其他百万播放待核验视频：45**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
 - **早期观察，非爆款：0**（单条≥100,000但未满百万）
-- 历史快照后首次观察到的原视频：142
+- 历史快照后首次观察到的原视频：138
 - 搜索方式：关键词轮换+先前视频重新采样；不依赖九站模板监控
 
 > **严格定义**：爆款门槛是最近24小时内发布的单条视频，当前累计≥100万次观看。
@@ -27,63 +27,58 @@
 |---|---|---|---:|---:|---|
 | — | — | — | — | — | 本轮无合格百万AI候选，禁止用低播放视频凑数 |
 
-## 其他百万播放视频（56条；AI身份未确认，单独供人工查看）
+## 其他百万播放视频（45条；AI身份未确认，单独供人工查看）
 
 > 这张表可能包含普通非AI爆款，不等于确认由AI生成、可复刻或有SEO机会。API未返回合成声明不是创作者明确否认AI。
 > 与上方已具AI文字/作者声明的百万候选互斥；只列本轮刷新真实观看数据、近24小时发布的短视频。最多前50条；全量见latest.csv。
 
 | 原视频（可点击） | 频道 | 官方发布（北京） | 采样播放量 | 合成媒体声明 | 发现来源 |
 |---|---|---|---:|---|---|
-| [Godzilla x Kong: Supernova / Official Teaser Trailer](https://www.youtube.com/watch?v=7-H5jiGZeTM) | Warner Bros. | 2026-12-09 00:59 | 11,341,474 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [Гномик vs ПОЛЯРНЫЙ МЕДВЕДЬ 2026 МЕМЫ Погоня ЧЕЛЛЕНДЖ #gmod #sfm](https://www.youtube.com/watch?v=8vmHKl6TPzE) | DRЫNDA | 2026-12-08 21:00 | 10,037,005 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [Harry Potter and the Philosopher’s Stone / Official Final Trailer / HBO Max](https://www.youtube.com/watch?v=5wUzpKCAD6k) | HBO Max | 2026-12-09 00:00 | 9,572,812 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [Old Souls 🪐](https://www.youtube.com/watch?v=c6WMDv-vQ2c) | Gneef | 2026-12-09 03:22 | 7,773,424 | API未返回 | broad_no_keyword:BR |
-| [幽灵进家里了 #sonic  #sonic3 #shorts #cosplay](https://www.youtube.com/watch?v=1Dq_fD-HyQQ) | 索尼克绒旅 | 2026-12-08 20:01 | 6,184,620 | API未返回 | broad_no_keyword:TR |
-| [Santa pulled up in an old red pickup with a Christmas tree in the back and jumped out with her gift](https://www.youtube.com/watch?v=nNHnGS44zvg) | Solo Volleyball Trainer | 2026-12-08 23:18 | 6,025,750 | API未返回 | broad_no_keyword:BR |
-| [Can you draw an EGG using only ONE line?](https://www.youtube.com/watch?v=ScqwGLn7BrU) | Topper Guild | 2026-12-08 21:00 | 6,001,623 | API未返回 | broad_no_keyword:BR |
-| [kaget bisa keluar cat nya 😳](https://www.youtube.com/watch?v=PrM1ODpoLIY) | Irene Suwandi | 2026-12-08 19:55 | 5,861,719 | API未返回 | broad_no_keyword:BR |
-| [Funny Bike Prank on Dadu🤣](https://www.youtube.com/watch?v=UkEyI343G3g) | Factomato | 2026-12-08 20:00 | 4,995,696 | API未返回 | broad_no_keyword:TR |
-| [Fede me envió un regalo de navidad🙌🏻🎁🎄](https://www.youtube.com/watch?v=qdP3Q5_rLxg) | Mariano Razo | 2026-12-09 04:16 | 4,630,566 | API未返回 | broad_no_keyword:BR |
-| [How To Make Chalk From Eggshells 😮](https://www.youtube.com/watch?v=yFg_CkJnUAU) | Zack D. Films | 2026-12-08 21:30 | 4,449,257 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [He Fell With A Collapsing Skyscraper 😱](https://www.youtube.com/watch?v=ePPFoLQn_wo) | Zack D. Films | 2026-12-08 23:30 | 4,388,901 | API未返回 | broad_no_keyword:BR |
-| [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts](https://www.youtube.com/watch?v=gUKz3GWPlnY) | More Jasmin and James | 2026-12-09 03:20 | 3,892,288 | API未返回 | broad_no_keyword:BR |
-| [절대 왼쪽 아래를 보지마세요 😤](https://www.youtube.com/watch?v=MgwKLQyjHjk) | ILLIT | 2026-12-08 20:00 | 3,755,447 | API未返回 | broad_no_keyword:BR |
-| [Baby's Red Balloon Popped... Then Daddy Saves the Day! 😂🎈 #familyfun #babyreaction](https://www.youtube.com/watch?v=v3yv-8vGS-A) | Nellie Family | 2026-12-09 01:36 | 3,686,880 | API未返回 | broad_no_keyword:BR |
-| [One Jump, New Outfit! 😱](https://www.youtube.com/watch?v=UtH0M6GlkqQ) | Diary of 4 | 2026-12-08 22:23 | 3,540,561 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [Latest  Episode 21 Teaser - Hurmat -  / [Dananeer Mobeen & Shahveer Jafry] HUM COMEDY](https://www.youtube.com/watch?v=zyDDaOEDxBg) | HUM Comedy | 2026-12-08 23:35 | 3,336,662 | API未返回 | broad_no_keyword:BR |
-| [Sonic the Hedgehog 4 / Trailer Tomorrow (2027 movie)](https://www.youtube.com/watch?v=nhTSJebefIs) | Paramount Pictures | 2026-12-08 22:00 | 3,274,681 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [aldo wijaya ga bisa ditantang.](https://www.youtube.com/watch?v=tuYKkCmUUrU) | Aldo Wijaya | 2026-12-08 19:30 | 2,855,745 | API未返回 | broad_no_keyword:BR |
-| [Seberapa Mematikan Senjata Kuno! #shorts #faktaunik](https://www.youtube.com/watch?v=uQjh_-zetz4) | Your Daily Videos | 2026-12-09 06:00 | 2,783,337 | API未返回 | broad_no_keyword:BR |
-| [Theo thought it was chocolate! 🤣🤮](https://www.youtube.com/watch?v=9iOsD50heoE) | Clube da Zoe | 2026-12-09 07:00 | 2,687,867 | API未返回 | broad_no_keyword:BR |
-| [como os DESENHOS ANIMADOS realmente deveriam ser](https://www.youtube.com/watch?v=89pzj_-7044) | Giuliana Mafra | 2026-12-08 23:00 | 2,661,243 | API未返回 | broad_no_keyword:BR |
-| [Ya me voy HERMANITA](https://www.youtube.com/watch?v=sUmYQVmIr2A) | BeluHistorias | 2026-12-09 02:45 | 2,643,563 | API未返回 | broad_no_keyword:BR |
-| [The Future of Band-Aids](https://www.youtube.com/watch?v=oUhdFbgD1W8) | ProjectTomorrow | 2026-12-09 04:49 | 2,522,390 | API未返回 | broad_no_keyword:BR |
-| [Con el disfraz de pajarito xd](https://www.youtube.com/watch?v=91vanMa11d4) | Wekas | 2026-12-09 02:22 | 2,438,118 | API未返回 | broad_no_keyword:BR |
-| [Yeraltı 26. Bölüm 2. Fragmanı - Oraya Giderseniz Sağ Çıkamazsınız!"](https://www.youtube.com/watch?v=1-xX9eWEf70) | Yeraltı | 2026-12-09 01:34 | 2,423,417 | API未返回 | broad_no_keyword:TR |
-| [This Toddler Took Dad’s Phone and Put Him to Work 😂](https://www.youtube.com/watch?v=hlJlXCVsaOg) | Sam Family | 2026-12-08 21:00 | 2,418,399 | API未返回 | broad_no_keyword:BR |
-| [Hair Extension S•2 🔥Part 103🔥Yes,Hair Extension "The Tooth"  is approaching its final chapter..](https://www.youtube.com/watch?v=d9OWQL2-IUk) | Manjusha Martin | 2026-12-08 21:34 | 2,389,186 | API未返回 | broad_no_keyword:TR |
-| [Enzo Made Koundé Flip 😭🤸](https://www.youtube.com/watch?v=yTAHmhVi70Y) | Playmakerz | 2026-12-09 07:47 | 2,365,836 | API未返回 | broad_no_keyword:BR |
-| [How Squirrels Were Trained For A Movie 😮](https://www.youtube.com/watch?v=55s4jBuVNFA) | Zack D. Films | 2026-12-09 02:30 | 2,348,671 | API未返回 | broad_no_keyword:BR |
-| [Cadel is so sweet 🥰🥹](https://www.youtube.com/watch?v=hYdzyFLODao) | Cadel and Mia | 2026-12-09 03:45 | 2,321,046 | API未返回 | broad_no_keyword:BR |
-| [EU FUGINDO DA COR AZUL KAKAKAK😹🩷 diferentes cores de squishies!!!](https://www.youtube.com/watch?v=XWKohBjLU4Y) | mihtanino | 2026-12-09 02:21 | 2,255,709 | API未返回 | broad_no_keyword:BR, broad_no_keyword:TR |
-| [PESSOAS NOTURNAS VS PESSOAS DIURNAS EM CASA 😹 KKKKK](https://www.youtube.com/watch?v=eVkstPQUR6k) | MoriMura | 2026-12-09 05:57 | 2,237,459 | API未返回 | broad_no_keyword:BR |
-| [Bir Dikdörtgen Çizmek Bu Kadar Zor Olmamalı Dedirten VAR Anları 😅](https://www.youtube.com/watch?v=KZJxO2NpRPY) | Yorum Şefi | 2026-12-09 01:00 | 2,208,641 | API未返回 | broad_no_keyword:TR |
-| [você sabe o TAMANHO REAL dessas coisas???](https://www.youtube.com/watch?v=vaYBahfi8II) | Giuliana Mafra | 2026-12-09 03:00 | 2,203,745 | API未返回 | broad_no_keyword:BR |
-| [Why Sport Moms Want This Changing Tent / Sideline Shed](https://www.youtube.com/watch?v=SG4ByF8zwJo) | Sideline Shed | 2026-12-08 19:46 | 2,108,341 | API未返回 | broad_no_keyword:BR |
-| [The Hot Pot Hack Restaurants Don't Want You to Know](https://www.youtube.com/watch?v=64DOraGY2T0) | Shu Xu | 2026-12-09 00:00 | 2,016,552 | API未返回 | broad_no_keyword:BR |
-| [Manifest Hayranı Yaşadıklarını Anlattı Artık Sadece Sueda'yı Destekliyorum!](https://www.youtube.com/watch?v=5HxlBWwyFS8) | ArmağanCastYT | 2026-12-09 00:32 | 2,016,138 | API未返回 | broad_no_keyword:TR |
-| [When your kids try to be helpful, but they make things worse.](https://www.youtube.com/watch?v=AkZ7HhKX6bs) | Daniel LaBelle | 2026-12-08 23:38 | 1,954,935 | API未返回 | broad_no_keyword:BR |
-| [Grandpa Needed Crutches… Until The Band Started Playing 😂🎺 #grandpa #christmas #dance #baby](https://www.youtube.com/watch?v=bFBHd_tXFaY) | Old Guy Energy | 2026-12-08 20:53 | 1,889,816 | API未返回 | broad_no_keyword:BR |
-| [Isn't thisthe coziest childhood memory? #ghibli #shorts #rain #villagelife](https://www.youtube.com/watch?v=Q1fitXBwa_k) | The Cozy Kitchen  | 2026-12-08 22:35 | 1,861,081 | API未返回 | broad_no_keyword:BR |
-| [ENTREGANDO O DINHEIRO QUE A MIA GANHOU 💰😱👀](https://www.youtube.com/watch?v=ozKsqXZ5lNY) | Pai da Mia | 2026-12-08 23:05 | 1,603,128 | API未返回 | broad_no_keyword:BR |
-| [O valentão apostou que você não tem coragem de entrar nessa casa](https://www.youtube.com/watch?v=bdMVqK9hn5g) | Tereza edições | 2026-12-09 04:00 | 1,587,455 | API未返回 | broad_no_keyword:BR |
-| [Pick Your Potato Fries](https://www.youtube.com/watch?v=l_s5oKFHsO0) | DoubleBite | 2026-12-08 21:57 | 1,564,883 | API未返回 | broad_no_keyword:BR |
-| [it’s gonna taste even better the second time I eat it 🤪🎂🎄 #DIY #baking #craft making a cake](https://www.youtube.com/watch?v=kHK-sQcEHWI) | Serena Neel | 2026-12-09 05:00 | 1,480,137 | API未返回 | broad_no_keyword:BR |
-| [Sanjev New getup😍🥳 #shorts #punjab #speech](https://www.youtube.com/watch?v=O5_hrXZbEiA) | With Love Nagaraj Sangeetha | 2026-12-08 20:45 | 1,467,540 | API未返回 | broad_no_keyword:TR |
-| [Tudo errado 🤣🤣🤣 #funny #shorts](https://www.youtube.com/watch?v=JV1PN93cxt4) | Bruno Alex | 2026-12-09 04:29 | 1,451,252 | API未返回 | broad_no_keyword:BR |
-| [ALL I WANT FOR CHRISTMAS IS YOU / Family Voices ⚰️👶](https://www.youtube.com/watch?v=-DmHA-WajkQ) | XANSANA | 2026-12-08 22:15 | 1,432,579 | API未返回 | broad_no_keyword:BR |
-| [₹60 mein 180 Km aur Silencer se Paani! 🤯 India ki Hydrogen Bike vs EV! #Shorts #Tech](https://www.youtube.com/watch?v=OzcswmX7E6o) | VARUN VASHISHTH | 2026-12-08 21:02 | 1,414,044 | API未返回 | broad_no_keyword:BR |
-| [MAMÁ VS PAPÁ CUANDO LOS TIENES QUE DESPERTAR 💀😱](https://www.youtube.com/watch?v=BgOk54L3HWg) | Alex Crashers | 2026-12-09 05:22 | 1,349,543 | API未返回 | broad_no_keyword:BR |
+| [여자 아이돌들이 일어나자 최산이 보인 행동](https://www.youtube.com/watch?v=2r-pwUrx1uM) | 미남 천명 모으기 | 2026-12-09 12:10 | 6,339,304 | API未返回 | broad_no_keyword:KR |
+| [They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂](https://www.youtube.com/watch?v=l7V0UhKsO90) | Plot Riot | 2026-12-09 17:27 | 5,885,295 | API未返回 | broad_no_keyword:KR |
+| [😱Wait for the Look🤌🏻❤️#haircut #haircolor #shorts #trending  #hairstyle #hair #viral #reels #yt](https://www.youtube.com/watch?v=-XGZuTbPEpM) | Abhishek Harswal  | 2026-12-09 12:48 | 5,735,647 | API未返回 | broad_no_keyword:KR |
+| [Spoiler… it does 😭💀](https://www.youtube.com/watch?v=t79U0UrZaX4) | Cadel and Mia | 2026-12-09 22:35 | 5,671,879 | API未返回 | broad_no_keyword:KR |
+| [아버지부터 남달랐다는 최산 매너](https://www.youtube.com/watch?v=8LekkIG-nD8) | 아이돌 에디션 | 2026-12-09 11:38 | 4,343,522 | API未返回 | broad_no_keyword:KR |
+| [아빠통 남편통 아들통 옴 #동상이몽2 #YouareMyDestiny #sbsenter](https://www.youtube.com/watch?v=gxxdCrGWylU) | SBS Entertainment | 2026-12-09 11:00 | 4,254,553 | API未返回 | broad_no_keyword:KR |
+| [2 + 2 in 2026 💀 - ROBLOX ANIMATION](https://www.youtube.com/watch?v=Vhg239mwCcQ) | GH'S | 2026-12-09 15:14 | 4,170,344 | API未返回 | broad_no_keyword:KR |
+| [Kenapa Ada Tembok 8 Meter di Depan Rumahku?](https://www.youtube.com/watch?v=fqLWhTqDvy4) | Kota Kotak | 2026-12-09 12:00 | 4,127,975 | API未返回 | broad_no_keyword:KR |
+| [Reduce Lower Back Pain With This Exercise](https://www.youtube.com/watch?v=ZYm_fU-wUc0) | Dr. Rod | 2026-12-09 19:00 | 4,127,816 | API未返回 | broad_no_keyword:KR |
+| [Tag your bestfriend 😂😜😅 #trending #trendingshorts #youtubeshorts](https://www.youtube.com/watch?v=d6DYU8nRe38) | Manisha Singh  | 2026-12-09 20:37 | 3,703,666 | API未返回 | broad_no_keyword:KR |
+| [ファンの掛け声に大喜びのウォニ #illit](https://www.youtube.com/watch?v=PtC-5NsHRlY) | ケーアイドル[케이아이도루] | 2026-12-09 13:03 | 3,215,525 | API未返回 | broad_no_keyword:KR |
+| [どんな理由があっても遅刻は許されない](https://www.youtube.com/watch?v=KAMHs6OIgDQ) | 千年ぶりのYouTube | 2026-12-09 18:25 | 2,894,100 | API未返回 | broad_no_keyword:KR |
+| [Cemong Marah Gara-Gara Sahrul Gak Pakai Baju! #comedy #shortvideo #shorts](https://www.youtube.com/watch?v=Zy2jNMA_0GQ) | Sahrul Endut | 2026-12-09 13:00 | 2,780,687 | API未返回 | broad_no_keyword:KR |
+| [dá pra encostar os dedos de OLHOS FECHADOS???](https://www.youtube.com/watch?v=5ZsetH6U1x0) | Giuliana Mafra | 2026-12-10 03:00 | 2,731,412 | API未返回 | broad_no_keyword:KR |
+| [2 Mint Mai😱5 Star Hotel Fail🔥Try Karo❤️](https://www.youtube.com/watch?v=ngbe8lsp9vE) | Shoaib Arora | 2026-12-09 18:36 | 2,690,562 | API未返回 | broad_no_keyword:KR |
+| [How This Machine Made Tiny Portraits 🤔](https://www.youtube.com/watch?v=hXOcVdngiDQ) | Zack D. Films | 2026-12-09 21:30 | 2,672,965 | API未返回 | broad_no_keyword:KR |
+| [남자만 셋 있으면 생기는 일 #동상이몽2 #YouareMyDestiny #sbsenter](https://www.youtube.com/watch?v=mVfM9VlMkzg) | SBS Entertainment | 2026-12-09 11:00 | 2,597,960 | API未返回 | broad_no_keyword:KR |
+| [겁 없는 초딩이 최상급 코스에 가면...](https://www.youtube.com/watch?v=SdjocLl0xLU) | 한편만 | 2026-12-09 16:53 | 2,552,005 | API未返回 | broad_no_keyword:KR |
+| [Dinosaur instead of lunch? / The Twilight Zone S01E03 #edit #fyp #foryou](https://www.youtube.com/watch?v=XkPh5Sn7KSU) | Wicket patan | 2026-12-09 14:13 | 2,454,720 | API未返回 | broad_no_keyword:KR |
+| [교실 바닥에 지진난 이유ㅋㅋ](https://www.youtube.com/watch?v=Hdzl6W-AJ_g) | 출석체크 | 2026-12-09 16:30 | 2,375,040 | API未返回 | broad_no_keyword:KR |
+| [Ở Việt Nam cũng có trượt cát sa mạc](https://www.youtube.com/watch?v=a2q-Qx2IXQA) | Thư Thong Thả | 2026-12-09 12:30 | 2,353,077 | API未返回 | broad_no_keyword:KR |
+| [Can My Brother Steal a Supercar from a GTA 6 Dealership to Win an Expensive Gun 😱](https://www.youtube.com/watch?v=L6FnR4DXabQ) | Scalpo | 2026-12-09 14:30 | 2,306,736 | API未返回 | broad_no_keyword:KR |
+| [DOGI BAIK KETIKA HUJAN SALJU AJAK MEONG MASUK RUMAH 🥹 @zhihisg #shorts #feedshorts #remix](https://www.youtube.com/watch?v=atz5imHgm5w) | WahyuHt2002 | 2026-12-09 12:08 | 2,282,465 | API未返回 | broad_no_keyword:KR |
+| [kok bisa sihh 😭 #dellaseptt #dailyvlog #dailyshorts #funnyvideo #funnyshorts #ngakak #challenge](https://www.youtube.com/watch?v=iy_B1IFHrCk) | Della Septiani | 2026-12-09 17:02 | 2,252,008 | API未返回 | broad_no_keyword:KR |
+| [Family bonding 🫂 #viral #family #bonding #love #minivlog #shortvideo #ytshorts](https://www.youtube.com/watch?v=45Pcl6TWGJE) | U Turns Creations | 2026-12-09 13:36 | 2,192,769 | API未返回 | broad_no_keyword:KR |
+| [使っているのに新品レベルのパウダーが面白すぎたｗｗｗ](https://www.youtube.com/watch?v=nwdKgA1LBk8) | 山田太郎128世 | 2026-12-09 11:00 | 2,173,412 | API未返回 | broad_no_keyword:KR |
+| [優勝したのに歓声がなかったワケ](https://www.youtube.com/watch?v=LVw9h1j-CHw) | ピッコロショート | 2026-12-09 15:47 | 2,164,965 | API未返回 | broad_no_keyword:KR |
+| [prime manny built different 💀](https://www.youtube.com/watch?v=1cY6kngTlms) | Inferno Jae | 2026-12-09 11:05 | 2,044,810 | API未返回 | broad_no_keyword:KR |
+| [몸싸움 도중 흉기 꺼내 휘둘러…60대 남성이 맨주먹으로 제압 / 연합뉴스 (Yonhapnews)](https://www.youtube.com/watch?v=iBo_tFJgua0) | 연합뉴스 Yonhapnews | 2026-12-09 15:27 | 1,942,822 | API未返回 | broad_no_keyword:KR |
+| [【武道・武術】YASU父が棒手裏剣を投げたらどれくらい硬いものを貫通できるのか！？やってみた！！#aikido  ＃karate #martial #武道 #空手＃筋トレ](https://www.youtube.com/watch?v=1_9m1glA8Xw) | YASU道 | 2026-12-09 17:00 | 1,930,368 | API未返回 | broad_no_keyword:KR |
+| [Choti Ko Utha Liya Mama 🤣 #shorts #tiktokvideo #funnyshorts #tiktokvideo #shortbeta #youtubeshorts](https://www.youtube.com/watch?v=WIqrAzeAo9A) | Sukhasan Ka Star | 2026-12-09 19:38 | 1,907,768 | API未返回 | broad_no_keyword:KR |
+| [Giginya Tiba-Tiba Patah Saat Sikat Gigi](https://www.youtube.com/watch?v=34LQ1uuyCKM) | DurbanFLY | 2026-12-09 12:30 | 1,872,737 | API未返回 | broad_no_keyword:KR |
+| [Can You Guess With 1 Note? Play these songs on the Kartier Piano @DJ_Kartier](https://www.youtube.com/watch?v=ArnymGpROsM) | Marvin Blend 2 | 2026-12-09 23:00 | 1,825,878 | API未返回 | broad_no_keyword:KR |
+| [Tipe Tipe nebak anak ketiga ayahnya Budi #shaideography](https://www.youtube.com/watch?v=dQMgnr62vIE) | BYC - Shaidina Maulana | 2026-12-09 13:00 | 1,819,929 | API未返回 | broad_no_keyword:KR |
+| [Spaceballs: The New One / Teaser Trailer](https://www.youtube.com/watch?v=ykEF7XkoZUY) | Amazon MGM Studios | 2026-12-10 01:45 | 1,782,954 | API未返回 | broad_no_keyword:KR |
+| [SIBLINGS RELATE THIS 😂💯 #relatable #school #shorts #ytshorts #trending](https://www.youtube.com/watch?v=hIKA3XkYu3U) | Daksh Schoollife  | 2026-12-09 11:05 | 1,669,122 | API未返回 | broad_no_keyword:KR |
+| ["새로운 언어로 몰래 대화...이미 인간 통제 벗어나" / YTN](https://www.youtube.com/watch?v=nW7EoI2D3js) |  YTN | 2026-12-09 16:16 | 1,647,482 | API未返回 | broad_no_keyword:KR |
+| [Beyond The Spider-Verse is Insanity 😭🔥](https://www.youtube.com/watch?v=EF1ERVhXB5g) | Jorski | 2026-12-09 11:24 | 1,529,621 | API未返回 | broad_no_keyword:KR |
+| [Spaceballs: The New One - Official Teaser Trailer (2027) Rick Moranis, Keke Palmer, Mel Brooks](https://www.youtube.com/watch?v=FnWKqK_o9-g) | IGN | 2026-12-10 02:51 | 1,525,681 | API未返回 | broad_no_keyword:KR |
+| [Adu Tahan Napas? Jangan Tarik Napas Cepat Berkali-kali, Naik Begitu Sesak!! #informatif #faktaunik](https://www.youtube.com/watch?v=AM2HdNhhydM) | InfoEkspress | 2026-12-09 12:57 | 1,508,891 | API未返回 | broad_no_keyword:KR |
+| [The Wanted Man — Official Trailer / Apple TV](https://www.youtube.com/watch?v=70C764ig6I8) | Apple TV | 2026-12-09 21:59 | 1,424,898 | API未返回 | broad_no_keyword:KR |
+| [Bigg Boss Tamil Season 10 / 9th December  2026 - Promo 2](https://www.youtube.com/watch?v=561oV-IMTAI) | Vijay Television | 2026-12-09 15:33 | 1,397,336 | API未返回 | broad_no_keyword:KR |
+| [SIN TRABAJO por 1 Carton 📦☠️ #mrrelevante #culturapop #momentosépicos](https://www.youtube.com/watch?v=jC164ywVCVY) | MrRelevante | 2026-12-10 04:48 | 1,361,525 | API未返回 | broad_no_keyword:KR |
+| [#publi o gol MAIS BONITO DA HISTÓRIA](https://www.youtube.com/watch?v=Anah6FwTpaM) | Giuliana Mafra | 2026-12-10 05:00 | 1,361,170 | API未返回 | broad_no_keyword:KR |
+| [Khala ka Magic Trick #wedding #weddingday #weddingdress #shortsfeed #shorts #trending #viral](https://www.youtube.com/watch?v=jF-g65nKmhw) | Shaadi Lore 2 | 2026-12-09 12:00 | 1,215,890 | API未返回 | broad_no_keyword:KR |
 
 ## 早期潜力观察（10万–99.9万；明确不是爆款，最多5条）
 
@@ -97,7 +92,7 @@
 |---|---|---|---:|
 | AI meme | viewCount | success | 50 |
 | AI transformation | viewCount | success | 50 |
-| broad_no_keyword:BR | viewCount | success | 50 |
+| broad_no_keyword:KR | viewCount | success | 50 |
 
 ## 进一步SEO判断
 

@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-09 19:19
-- 数据库视频：1942；24小时内且有频道ID的非教程候选：214
-- 自动发现跨账号同名/同词线索：3
+- 最新成功快照（北京）：2026-12-10 10:59
+- 数据库视频：1974；24小时内且有频道ID的非教程候选：143
+- 自动发现跨账号同名/同词线索：1
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,40 +13,18 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. sheru bhai
+### 1. all characters
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：6；其中AI文字自述频道：4；视频：7
-- 相同动作词：无；主文案复用比例：43%；人工复核优先级分：35/100（并非SEO评分）
+- 独立频道：9；其中AI文字自述频道：5；视频：9
+- 相同动作词：无；主文案复用比例：11%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| vishun kelvin | [Honey Bunny With Sheru Bhai🐯/ Ai Transformation / Sheru Bhai Honey Bunny](https://www.youtube.com/watch?v=3LuHpVEqXsQ) | 2026-12-08 20:32 | 2026-12-09 19:19 | 7064 | 待多次采样 | 作者文字自述AI |
-| Debasish Das | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts​ #sheru​​ #oggy​​ #happy​​](https://www.youtube.com/watch?v=04N8BOjT9ow) | 2026-12-08 21:00 | 2026-12-09 19:19 | 1293 | 待多次采样 | AI制作未验证 |
-| UP TOONS HINDI  | [Honey Bunny With Sheru Bhai 🤯💥 / AI Transformation / All Honey Bunny Characters With Sheru Bhai ](https://www.youtube.com/watch?v=JJAdTp6FE3I) | 2026-12-08 21:00 | 2026-12-09 19:19 | 1079 | 待多次采样 | 作者文字自述AI |
-| @karan_2K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=PSTQU5YO1bo) | 2026-12-08 23:31 | 2026-12-09 19:19 | 992 | 待多次采样 | AI制作未验证 |
-
-### 2. sheru bai
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| 90kidsgamingpro | [🤣Sheru Bai Trend–Tamil Comedy Atrocities_49#aivideo#aishorts#shortsfeed#youtubeshorts#sherubai#viral](https://www.youtube.com/watch?v=W34JE50Vbi8) | 2026-12-08 23:01 | 2026-12-09 07:31 | 22930 | 1,496.4 | 作者文字自述AI |
-| __riyaz1 | [🤣Sheru Bai Trend–Tamil Comedy #aivideo #aishorts #shortsfeed #youtubeshorts #sherubai #viral](https://www.youtube.com/watch?v=qXi_HrNNqmk) | 2026-12-09 03:26 | 2026-12-09 07:31 | 0 | 待多次采样 | 作者文字自述AI |
-
-### 3. #sherubhaiai
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| telugu ai creator  | [SHERU BHAI PART-11 #explorepage #aivideo #aishorts #sherubhaiai#trending #trend#viral #reels #shorts](https://www.youtube.com/watch?v=LLnBflkmEDo) | 2026-12-08 21:33 | 2026-12-09 07:31 | 856 | 18.4 | 作者文字自述AI |
-| coool | [SUBSCRIBE FOR MORE 🥵. #sherubhaiai #aivideo #cartoon #cleaning #satisfyingcleaning #trending #trend](https://www.youtube.com/watch?v=dlkWn4MwUF8) | 2026-12-08 23:41 | 2026-12-09 07:31 | 5 | 0.0 | 作者文字自述AI |
+| RAJKISHOR MAHTO OFFICIAL  | [😱 Shiva All Characters in Real Life ll 4K Transformation / Wedding Life Part 1](https://www.youtube.com/watch?v=3Y-y2TVKEuc) | 2026-12-09 12:31 | 2026-12-10 10:59 | 13399 | 待多次采样 | AI制作未验证 |
+| R.D Rocks | [🤯Chhota Bheem All Characters in Barbie Doll Life 🎀/ AI Transformation part-2 / Dholakpur Barbie Look](https://www.youtube.com/watch?v=iiIVWyXC1XE) | 2026-12-09 14:30 | 2026-12-10 10:59 | 1953 | 待多次采样 | 作者文字自述AI |
+| Epicora Stories | [😱 Rudra All Characters in Real Life ll 4K Transformation / Wedding Life Part 1 💍❤️](https://www.youtube.com/watch?v=OktqhEtVi9A) | 2026-12-09 13:52 | 2026-12-10 10:59 | 1834 | 待多次采样 | AI制作未验证 |
+| Cartoon Life • 5.3M views • 8 hours ago...  | [🔥Shiva Cartoon All Characters In Army officer version / Cartoon Life VS Army Life @CartoonLifeeditz ](https://www.youtube.com/watch?v=MBpF6mz77as) | 2026-12-09 11:00 | 2026-12-10 10:59 | 1403 | 待多次采样 | AI制作未验证 |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
