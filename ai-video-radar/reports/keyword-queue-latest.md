@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-11**
+Report date: **2026-12-12**
 
-- URL rows reviewed: **118**
-- Distinct URL observations: **118**
-- Keyword candidates preserved (including earlier scans): **4378**
-- Keywords without verified Trends evidence: **4378**
+- URL rows reviewed: **32**
+- Distinct URL observations: **32**
+- Keyword candidates preserved (including earlier scans): **4393**
+- Keywords without verified Trends evidence: **4393**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -28,8 +28,8 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
-- **tory lanez freestyle ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/tory-lanez-freestyle-ai-trend
-- **return of the mack ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/return-of-the-mack-ai-trend
-- **rainbow breath ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/rainbow-breath-ai-trend
-- **najha hop ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/najha-hop-ai-trend
-- **mi version barrio ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/mi-version-barrio-ai-trend
+- **santa rooftop ai christmas wishlist trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/santa-rooftop-ai-christmas-wishlist-trend
+- **pass the dutchie dance trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/pass-the-dutchie-dance-trend
+- **la bamba ai video trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/la-bamba-ai-video-trend
+- **keep the change pizza delivery ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/keep-the-change-pizza-delivery-ai
+- **inverted hand square glitch effect** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/inverted-hand-square-glitch-effect
