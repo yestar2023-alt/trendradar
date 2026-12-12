@@ -69767,12 +69767,582 @@
         "image to video ai"
       ],
       "first_observed_at": "2026-11-18T04:44:16+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-12T12:30:13+00:00",
       "next_check_at": null,
       "rising": [],
-      "top": [],
-      "interest_over_time": []
+      "top": [
+        {
+          "query": "ai video generator free",
+          "value": 100,
+          "formatted_value": "100",
+          "link": "https://trends.google.com/trends/explore?q=ai+video+generator+free&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai video generator",
+          "value": 99,
+          "formatted_value": "99",
+          "link": "https://trends.google.com/trends/explore?q=ai+video+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image to video generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+to+video+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image to video generator free",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+to+video+generator+free&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free image to video generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=free+image+to+video+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "free ai image generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=free+ai+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "ai image generator",
+          "value": 98,
+          "formatted_value": "98",
+          "link": "https://trends.google.com/trends/explore?q=ai+image+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "image to video generator",
+          "value": 97,
+          "formatted_value": "97",
+          "link": "https://trends.google.com/trends/explore?q=image+to+video+generator&date=now+7-d&geo=US"
+        },
+        {
+          "query": "best image to video ai free",
+          "value": 18,
+          "formatted_value": "18",
+          "link": "https://trends.google.com/trends/explore?q=best+image+to+video+ai+free&date=now+7-d&geo=US"
+        },
+        {
+          "query": "image to video ai free unlimited",
+          "value": 12,
+          "formatted_value": "12",
+          "link": "https://trends.google.com/trends/explore?q=image+to+video+ai+free+unlimited&date=now+7-d&geo=US"
+        },
+        {
+          "query": "image to video ai free online",
+          "value": 10,
+          "formatted_value": "10",
+          "link": "https://trends.google.com/trends/explore?q=image+to+video+ai+free+online&date=now+7-d&geo=US"
+        }
+      ],
+      "interest_over_time": [
+        {
+          "date": "2026-12-08T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T10:00:00+00:00",
+          "value": 49,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T13:00:00+00:00",
+          "value": 13,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T15:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T16:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T17:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T18:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T19:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T20:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T21:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T22:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-08T23:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T00:00:00+00:00",
+          "value": 14,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T01:00:00+00:00",
+          "value": 15,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T02:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T03:00:00+00:00",
+          "value": 19,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T04:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T05:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T06:00:00+00:00",
+          "value": 26,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T07:00:00+00:00",
+          "value": 47,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T14:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T15:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T17:00:00+00:00",
+          "value": 7,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T18:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T19:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T20:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T21:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-09T23:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T00:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T01:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T02:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T03:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T04:00:00+00:00",
+          "value": 13,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T05:00:00+00:00",
+          "value": 22,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T06:00:00+00:00",
+          "value": 38,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T07:00:00+00:00",
+          "value": 39,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T08:00:00+00:00",
+          "value": 100,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T13:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T14:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T15:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T16:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T17:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T18:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T19:00:00+00:00",
+          "value": 12,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T20:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T21:00:00+00:00",
+          "value": 13,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T22:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-10T23:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T01:00:00+00:00",
+          "value": 13,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T02:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T03:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T04:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T05:00:00+00:00",
+          "value": 23,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T06:00:00+00:00",
+          "value": 25,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T07:00:00+00:00",
+          "value": 31,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T08:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T09:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T12:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T13:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T14:00:00+00:00",
+          "value": 11,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T15:00:00+00:00",
+          "value": 10,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T16:00:00+00:00",
+          "value": 7,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T17:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T18:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T19:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T20:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T21:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T22:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-11T23:00:00+00:00",
+          "value": 9,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T00:00:00+00:00",
+          "value": 8,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T01:00:00+00:00",
+          "value": 7,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T02:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T03:00:00+00:00",
+          "value": 17,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T04:00:00+00:00",
+          "value": 17,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T05:00:00+00:00",
+          "value": 16,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T06:00:00+00:00",
+          "value": 21,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T07:00:00+00:00",
+          "value": 33,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T08:00:00+00:00",
+          "value": 43,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T09:00:00+00:00",
+          "value": 44,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T10:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T11:00:00+00:00",
+          "value": 0,
+          "is_partial": false
+        },
+        {
+          "date": "2026-12-12T12:00:00+00:00",
+          "value": 0,
+          "is_partial": true
+        }
+      ],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "image to video ai free no sign up": {
       "keyword": "image to video ai free no sign up",
@@ -69865,12 +70435,14 @@
         "image to video ai"
       ],
       "first_observed_at": "2026-11-18T04:44:16+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-12T12:30:13+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "venice ai": {
       "keyword": "venice ai",
@@ -69909,12 +70481,14 @@
         "image to video ai free"
       ],
       "first_observed_at": "2026-11-18T04:44:16+00:00",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-12T12:30:13+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "image to video ai free online": {
       "keyword": "image to video ai free online",
@@ -91909,7 +92483,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "avengers ai trend": {
       "keyword": "avengers ai trend",
@@ -91921,7 +92496,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "yanarim ai trend": {
       "keyword": "yanarim ai trend",
@@ -91933,7 +92509,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "wimpy kid christmas dance ai trend": {
       "keyword": "wimpy kid christmas dance ai trend",
@@ -91957,7 +92534,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "what does the fox say hair flip ai": {
       "keyword": "what does the fox say hair flip ai",
@@ -91969,7 +92547,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "turn hotel photos into a promotional video": {
       "keyword": "turn hotel photos into a promotional video",
@@ -92029,7 +92608,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "turn a static poster into a motion poster": {
       "keyword": "turn a static poster into a motion poster",
@@ -92065,7 +92645,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "transfer video motion to character": {
       "keyword": "transfer video motion to character",
@@ -92089,7 +92670,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "text to video storyboard workflow": {
       "keyword": "text to video storyboard workflow",
@@ -92125,7 +92707,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "studio backlight filter ai photo": {
       "keyword": "studio backlight filter ai photo",
@@ -92149,7 +92732,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "soy adicto al peligro ai trend": {
       "keyword": "soy adicto al peligro ai trend",
@@ -92161,7 +92745,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "snowfall ai trend": {
       "keyword": "snowfall ai trend",
@@ -92173,7 +92758,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "seedance video prompt guide": {
       "keyword": "seedance video prompt guide",
@@ -92245,7 +92831,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "santa cat money tricycle ai trend": {
       "keyword": "santa cat money tricycle ai trend",
@@ -92257,7 +92844,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "remove a blemish from a moving face in video": {
       "keyword": "remove a blemish from a moving face in video",
@@ -92317,7 +92905,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "pass the dutchie dance trend": {
       "keyword": "pass the dutchie dance trend",
@@ -92341,7 +92930,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "money flex mirror selfie ai video prompt": {
       "keyword": "money flex mirror selfie ai video prompt",
@@ -92389,7 +92979,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "meimei cat ai trend": {
       "keyword": "meimei cat ai trend",
@@ -92401,7 +92992,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "masaya vuran dayi ai trend": {
       "keyword": "masaya vuran dayi ai trend",
@@ -92413,7 +93005,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make background plates for green screen footage": {
       "keyword": "make background plates for green screen footage",
@@ -92425,7 +93018,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make a video montage from photos and clips": {
       "keyword": "make a video montage from photos and clips",
@@ -92473,7 +93067,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make a pet photo talk": {
       "keyword": "make a pet photo talk",
@@ -92509,7 +93104,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make a hug video from two photos": {
       "keyword": "make a hug video from two photos",
@@ -92533,7 +93129,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make a book trailer with ai": {
       "keyword": "make a book trailer with ai",
@@ -92545,7 +93142,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "make a birthday video with ai": {
       "keyword": "make a birthday video with ai",
@@ -92581,7 +93179,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "keep the change pizza delivery ai trend": {
       "keyword": "keep the change pizza delivery ai trend",
@@ -92593,7 +93192,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "jaybay on the radar ai trend": {
       "keyword": "jaybay on the radar ai trend",
@@ -92605,7 +93205,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "inverted hand square glitch effect": {
       "keyword": "inverted hand square glitch effect",
@@ -92641,7 +93242,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "i want a hamburger please sir ai trend": {
       "keyword": "i want a hamburger please sir ai trend",
@@ -92653,7 +93255,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "how to make jt dod dance ai video": {
       "keyword": "how to make jt dod dance ai video",
@@ -92677,7 +93280,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "grinch photo booth ai trend": {
       "keyword": "grinch photo booth ai trend",
@@ -92701,7 +93305,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "generate vertical video backgrounds for title overlays": {
       "keyword": "generate vertical video backgrounds for title overlays",
@@ -92725,7 +93330,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "generate anime videos with ai": {
       "keyword": "generate anime videos with ai",
@@ -92773,7 +93379,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "fattmack 08 grand marquis red heart ai trend": {
       "keyword": "fattmack 08 grand marquis red heart ai trend",
@@ -92785,7 +93392,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "elf on the shelf moving on camera ai trend": {
       "keyword": "elf on the shelf moving on camera ai trend",
@@ -92797,7 +93405,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "ebrio de amor ai trend": {
       "keyword": "ebrio de amor ai trend",
@@ -92809,7 +93418,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "drench gang ai rapper swap trend": {
       "keyword": "drench gang ai rapper swap trend",
@@ -92821,7 +93431,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "dont drop that thun thun dance guide": {
       "keyword": "dont drop that thun thun dance guide",
@@ -92857,7 +93468,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "couple kitchen dance ai video prompt": {
       "keyword": "couple kitchen dance ai video prompt",
@@ -92881,7 +93493,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "chicken banana dance ai trend": {
       "keyword": "chicken banana dance ai trend",
@@ -92941,7 +93554,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "blurred lines ai dance trend": {
       "keyword": "blurred lines ai dance trend",
@@ -93001,7 +93615,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "animate approved storyboard panels for shot review": {
       "keyword": "animate approved storyboard panels for shot review",
@@ -93013,7 +93628,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "ai waterfall bob haircut": {
       "keyword": "ai waterfall bob haircut",
@@ -93025,7 +93641,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "ai video tools short drama series": {
       "keyword": "ai video tools short drama series",
@@ -93085,7 +93702,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "ai tools to morph between two images": {
       "keyword": "ai tools to morph between two images",
@@ -93128,6 +93746,186 @@
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-11",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "turn manga into anime with ai": {
+      "keyword": "turn manga into anime with ai",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "stage walk ai trend": {
+      "keyword": "stage walk ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "musical cards": {
+      "keyword": "musical cards",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "lefty gunplay ai trend": {
+      "keyword": "lefty gunplay ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "lamborghini ai trend": {
+      "keyword": "lamborghini ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "im too cool dance": {
+      "keyword": "im too cool dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "guys dont make me do this ai guide": {
+      "keyword": "guys dont make me do this ai guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "guys dont make me do this": {
+      "keyword": "guys dont make me do this",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "drench gang ai rapper swap": {
+      "keyword": "drench gang ai rapper swap",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "cj meme ai trend": {
+      "keyword": "cj meme ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "analog horror ai trend": {
+      "keyword": "analog horror ai trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7663137380139863313": {
+      "keyword": "7663137380139863313",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7654157268010749185": {
+      "keyword": "7654157268010749185",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7650551320398613780": {
+      "keyword": "7650551320398613780",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "7582856536771300613": {
+      "keyword": "7582856536771300613",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-12",
       "status": "QUEUED",
       "last_checked_at": null,
       "next_check_at": null,
@@ -99139,13 +99937,13 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-11T12:21:22+00:00",
-    "new_seeds": 104,
+    "checked_at": "2026-12-12T12:30:13+00:00",
+    "new_seeds": 15,
     "attempted": 3,
     "success": 3,
     "new_terms": 0,
     "rate_limited": false,
-    "queued": 4692,
+    "queued": 4704,
     "mode": "LIVE_HTTP"
   }
 }

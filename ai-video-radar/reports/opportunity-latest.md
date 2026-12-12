@@ -1,9 +1,9 @@
 # 新词机会报告 · AI 视频
 
-- 检查时间（UTC）：**2026-12-11T12:21:25+00:00**
-- 全部候选节点：**4761**
-- 高优先级：**1**
-- 排除明显噪音：**1642**
+- 检查时间（UTC）：**2026-12-12T12:30:16+00:00**
+- 全部候选节点：**4776**
+- 高优先级：**0**
+- 排除明显噪音：**1655**
 - 本轮真实 SERP 请求：**0**
 - 已核验前十结果：**0**
 - SERP 凭证可用：**否**
@@ -14,15 +14,14 @@
 
 | 关键词 | 研究分 | 相关查询涨幅 | SERP | 决策 |
 |---|---:|---|---|---|
-| [canva ai video generator](https://www.google.com/search?q=canva+ai+video+generator&gl=us&hl=en) | 90 | 60.0 | NOT_CONFIGURED | NOT_BUILD_APPROVED |
+| — | — | — | — | 没有满足高优先级条件的候选 |
 
 ## 完整分类统计
 | 状态 | 数量 |
 |---|---:|
-| EXCLUDED_NOISE | 1642 |
-| HIGH_PRIORITY_RESEARCH | 1 |
-| RESEARCH_QUEUE | 2959 |
-| WATCH_ONLY | 159 |
+| EXCLUDED_NOISE | 1655 |
+| RESEARCH_QUEUE | 2961 |
+| WATCH_ONLY | 160 |
 
 注意：首次观察并不等于关键词刚诞生。仅相关查询暴涨不能证明真实可获得流量。
 未配置 SERPER_API_KEY 时自动保留待验证状态及 Google 搜索链接；不调用付费服务。
