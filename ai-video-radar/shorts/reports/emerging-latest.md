@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-11 18:14
-- 数据库视频：1887；24小时内且有频道ID的非教程候选：153
-- 自动发现跨账号同名/同词线索：2
+- 最新成功快照（北京）：2026-12-12 13:52
+- 数据库视频：1691；24小时内且有频道ID的非教程候选：134
+- 自动发现跨账号同名/同词线索：1
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,35 +13,22 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. all characters
+### 1. #officalvideo
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：4；视频：4
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Nirob Official 🔍💸  | [😱 Chhota Bheem Cartoon All Characters in BHIKARI Version 🥺 // AI Transformation 🥺](https://www.youtube.com/watch?v=96455h5wQmA) | 2026-12-10 18:58 | 2026-12-11 03:40 | 2044 | 89.8 | 作者文字自述AI |
-| Surya Cartoon Life | [🔥 Mr Bean All Cartoon Characters In Real Life  / Real Police Look / Ai Generated Transformation](https://www.youtube.com/watch?v=0Ne-kzno-X8) | 2026-12-10 20:37 | 2026-12-11 03:40 | 1589 | 41.9 | 作者文字自述AI |
-| 💁BILU NALU VIDEOS🤷 | [😱 Shiva All Characters in Real Life / 4K Wedding Transformation Part 3 💍❤️](https://www.youtube.com/watch?v=vOkzcwItqZU) | 2026-12-10 22:30 | 2026-12-11 18:14 | 742 | 待多次采样 | 作者文字自述AI |
-| ULTRA HACK ZONE  | [🔥 Mr Bean All Cartoon Characters In Real Life  / Real  Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=e5yCEAqLY7I) | 2026-12-10 21:07 | 2026-12-11 18:14 | 382 | 待多次采样 | 作者文字自述AI |
-
-### 2. mr bean all characters
-
-- 初判：多账号粘贴近似相同标题——疑似批量转发，未证实独立创作；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：100%；人工复核优先级分：12/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Surya Cartoon Life | [🔥 Mr Bean All Cartoon Characters In Real Life  / Real Police Look / Ai Generated Transformation](https://www.youtube.com/watch?v=0Ne-kzno-X8) | 2026-12-10 20:37 | 2026-12-11 03:40 | 1589 | 41.9 | 作者文字自述AI |
-| ULTRA HACK ZONE  | [🔥 Mr Bean All Cartoon Characters In Real Life  / Real  Child Look / Ai Generated Transformation](https://www.youtube.com/watch?v=e5yCEAqLY7I) | 2026-12-10 21:07 | 2026-12-11 18:14 | 382 | 待多次采样 | 作者文字自述AI |
+| comedy 😃  | [happy new year #aisapwa #aivideo #trendingshorts #trend #trending #funny #viral #officalvideo](https://www.youtube.com/watch?v=OhWadgEOil0) | 2026-12-12 10:26 | 2026-12-12 13:52 | 7 | 待多次采样 | 作者文字自述AI |
+| akshay kumar 7260 | [#youtubeshorts #trending #viralshorts #aivideo #shotsfeed #videomic #officalvideo #trend #funny](https://www.youtube.com/watch?v=-OxXpIEVXJs) | 2026-12-12 09:00 | 2026-12-12 13:52 | 1 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| vonteum | [AI doomscrolling for me](https://www.youtube.com/watch?v=rF-oVdEGFyI) | 10万级早期观察，不是爆款 | 2026-12-11 00:41 | 2026-12-11 03:40 | 172696 | 11,369.5 |
+| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
 
 ## 人工核验清单
 

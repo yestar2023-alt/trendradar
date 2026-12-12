@@ -1,57 +1,10 @@
 {
-  "built_at": "2026-12-11T10:14:45.771746+00:00",
-  "source_snapshot_at": "2026-12-11T10:14:43Z",
-  "snapshot_video_count": 1887,
-  "named_theme_count": 1,
+  "built_at": "2026-12-12T05:52:33.653017+00:00",
+  "source_snapshot_at": "2026-12-12T05:52:30Z",
+  "snapshot_video_count": 1691,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "car_restoration",
-      "name": "Car Transformation / 废车变超跑",
-      "status": "仅候选/尚未确认新玩法",
-      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
-      "concept": "车辆从废旧到崭新的视觉变化",
-      "input": "一张车辆照片",
-      "risk": "汽车品牌/Logo 商标与真实维修误导",
-      "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
-      "existing_before": null,
-      "previous_evidence_url": null,
-      "videos": 2,
-      "channel_count": 2,
-      "claimed_ai_creations": 1,
-      "independent_claimed_creator_count": 1,
-      "max_observed_views": 1367,
-      "first_observed_at": "2026-12-10T19:40:48Z",
-      "examples": [
-        {
-          "video_id": "n6qEYZrt5So",
-          "title": "Maruti Suzuki Baleno AI Assembly 😱🔥 | Dream Car Transformation #shorts",
-          "url": "https://www.youtube.com/watch?v=n6qEYZrt5So",
-          "channel": "Neon Auto AI",
-          "channel_id": "UCU7HMrC6IGFhZv8-ysSm0rA",
-          "published_at": "2026-12-10T10:41:19Z",
-          "first_seen_at": "2026-12-10T19:40:48Z",
-          "views": 1367,
-          "observed_growth_per_hour": 8.1,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "LogTVraOjJs",
-          "title": "🏎️ Chevrolet Beat Ultimate Sports Car Transformation #shorts #shortfeed #safaricar #ai #aivideo",
-          "url": "https://www.youtube.com/watch?v=LogTVraOjJs",
-          "channel": "AXEX Entertainment",
-          "channel_id": "UCsXZwDt5fvtZtu-1lqeHcPg",
-          "published_at": "2026-12-10T12:00:44Z",
-          "first_seen_at": "2026-12-11T10:14:43Z",
-          "views": 1345,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字/标签自述AI",
-          "creative_claimed": true
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }
