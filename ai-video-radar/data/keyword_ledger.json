@@ -1,10 +1,10 @@
 {
-  "checked_date": "2026-12-12",
-  "input_url_rows": 32,
-  "unique_urls_in_batch": 32,
-  "audited_url_rows": 32,
-  "unique_keywords_in_ledger": 4393,
-  "pending_trends": 4393,
+  "checked_date": "2026-12-13",
+  "input_url_rows": 21,
+  "unique_urls_in_batch": 21,
+  "audited_url_rows": 21,
+  "unique_keywords_in_ledger": 4407,
+  "pending_trends": 4407,
   "keywords": {
     "show you off ai trend": {
       "keyword": "show you off ai trend",
@@ -3491,6 +3491,386 @@
         }
       ]
     },
+    "turn blog articles into videos": {
+      "keyword": "turn blog articles into videos",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/turn-blog-articles-into-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "turn a static poster into a motion poster": {
+      "keyword": "turn a static poster into a motion poster",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/turn-a-static-poster-into-a-motion-poster",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "turn a news script into a presenter led video": {
+      "keyword": "turn a news script into a presenter led video",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/turn-a-news-script-into-a-presenter-led-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "symphony ai video generator": {
+      "keyword": "symphony ai video generator",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/symphony-ai-video-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-13",
+          "channel": "listing"
+        }
+      ]
+    },
+    "sculpt your own statue ai trend": {
+      "keyword": "sculpt your own statue ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/sculpt-your-own-statue-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "phai m1": {
+      "keyword": "phai m1",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/phai-m1",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-13",
+          "channel": "listing"
+        }
+      ]
+    },
+    "patrick dance ai trend": {
+      "keyword": "patrick dance ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/patrick-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "mince meat ai trend": {
+      "keyword": "mince meat ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/mince-meat-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "losing our baby faces together ai": {
+      "keyword": "losing our baby faces together ai",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/losing-our-baby-faces-together-ai",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "inmu king dance ai trend": {
+      "keyword": "inmu king dance ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/inmu-king-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "i want a hamburger pet ai trend": {
+      "keyword": "i want a hamburger pet ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/i-want-a-hamburger-pet-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make keep the change pizza ai video": {
+      "keyword": "how to make keep the change pizza ai video",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Summrs"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.summrs.com/blog/how-to-make-keep-the-change-pizza-ai-video",
+          "source": "Summrs",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "genv ai video generator": {
+      "keyword": "genv ai video generator",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/genv-ai-video-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-13",
+          "channel": "listing"
+        }
+      ]
+    },
+    "donkey race ai trend": {
+      "keyword": "donkey race ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/donkey-race-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "cioccolato expert ai trend": {
+      "keyword": "cioccolato expert ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/cioccolato-expert-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "christmas transition ai trend": {
+      "keyword": "christmas transition ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/christmas-transition-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "blurred lines dance ai trend": {
+      "keyword": "blurred lines dance ai trend",
+      "first_observed_date": "2026-12-13",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/blurred-lines-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "best ai cinematic video generators for directed scenes": {
+      "keyword": "best ai cinematic video generators for directed scenes",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/best-ai-cinematic-video-generators-for-directed-scenes",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video camera movement and subject action": {
+      "keyword": "ai video camera movement and subject action",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-camera-movement-and-subject-action",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai tools to turn picture books into animated storybooks": {
+      "keyword": "ai tools to turn picture books into animated storybooks",
+      "first_observed_date": "2026-12-11",
+      "last_observed_date": "2026-12-13",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-tools-to-turn-picture-books-into-animated-storybooks",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-11",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "why seedance speech sounds too fast": {
       "keyword": "why seedance speech sounds too fast",
       "first_observed_date": "2026-12-11",
@@ -4080,25 +4460,6 @@
         }
       ]
     },
-    "turn blog articles into videos": {
-      "keyword": "turn blog articles into videos",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/turn-blog-articles-into-videos",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "turn a written script into a complete video": {
       "keyword": "turn a written script into a complete video",
       "first_observed_date": "2026-12-11",
@@ -4131,44 +4492,6 @@
       "evidence": [
         {
           "url": "https://dreamina.capcut.com/ai-video/turn-a-tabletop-battle-map-into-an-animated-map",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "turn a static poster into a motion poster": {
-      "keyword": "turn a static poster into a motion poster",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/turn-a-static-poster-into-a-motion-poster",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "turn a news script into a presenter led video": {
-      "keyword": "turn a news script into a presenter led video",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/turn-a-news-script-into-a-presenter-led-video",
           "source": "Dreamina",
           "first_observed_date": "2026-12-11",
           "channel": "sitemap"
@@ -5524,25 +5847,6 @@
         }
       ]
     },
-    "best ai cinematic video generators for directed scenes": {
-      "keyword": "best ai cinematic video generators for directed scenes",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/best-ai-cinematic-video-generators-for-directed-scenes",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "animate old photos guide": {
       "keyword": "animate old photos guide",
       "first_observed_date": "2026-12-11",
@@ -5651,44 +5955,6 @@
       "evidence": [
         {
           "url": "https://dreamina.capcut.com/ai-video/ai-video-generator-cost-per-usable-clip",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "ai video camera movement and subject action": {
-      "keyword": "ai video camera movement and subject action",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/ai-video-camera-movement-and-subject-action",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-11",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "ai tools to turn picture books into animated storybooks": {
-      "keyword": "ai tools to turn picture books into animated storybooks",
-      "first_observed_date": "2026-12-11",
-      "last_observed_date": "2026-12-11",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/ai-tools-to-turn-picture-books-into-animated-storybooks",
           "source": "Dreamina",
           "first_observed_date": "2026-12-11",
           "channel": "sitemap"

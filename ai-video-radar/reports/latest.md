@@ -1,61 +1,51 @@
-# AI 视频新增词日报 | 2026-12-12（北京时间）
+# AI 视频新增词日报 | 2026-12-13（北京时间）
 
 - 本次完成检查：16 个频道；失败/不可用：4 个频道
-- **有历史快照比对的新 URL：32 条（当日累计，非真实网页发布日期）**
-- **本轮扫描额外发现：32 条 URL**
-- **需核实的新关键词候选（跨站均衡核验）：30 个**
-- **本次核验详情页：30 条，覆盖 4 个有候选的来源**（每日归档池 32 条；不限于本次新发现）
-- **本轮原始URL全量明细存档：32 条**（如非零，可查看 `reports/2026-12-12-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
+- **有历史快照比对的新 URL：21 条（当日累计，非真实网页发布日期）**
+- **本轮扫描额外发现：21 条 URL**
+- **需核实的新关键词候选（跨站均衡核验）：20 个**
+- **本次核验详情页：20 条，覆盖 3 个有候选的来源**（每日归档池 21 条；不限于本次新发现）
+- **本轮原始URL全量明细存档：21 条**（如非零，可查看 `reports/2026-12-13-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
 
 ## 候选新词（基于 URL 差集，热度尚未核实）
 
 | 首次发现 | 候选规范词 | 网站 | 新出现的链接 | 检测类型 |
 |---|---|---|---|---|
-| 2026-12-12 | capcut new slowmotion trend | CapCut Trending | [页面1](https://www.capcut.com/template-detail/%E2%80%8Eforyou/7650551320398613780) | 模板列表首次出现 |
-| 2026-12-12 | analog horror ai trend red silhouette creepy grin video | MakeViral | [页面1](https://www.makeviral.ai/templates/analog-horror-ai-trend) | 进入 Sitemap |
-| 2026-12-12 | guys dont make me do this ai guide | Zooop | [页面1](https://zooop.ai/blog/guys-dont-make-me-do-this-ai-guide) | 进入 Sitemap |
-| 2026-12-12 | i m too cool dance prompts for solo and duo clips | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/im-too-cool-dance) | 进入 Sitemap |
-| 2026-11-10 | capcut tere jujbato me | CapCut Trending | [页面1](https://www.capcut.com/template-detail/Instagram-Trending-Template-newviraltemplate-viral/7582856536771300613) | 模板列表首次出现 |
-| 2026-12-12 | cj meme ai trend the cj swap with your own photo | MakeViral | [页面1](https://www.makeviral.ai/templates/cj-meme-ai-trend) | 进入 Sitemap |
-| 2026-12-12 | guys don t make me do this ai video | Zooop | [页面1](https://zooop.ai/templates/video/guys-dont-make-me-do-this) | 进入 Sitemap |
-| 2026-12-12 | inverted hand square glitch prompts for a finger tap transition | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/inverted-hand-square-glitch-effect) | 进入 Sitemap |
-| 2026-11-19 | capcut trending instagram | CapCut Trending | [页面1](https://www.capcut.com/template-detail/Trending-Instagram-Template-trending-nding/7631592390670798101) | 模板列表首次出现 |
-| 2026-12-12 | lamborghini ai trend red supercar gas station from a photo | MakeViral | [页面1](https://www.makeviral.ai/templates/lamborghini-ai-trend) | 进入 Sitemap |
-| 2026-12-11 | la bamba ai video trend prompts for a subway singalong | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/la-bamba-ai-video-trend) | 进入 Sitemap |
-| 2026-10-26 | capcut new trending | CapCut Trending | [页面1](https://www.capcut.com/template-detail/fyp-viral-attitude-slomo/7654157268010749185) | 模板列表首次出现 |
-| 2026-12-12 | lefty gunplay ai trend sing his carry on performance | MakeViral | [页面1](https://www.makeviral.ai/templates/lefty-gunplay-ai-trend) | 进入 Sitemap |
-| 2026-12-12 | pass the dutchie dance trend prompts for duos and trios | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/pass-the-dutchie-dance-trend) | 进入 Sitemap |
-| 2026-12-12 | capcut full load kr k | CapCut Trending | [页面1](https://www.capcut.com/template-detail/navaansandhu-slowmo-punjabi-haroonlangrial-trend/7663137380139863313) | 模板列表首次出现 |
-| 2026-12-12 | stage walk ai trend backstage to a packed concert hall | MakeViral | [页面1](https://www.makeviral.ai/templates/stage-walk-ai-trend) | 进入 Sitemap |
-| 2026-12-12 | santa rooftop ai christmas wishlist prompts for a holiday reveal | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/santa-rooftop-ai-christmas-wishlist-trend) | 进入 Sitemap |
-| 2026-11-05 | capcut trend | CapCut Trending | [页面1](https://www.capcut.com/template-detail/newtemplate/7686722840711777554) | 模板列表首次出现 |
-| 2026-12-12 | why speech in seedance sounds too fast and how to slow it down | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/why-seedance-speech-sounds-too-fast) | 模板列表首次出现 |
-| 2026-11-19 | capcut samjho na x wishes | CapCut Trending | [页面1](https://www.capcut.com/template-detail/slomotemplate-CreateTask-viraltemplate-newtemplate/7564743649842744581) | 模板列表首次出现 |
-| 2026-12-12 | 6 ai video generators for directing cinematic shots in 2027 | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-video-generator-shot-test) | 模板列表首次出现 |
-| 2026-11-15 | capcut tere nam pe | CapCut Trending | [页面1](https://www.capcut.com/template-detail/sohanefx-trending-CreateTask-viral/7539912117269417269) | 模板列表首次出现 |
-| 2026-12-12 | 6 ai video tools for historical documentary reenactments | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-documentary-historical-reenactment-video-tools) | 模板列表首次出现 |
-| 2026-12-12 | drench gang ai rapper swap prompts for a studio performance | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/drench-gang-ai-rapper-swap) | 进入 Sitemap |
-| 2026-12-12 | keep the change pizza delivery ai prompts for a doorstep reveal | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/keep-the-change-pizza-delivery-ai) | 进入 Sitemap |
-| 2026-12-12 | 5 tools for making a personalized santa video message in 2027 | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/make-a-personalized-santa-video-message) | 模板列表首次出现 |
-| 2026-12-12 | money flex mirror selfie ai video prompts for a one take reveal | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/money-flex-mirror-selfie-ai-video-prompt) | 进入 Sitemap |
-| 2026-12-12 | make musical cards with personalized animated greetings | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/musical-cards) | 进入 Sitemap |
-| 2026-12-12 | pine forest mountain reel ai video prompts for a travel portrait | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/pine-forest-mountain-reel-ai-video-prompt) | 进入 Sitemap |
-| 2026-12-12 | 5 ai tools to turn text into video and your first shot | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/text-to-video-storyboard-workflow) | 模板列表首次出现 |
+| 2026-12-13 | the keep the change pizza delivery ai video 1 photo | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-keep-the-change-pizza-ai-video) | 进入 Sitemap |
+| 2026-12-13 | blurred lines dance ai trend duo or trio from your photos | MakeViral | [页面1](https://www.makeviral.ai/templates/blurred-lines-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | 8 best ai cinematic video generators for directed scenes | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/best-ai-cinematic-video-generators-for-directed-scenes) | 模板列表首次出现 |
+| 2026-12-13 | christmas transition ai trend pajamas to party gown | MakeViral | [页面1](https://www.makeviral.ai/templates/christmas-transition-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | genv ai video review and prompt examples | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/genv-ai-video-generator) | 模板列表首次出现 |
+| 2026-12-13 | house of gucci chocolate meme ai trend cioccolato expert | MakeViral | [页面1](https://www.makeviral.ai/templates/cioccolato-expert-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | symphony ai video review tiktok ad prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/symphony-ai-video-generator) | 模板列表首次出现 |
+| 2026-12-13 | riding donkey ai trend donkey race video from your photo | MakeViral | [页面1](https://www.makeviral.ai/templates/donkey-race-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | 7 ai tools to turn a picture book into an animated storybook video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-tools-to-turn-picture-books-into-animated-storybooks) | 模板列表首次出现 |
+| 2026-12-13 | i want a hamburger please sir ai trend with your pet | MakeViral | [页面1](https://www.makeviral.ai/templates/i-want-a-hamburger-pet-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | 6 ai video generators for directing the camera and the action | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-video-camera-movement-and-subject-action) | 模板列表首次出现 |
+| 2026-12-13 | inmu king dance ai trend you in the viral japanese dance | MakeViral | [页面1](https://www.makeviral.ai/templates/inmu-king-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | phai m1 video model guide and animation prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/phai-m1) | 模板列表首次出现 |
+| 2026-12-13 | losing our baby faces together trend couple then and now | MakeViral | [页面1](https://www.makeviral.ai/templates/losing-our-baby-faces-together-ai) | 进入 Sitemap |
+| 2026-12-13 | 5 ai tools for turning a news script into a presenter led video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/turn-a-news-script-into-a-presenter-led-video) | 模板列表首次出现 |
+| 2026-12-13 | cat chopping meat ai trend chop and dance with your pets | MakeViral | [页面1](https://www.makeviral.ai/templates/mince-meat-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | 8 tools for turning a static poster into a motion poster | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/turn-a-static-poster-into-a-motion-poster) | 模板列表首次出现 |
+| 2026-12-13 | patrick rabbit dance ai trend do the petryk dance | MakeViral | [页面1](https://www.makeviral.ai/templates/patrick-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-13 | turn blog articles into videos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/turn-blog-articles-into-videos) | 模板列表首次出现 |
+| 2026-12-13 | ai statue trend sculpt your own statue from a rock | MakeViral | [页面1](https://www.makeviral.ai/templates/sculpt-your-own-statue-ai-trend) | 进入 Sitemap |
 
 > 注意：这里的“新增”是自上次**成功快照**以来新增的 URL，不等于网页在当天发布；发现词 ≠ 已确认爆火。
 
 ## 可点开的核查入口（供运营核实趋势和竞品）
 
-- **capcut new slowmotion trend**： [TikTok](https://www.tiktok.com/search?q=capcut+new+slowmotion+trend) · [YouTube](https://www.youtube.com/results?search_query=capcut+new+slowmotion+trend) · [Google](https://www.google.com/search?q=capcut+new+slowmotion+trend) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+new+slowmotion+trend)
-- **analog horror ai trend red silhouette creepy grin video**： [TikTok](https://www.tiktok.com/search?q=analog+horror+ai+trend+red+silhouette+creepy+grin+video) · [YouTube](https://www.youtube.com/results?search_query=analog+horror+ai+trend+red+silhouette+creepy+grin+video) · [Google](https://www.google.com/search?q=analog+horror+ai+trend+red+silhouette+creepy+grin+video) · [Google Trends](https://trends.google.com/trends/explore?q=analog+horror+ai+trend+red+silhouette+creepy+grin+video)
-- **guys dont make me do this ai guide**： [TikTok](https://www.tiktok.com/search?q=guys+dont+make+me+do+this+ai+guide) · [YouTube](https://www.youtube.com/results?search_query=guys+dont+make+me+do+this+ai+guide) · [Google](https://www.google.com/search?q=guys+dont+make+me+do+this+ai+guide) · [Google Trends](https://trends.google.com/trends/explore?q=guys+dont+make+me+do+this+ai+guide)
-- **i m too cool dance prompts for solo and duo clips**： [TikTok](https://www.tiktok.com/search?q=i+m+too+cool+dance+prompts+for+solo+and+duo+clips) · [YouTube](https://www.youtube.com/results?search_query=i+m+too+cool+dance+prompts+for+solo+and+duo+clips) · [Google](https://www.google.com/search?q=i+m+too+cool+dance+prompts+for+solo+and+duo+clips) · [Google Trends](https://trends.google.com/trends/explore?q=i+m+too+cool+dance+prompts+for+solo+and+duo+clips)
-- **capcut tere jujbato me**： [TikTok](https://www.tiktok.com/search?q=capcut+tere+jujbato+me) · [YouTube](https://www.youtube.com/results?search_query=capcut+tere+jujbato+me) · [Google](https://www.google.com/search?q=capcut+tere+jujbato+me) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+tere+jujbato+me)
-- **cj meme ai trend the cj swap with your own photo**： [TikTok](https://www.tiktok.com/search?q=cj+meme+ai+trend+the+cj+swap+with+your+own+photo) · [YouTube](https://www.youtube.com/results?search_query=cj+meme+ai+trend+the+cj+swap+with+your+own+photo) · [Google](https://www.google.com/search?q=cj+meme+ai+trend+the+cj+swap+with+your+own+photo) · [Google Trends](https://trends.google.com/trends/explore?q=cj+meme+ai+trend+the+cj+swap+with+your+own+photo)
-- **guys don t make me do this ai video**： [TikTok](https://www.tiktok.com/search?q=guys+don+t+make+me+do+this+ai+video) · [YouTube](https://www.youtube.com/results?search_query=guys+don+t+make+me+do+this+ai+video) · [Google](https://www.google.com/search?q=guys+don+t+make+me+do+this+ai+video) · [Google Trends](https://trends.google.com/trends/explore?q=guys+don+t+make+me+do+this+ai+video)
-- **inverted hand square glitch prompts for a finger tap transition**： [TikTok](https://www.tiktok.com/search?q=inverted+hand+square+glitch+prompts+for+a+finger+tap+transition) · [YouTube](https://www.youtube.com/results?search_query=inverted+hand+square+glitch+prompts+for+a+finger+tap+transition) · [Google](https://www.google.com/search?q=inverted+hand+square+glitch+prompts+for+a+finger+tap+transition) · [Google Trends](https://trends.google.com/trends/explore?q=inverted+hand+square+glitch+prompts+for+a+finger+tap+transition)
-- **capcut trending instagram**： [TikTok](https://www.tiktok.com/search?q=capcut+trending+instagram) · [YouTube](https://www.youtube.com/results?search_query=capcut+trending+instagram) · [Google](https://www.google.com/search?q=capcut+trending+instagram) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+trending+instagram)
-- **lamborghini ai trend red supercar gas station from a photo**： [TikTok](https://www.tiktok.com/search?q=lamborghini+ai+trend+red+supercar+gas+station+from+a+photo) · [YouTube](https://www.youtube.com/results?search_query=lamborghini+ai+trend+red+supercar+gas+station+from+a+photo) · [Google](https://www.google.com/search?q=lamborghini+ai+trend+red+supercar+gas+station+from+a+photo) · [Google Trends](https://trends.google.com/trends/explore?q=lamborghini+ai+trend+red+supercar+gas+station+from+a+photo)
+- **the keep the change pizza delivery ai video 1 photo**： [TikTok](https://www.tiktok.com/search?q=the+keep+the+change+pizza+delivery+ai+video+1+photo) · [YouTube](https://www.youtube.com/results?search_query=the+keep+the+change+pizza+delivery+ai+video+1+photo) · [Google](https://www.google.com/search?q=the+keep+the+change+pizza+delivery+ai+video+1+photo) · [Google Trends](https://trends.google.com/trends/explore?q=the+keep+the+change+pizza+delivery+ai+video+1+photo)
+- **blurred lines dance ai trend duo or trio from your photos**： [TikTok](https://www.tiktok.com/search?q=blurred+lines+dance+ai+trend+duo+or+trio+from+your+photos) · [YouTube](https://www.youtube.com/results?search_query=blurred+lines+dance+ai+trend+duo+or+trio+from+your+photos) · [Google](https://www.google.com/search?q=blurred+lines+dance+ai+trend+duo+or+trio+from+your+photos) · [Google Trends](https://trends.google.com/trends/explore?q=blurred+lines+dance+ai+trend+duo+or+trio+from+your+photos)
+- **8 best ai cinematic video generators for directed scenes**： [TikTok](https://www.tiktok.com/search?q=8+best+ai+cinematic+video+generators+for+directed+scenes) · [YouTube](https://www.youtube.com/results?search_query=8+best+ai+cinematic+video+generators+for+directed+scenes) · [Google](https://www.google.com/search?q=8+best+ai+cinematic+video+generators+for+directed+scenes) · [Google Trends](https://trends.google.com/trends/explore?q=8+best+ai+cinematic+video+generators+for+directed+scenes)
+- **christmas transition ai trend pajamas to party gown**： [TikTok](https://www.tiktok.com/search?q=christmas+transition+ai+trend+pajamas+to+party+gown) · [YouTube](https://www.youtube.com/results?search_query=christmas+transition+ai+trend+pajamas+to+party+gown) · [Google](https://www.google.com/search?q=christmas+transition+ai+trend+pajamas+to+party+gown) · [Google Trends](https://trends.google.com/trends/explore?q=christmas+transition+ai+trend+pajamas+to+party+gown)
+- **genv ai video review and prompt examples**： [TikTok](https://www.tiktok.com/search?q=genv+ai+video+review+and+prompt+examples) · [YouTube](https://www.youtube.com/results?search_query=genv+ai+video+review+and+prompt+examples) · [Google](https://www.google.com/search?q=genv+ai+video+review+and+prompt+examples) · [Google Trends](https://trends.google.com/trends/explore?q=genv+ai+video+review+and+prompt+examples)
+- **house of gucci chocolate meme ai trend cioccolato expert**： [TikTok](https://www.tiktok.com/search?q=house+of+gucci+chocolate+meme+ai+trend+cioccolato+expert) · [YouTube](https://www.youtube.com/results?search_query=house+of+gucci+chocolate+meme+ai+trend+cioccolato+expert) · [Google](https://www.google.com/search?q=house+of+gucci+chocolate+meme+ai+trend+cioccolato+expert) · [Google Trends](https://trends.google.com/trends/explore?q=house+of+gucci+chocolate+meme+ai+trend+cioccolato+expert)
+- **symphony ai video review tiktok ad prompts**： [TikTok](https://www.tiktok.com/search?q=symphony+ai+video+review+tiktok+ad+prompts) · [YouTube](https://www.youtube.com/results?search_query=symphony+ai+video+review+tiktok+ad+prompts) · [Google](https://www.google.com/search?q=symphony+ai+video+review+tiktok+ad+prompts) · [Google Trends](https://trends.google.com/trends/explore?q=symphony+ai+video+review+tiktok+ad+prompts)
+- **riding donkey ai trend donkey race video from your photo**： [TikTok](https://www.tiktok.com/search?q=riding+donkey+ai+trend+donkey+race+video+from+your+photo) · [YouTube](https://www.youtube.com/results?search_query=riding+donkey+ai+trend+donkey+race+video+from+your+photo) · [Google](https://www.google.com/search?q=riding+donkey+ai+trend+donkey+race+video+from+your+photo) · [Google Trends](https://trends.google.com/trends/explore?q=riding+donkey+ai+trend+donkey+race+video+from+your+photo)
+- **7 ai tools to turn a picture book into an animated storybook video**： [TikTok](https://www.tiktok.com/search?q=7+ai+tools+to+turn+a+picture+book+into+an+animated+storybook+video) · [YouTube](https://www.youtube.com/results?search_query=7+ai+tools+to+turn+a+picture+book+into+an+animated+storybook+video) · [Google](https://www.google.com/search?q=7+ai+tools+to+turn+a+picture+book+into+an+animated+storybook+video) · [Google Trends](https://trends.google.com/trends/explore?q=7+ai+tools+to+turn+a+picture+book+into+an+animated+storybook+video)
+- **i want a hamburger please sir ai trend with your pet**： [TikTok](https://www.tiktok.com/search?q=i+want+a+hamburger+please+sir+ai+trend+with+your+pet) · [YouTube](https://www.youtube.com/results?search_query=i+want+a+hamburger+please+sir+ai+trend+with+your+pet) · [Google](https://www.google.com/search?q=i+want+a+hamburger+please+sir+ai+trend+with+your+pet) · [Google Trends](https://trends.google.com/trends/explore?q=i+want+a+hamburger+please+sir+ai+trend+with+your+pet)
 
 本期不输出未经验证的搜索量、视频播放数，也不为了凑足 Top 3 推荐旧词。
 
@@ -68,6 +58,23 @@
 
 | 候选词 | 月量 | 日量 | Intitle | KD | 所需外链 | KGR | EKGR | KDROI(%) | 数据推算说明 | 市场 | 数据来源/日期 | 状态 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|
+| the keep the change pizza delivery ai video 1 photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| blurred lines dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 8 best ai cinematic video generators for directed scenes | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| christmas transition ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| genv ai video review and prompt examples | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| house of gucci chocolate meme ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| symphony ai video review tiktok ad prompts | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| riding donkey ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 7 ai tools to turn a picture book into an animated storybook video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| i want a hamburger please sir ai trend with your pet | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 6 ai video generators for directing the camera and the action | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| inmu king dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 5 ai tools for turning a news script into a presenter led video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| cat chopping meat ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| patrick rabbit dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 6 ai tools for blog-to-video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai statue trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | analog horror ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | cj meme ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | guys don t make me do this ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
@@ -91,23 +98,6 @@
 | blurred lines ai dance trend capcut | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | couple kitchen dance ai video prompts for the silent kitchen prank | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | buyno golova ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| super idol meme ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| chicken banana ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| dez and troy ai trend prompts for a two person comedy skit | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| chicken banana ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| don t drop that thun thun dance ai video trio | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| elf on the shelf moving on camera ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| ebrio de amor ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| super idol meme ai video for two | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| fattmack 08 grand marquis ai trend album cover edit | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| leaving my old self in 2026 ai trend prompts for a bridge transition | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| fattmack album cover ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| home alone selfie ai trend christmas capcut | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| grinch photo booth ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| milkshake dance trend ai video prompts for a denim duo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| i'm rich, you're poor ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| jaybay on the radar ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 50 50 bad boy ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 
 可通过 \`data/keyword_metrics.csv\` 导入真实数据。全自动付费取数需单独启用，未启用时不编造数字。
 
@@ -115,16 +105,16 @@
 
 | 来源 | Sitemap | 模板/榜单列表 |
 |---|---|---|
-| Summrs | 141 relevant URLs in sitemap | 42 links from 2/2 listings |
+| Summrs | 142 relevant URLs in sitemap | 42 links from 2/2 listings |
 | TikTok Creative Center | not a sitemap-based feed | no server-rendered template links (possibly JS/login) |
 | CapCut Trending | not a sitemap-based feed | 70 links from 1/1 listings |
 | Viggle Meme | 9 relevant URLs in sitemap | 3 links from 1/1 listings |
 | Higgsfield Viral | 184 relevant URLs in sitemap | 27 links from 2/2 listings |
-| MakeViral | 935 relevant URLs in sitemap | 912 links from 2/2 listings |
+| MakeViral | 945 relevant URLs in sitemap | 922 links from 2/2 listings |
 | Zooop | 374 relevant URLs in sitemap | 98 links from 2/2 listings |
 | PixVerse | 0 relevant URLs in sitemap | no server-rendered template links (possibly JS/login) |
 | Media.io | 3311 relevant URLs in sitemap | 174 links from 3/3 listings |
-| Dreamina | 3363 relevant URLs in sitemap | 32 links from 2/2 listings |
+| Dreamina | 3363 relevant URLs in sitemap | 34 links from 2/2 listings |
 
 逐站采集详情及基线/不可用状态见 [health-latest.csv](health-latest.csv)。频道不可用不等于 0 新增。
 
