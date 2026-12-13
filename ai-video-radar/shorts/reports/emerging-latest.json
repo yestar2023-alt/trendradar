@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T00:07:05.493252+00:00",
-  "source_snapshot_at": "2026-12-13T00:07:02Z",
-  "source_video_count": 1617,
-  "published_last_24h_with_channel": 181,
+  "generated_at": "2026-12-13T13:27:09.785840+00:00",
+  "source_snapshot_at": "2026-12-13T13:27:06Z",
+  "source_video_count": 1556,
+  "published_last_24h_with_channel": 145,
   "shared_name_groups": 1,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#officalvideo",
+      "anchor": "#sherubhai",
       "anchor_type": "tag",
       "unique_channels": 2,
       "ai_claimed_channels": 2,
@@ -16,52 +16,35 @@
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
       "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
+      "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "happy new year #aisapwa #aivideo #trendingshorts #trend #trending #funny #viral #officalvideo",
-          "channel": "comedy 😃 ",
-          "channel_id": "UCCCg8g4psFKqTCnpBJNv56Q",
-          "url": "https://www.youtube.com/watch?v=OhWadgEOil0",
-          "published_at": "2026-12-12T02:26:55Z",
-          "first_seen_at": "2026-12-12T05:52:30Z",
-          "views": 7,
-          "observed_growth_per_hour": 0.0,
+          "title": "motupatluguru Free fire ka sawal h  #aivideo #sherubhai #freefire #trend #aryankelvin less",
+          "channel": "Sheru bhai ",
+          "channel_id": "UCJ1u1-TWvCcMlFipEqUnzow",
+          "url": "https://www.youtube.com/watch?v=TEcrKW3IEQM",
+          "published_at": "2026-12-13T07:16:23Z",
+          "first_seen_at": "2026-12-13T13:27:06Z",
+          "views": 3,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "#youtubeshorts #trending #viralshorts #aivideo #shotsfeed #videomic #officalvideo #trend #funny",
-          "channel": "akshay kumar 7260",
-          "channel_id": "UClVAGJHv0y0ovvyT90hW7fw",
-          "url": "https://www.youtube.com/watch?v=-OxXpIEVXJs",
-          "published_at": "2026-12-12T01:00:40Z",
-          "first_seen_at": "2026-12-12T05:52:30Z",
-          "views": 2,
-          "observed_growth_per_hour": 0.1,
+          "title": "Follow karke comment karo 😎❤ . . #ai #sheru #sherubhai #aianimation #algorithms #aryankelvin",
+          "channel": "Suraj Flex",
+          "channel_id": "UCVjHJk9B31S99nWLWrmDb0Q",
+          "url": "https://www.youtube.com/watch?v=tV0knYj1HP0",
+          "published_at": "2026-12-13T11:18:32Z",
+          "first_seen_at": "2026-12-13T13:27:06Z",
+          "views": 1,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "🤣Sheru Bai Trend–Tamil Comedy Atrocities_73#aivideo#aishorts#shortsfeed#youtubeshorts#sherubai#viral",
-      "channel": "90kidsgamingpro",
-      "channel_id": "UCdG2yPGZvaQzM87BUiiO-aw",
-      "url": "https://www.youtube.com/watch?v=xq431SLego4",
-      "published_at": "2026-12-12T05:33:25Z",
-      "first_seen_at": "2026-12-12T05:52:30Z",
-      "views": 128695,
-      "observed_growth_per_hour": 7037.8,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "sheru bai atrocities",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
