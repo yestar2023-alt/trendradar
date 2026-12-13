@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T05:52:33.763810+00:00",
-  "source_snapshot_at": "2026-12-12T05:52:30Z",
-  "source_video_count": 1691,
-  "published_last_24h_with_channel": 134,
+  "generated_at": "2026-12-13T00:07:05.493252+00:00",
+  "source_snapshot_at": "2026-12-13T00:07:02Z",
+  "source_video_count": 1617,
+  "published_last_24h_with_channel": 181,
   "shared_name_groups": 1,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
@@ -27,7 +27,7 @@
           "published_at": "2026-12-12T02:26:55Z",
           "first_seen_at": "2026-12-12T05:52:30Z",
           "views": 7,
-          "observed_growth_per_hour": null,
+          "observed_growth_per_hour": 0.0,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -38,13 +38,30 @@
           "url": "https://www.youtube.com/watch?v=-OxXpIEVXJs",
           "published_at": "2026-12-12T01:00:40Z",
           "first_seen_at": "2026-12-12T05:52:30Z",
-          "views": 1,
-          "observed_growth_per_hour": null,
+          "views": 2,
+          "observed_growth_per_hour": 0.1,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "🤣Sheru Bai Trend–Tamil Comedy Atrocities_73#aivideo#aishorts#shortsfeed#youtubeshorts#sherubai#viral",
+      "channel": "90kidsgamingpro",
+      "channel_id": "UCdG2yPGZvaQzM87BUiiO-aw",
+      "url": "https://www.youtube.com/watch?v=xq431SLego4",
+      "published_at": "2026-12-12T05:33:25Z",
+      "first_seen_at": "2026-12-12T05:52:30Z",
+      "views": 128695,
+      "observed_growth_per_hour": 7037.8,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "sheru bai atrocities",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }
