@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-13**
+Report date: **2026-12-14**
 
-- URL rows reviewed: **21**
-- Distinct URL observations: **21**
-- Keyword candidates preserved (including earlier scans): **4407**
-- Keywords without verified Trends evidence: **4407**
+- URL rows reviewed: **41**
+- Distinct URL observations: **41**
+- Keyword candidates preserved (including earlier scans): **4426**
+- Keywords without verified Trends evidence: **4426**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -28,8 +28,8 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
+- **dilruba dilnasheen ai dance** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/dilruba-dilnasheen-ai-dance
 - **santa rooftop ai christmas wishlist trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/santa-rooftop-ai-christmas-wishlist-trend
 - **pass the dutchie dance trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/pass-the-dutchie-dance-trend
 - **la bamba ai video trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/la-bamba-ai-video-trend
 - **keep the change pizza delivery ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/keep-the-change-pizza-delivery-ai
-- **inverted hand square glitch effect** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/inverted-hand-square-glitch-effect
