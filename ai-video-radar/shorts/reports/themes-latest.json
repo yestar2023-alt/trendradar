@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-13T13:27:09.687167+00:00",
-  "source_snapshot_at": "2026-12-13T13:27:06Z",
-  "snapshot_video_count": 1556,
+  "built_at": "2026-12-14T06:26:16.280512+00:00",
+  "source_snapshot_at": "2026-12-14T06:26:13Z",
+  "snapshot_video_count": 1481,
   "named_theme_count": 1,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
@@ -21,7 +21,7 @@
       "channel_count": 1,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 118,
+      "max_observed_views": 1161,
       "first_observed_at": "2026-12-13T13:27:06Z",
       "examples": [
         {
@@ -32,8 +32,8 @@
           "channel_id": "UC19c7UnGVbIoMGAtGuuRQRg",
           "published_at": "2026-12-13T11:30:35Z",
           "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 118,
-          "observed_growth_per_hour": null,
+          "views": 1161,
+          "observed_growth_per_hour": 61.4,
           "ai_evidence": "解说/教程/资讯",
           "creative_claimed": false
         }
