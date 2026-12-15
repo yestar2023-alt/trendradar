@@ -1,244 +1,44 @@
 {
-  "generated_at": "2026-12-14T06:26:16.386223+00:00",
-  "source_snapshot_at": "2026-12-14T06:26:13Z",
-  "source_video_count": 1481,
-  "published_last_24h_with_channel": 173,
-  "shared_name_groups": 5,
+  "generated_at": "2026-12-15T05:04:58.783039+00:00",
+  "source_snapshot_at": "2026-12-15T05:04:55Z",
+  "source_video_count": 1392,
+  "published_last_24h_with_channel": 153,
+  "shared_name_groups": 1,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#sherubhai",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "motupatluguru Free fire ka sawal h  #aivideo #sherubhai #freefire #trend #aryankelvin less",
-          "channel": "Sheru bhai ",
-          "channel_id": "UCJ1u1-TWvCcMlFipEqUnzow",
-          "url": "https://www.youtube.com/watch?v=TEcrKW3IEQM",
-          "published_at": "2026-12-13T07:16:23Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 4,
-          "observed_growth_per_hour": 0.1,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Follow karke comment karo 😎❤ . . #ai #sheru #sherubhai #aianimation #algorithms #aryankelvin",
-          "channel": "Suraj Flex",
-          "channel_id": "UCVjHJk9B31S99nWLWrmDb0Q",
-          "url": "https://www.youtube.com/watch?v=tV0knYj1HP0",
-          "published_at": "2026-12-13T11:18:32Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 4,
-          "observed_growth_per_hour": 0.2,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "trend 📈 #trend #shorts #sheru #aivideo #edit",
-          "channel": "EDITOR_buisness⚜️",
-          "channel_id": "UCBZXsaA3NmnPZ53RAzcFN1Q",
-          "url": "https://www.youtube.com/watch?v=TpULEeHLbro",
-          "published_at": "2026-12-14T03:35:18Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 2,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#freefire",
-      "anchor_type": "tag",
-      "unique_channels": 7,
-      "ai_claimed_channels": 2,
-      "video_count": 7,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.43,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "on the trend ❤️| #ai #sheru #freefire Free fire video 😎🎧",
-          "channel": "RDX ANWAR YT ",
-          "channel_id": "UCIe2O6faLg8XSntH06Dv_PA",
-          "url": "https://www.youtube.com/watch?v=dg2aarOI9c0",
-          "published_at": "2026-12-13T08:30:15Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 7503,
-          "observed_growth_per_hour": 310.3,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "#sheur #bhai #ai #video #and #freefire #viral #trending #shorts",
-          "channel": "यश चोपड़ा यश चोपड़ा",
-          "channel_id": "UC7mNjcPj-N6uZ8Uo6sBNmDg",
-          "url": "https://www.youtube.com/watch?v=ADHxiZZ8aco",
-          "published_at": "2026-12-13T11:35:59Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 3947,
-          "observed_growth_per_hour": 204.7,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "on the trend ❤️ | #ai #sheru #freefire Free fire video 😎🎧",
-          "channel": "RDX gaming",
-          "channel_id": "UCZjJqTAMbM1h5PdpYC57Ubg",
-          "url": "https://www.youtube.com/watch?v=1UDCX68kPiU",
-          "published_at": "2026-12-14T03:48:58Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 763,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "Rank Token Remove Free Fire 😱#freefire #freefiremax #ai #shorts #viral #trending #freefireindia",
-          "channel": "KARAN  1M",
-          "channel_id": "UCsAO_mRGW3z8pp2OP52-rQA",
-          "url": "https://www.youtube.com/watch?v=EOdIZJkxqos",
-          "published_at": "2026-12-14T02:13:07Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 119,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "aura farming",
-      "anchor_type": "phrase",
-      "unique_channels": 3,
-      "ai_claimed_channels": 2,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "New Aura Farming AI Trend | Viral Ai Video Editing #shorts #ai #aitrading",
-          "channel": "You Can Too",
-          "channel_id": "UC19c7UnGVbIoMGAtGuuRQRg",
-          "url": "https://www.youtube.com/watch?v=zNm8fq2ePX0",
-          "published_at": "2026-12-13T17:20:19Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 892,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "new AURA FARMING Ai Video #viraledit #edit #edittube #masteredit",
-          "channel": "MASTER EDIT 10M",
-          "channel_id": "UCNIZ3FCrQZt3GAFRUS3wiSQ",
-          "url": "https://www.youtube.com/watch?v=hD7zj6qfriI",
-          "published_at": "2026-12-14T03:37:09Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 204,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "🔥 Create This NEW Aura Farming Trend FREE with AI! 🚘😎",
-          "channel": "Screen Pe Aditya",
-          "channel_id": "UC3RINEzhXfFj3QZdM5W5NVw",
-          "url": "https://www.youtube.com/watch?v=h1645kg5qNs",
-          "published_at": "2026-12-14T00:54:29Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 60,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "sheru bhai",
+      "anchor": "rabbit stole carrot",
       "anchor_type": "phrase",
       "unique_channels": 2,
       "ai_claimed_channels": 2,
       "video_count": 2,
       "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
+      "classification": "possible_reuploads",
+      "near_duplicate_caption_fraction": 1.0,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 12,
       "examples": [
         {
-          "title": "happy birthday sheru bhai ❤️🎉🎂#sheru #birthday #happybirthday #ai #aivideo #sherubhaiai #shortsfeed",
-          "channel": "sahad sheru 123",
-          "channel_id": "UCYlYKd9TnypuMOKOttdhRYw",
-          "url": "https://www.youtube.com/watch?v=w6oJFAC6Gfk",
-          "published_at": "2026-12-14T04:29:00Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 305,
+          "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
+          "channel": "Ss Toys Update ",
+          "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
+          "url": "https://www.youtube.com/watch?v=fphySWKE1d0",
+          "published_at": "2026-12-14T10:40:29Z",
+          "first_seen_at": "2026-12-15T05:04:55Z",
+          "views": 852190,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "sheru bhai🎀😅 sheru bhai | hair viral trend | viral | ai video | hair reel #sheru #aivideo #trending",
-          "channel": "Iam Adhi",
-          "channel_id": "UCS4r9_zkMC3gTEkYU8nCF6w",
-          "url": "https://www.youtube.com/watch?v=ILqPyhVyAoQ",
-          "published_at": "2026-12-13T18:30:12Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 8,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#goviral",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "দুঃখ বিজড়িত দুয়া #dua #কষ্ট #dua #trend #aivideo #trend #kabah #goviral #intagram #viralworld",
-          "channel": "Habibur Rahaman",
-          "channel_id": "UC9JvfhiXcqHLMwhERd7kU-w",
-          "url": "https://www.youtube.com/watch?v=7N-TZgspdvQ",
-          "published_at": "2026-12-13T08:48:37Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 197,
-          "observed_growth_per_hour": 3.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "🌃A Quiet Evening Together #love #unfrezzmyaccount #ai #aivideo #shorts #viral #live #trend #goviral",
-          "channel": "ZAKIA",
-          "channel_id": "UCpjpvKxqFvSSeSACey50JCw",
-          "url": "https://www.youtube.com/watch?v=ANc5UdDSbLo",
-          "published_at": "2026-12-14T04:22:15Z",
-          "first_seen_at": "2026-12-14T06:26:13Z",
-          "views": 0,
+          "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
+          "channel": "Krishna Clay",
+          "channel_id": "UCTLnqaWRgR6AzY7tx_9-crQ",
+          "url": "https://www.youtube.com/watch?v=CN3LXfp9SSo",
+          "published_at": "2026-12-14T11:32:38Z",
+          "first_seen_at": "2026-12-15T05:04:55Z",
+          "views": 776982,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -246,5 +46,38 @@
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
+      "channel": "Ss Toys Update ",
+      "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
+      "url": "https://www.youtube.com/watch?v=fphySWKE1d0",
+      "published_at": "2026-12-14T10:40:29Z",
+      "first_seen_at": "2026-12-15T05:04:55Z",
+      "views": 852190,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "rabbit stole carrot",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
+      "channel": "Krishna Clay",
+      "channel_id": "UCTLnqaWRgR6AzY7tx_9-crQ",
+      "url": "https://www.youtube.com/watch?v=CN3LXfp9SSo",
+      "published_at": "2026-12-14T11:32:38Z",
+      "first_seen_at": "2026-12-15T05:04:55Z",
+      "views": 776982,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "rabbit stole carrot",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }

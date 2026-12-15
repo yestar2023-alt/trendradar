@@ -1,44 +1,10 @@
 {
-  "built_at": "2026-12-14T06:26:16.280512+00:00",
-  "source_snapshot_at": "2026-12-14T06:26:13Z",
-  "snapshot_video_count": 1481,
-  "named_theme_count": 1,
+  "built_at": "2026-12-15T05:04:58.679541+00:00",
+  "source_snapshot_at": "2026-12-15T05:04:55Z",
+  "snapshot_video_count": 1392,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "car_restoration",
-      "name": "Car Transformation / 废车变超跑",
-      "status": "仅候选/尚未确认新玩法",
-      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
-      "concept": "车辆从废旧到崭新的视觉变化",
-      "input": "一张车辆照片",
-      "risk": "汽车品牌/Logo 商标与真实维修误导",
-      "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
-      "existing_before": null,
-      "previous_evidence_url": null,
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 1161,
-      "first_observed_at": "2026-12-13T13:27:06Z",
-      "examples": [
-        {
-          "video_id": "W4OmBzso_Uo",
-          "title": "Create Viral AI Car Transition Video With Your Face 🔥 | AI Car Transformation Tutorial #ai #shorts",
-          "url": "https://www.youtube.com/watch?v=W4OmBzso_Uo",
-          "channel": "You Can Too",
-          "channel_id": "UC19c7UnGVbIoMGAtGuuRQRg",
-          "published_at": "2026-12-13T11:30:35Z",
-          "first_seen_at": "2026-12-13T13:27:06Z",
-          "views": 1161,
-          "observed_growth_per_hour": 61.4,
-          "ai_evidence": "解说/教程/资讯",
-          "creative_claimed": false
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }
