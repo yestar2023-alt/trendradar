@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-14**
+Report date: **2026-12-16**
 
-- URL rows reviewed: **41**
-- Distinct URL observations: **41**
-- Keyword candidates preserved (including earlier scans): **4426**
-- Keywords without verified Trends evidence: **4426**
+- URL rows reviewed: **60**
+- Distinct URL observations: **60**
+- Keyword candidates preserved (including earlier scans): **4475**
+- Keywords without verified Trends evidence: **4475**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,6 +13,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **mi version barrio ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/mi-version-barrio-ai-trend
 - **show you off ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/show-you-off-ai-trend
 - **run around the earth ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/run-around-the-earth-ai-trend
 - **pet revenge smash phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pet-revenge-smash-phone-ai-trend
@@ -28,8 +29,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
 - **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
 - **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
-- **dilruba dilnasheen ai dance** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/dilruba-dilnasheen-ai-dance
-- **santa rooftop ai christmas wishlist trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/santa-rooftop-ai-christmas-wishlist-trend
-- **pass the dutchie dance trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/pass-the-dutchie-dance-trend
-- **la bamba ai video trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/la-bamba-ai-video-trend
-- **keep the change pizza delivery ai** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/keep-the-change-pizza-delivery-ai
+- **world hold on dance ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/world-hold-on-dance-ai-trend
+- **theater going insane ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/theater-going-insane-ai-trend
+- **i feel like a female bird ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/i-feel-like-a-female-bird-ai-trend
+- **great teacher onizuka ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/great-teacher-onizuka-ai-trend
