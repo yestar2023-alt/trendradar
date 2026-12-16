@@ -1,6 +1,6 @@
 # AI 视频上游信号报告（YouTube Data API 试运行）
 
-- 抓取时间（北京时间）：2026-12-15 12:59
+- 抓取时间（北京时间）：2026-12-16 11:40
 - 成功频道：1/1
 - 失败/未配置频道：0/1
 - 经成功历史快照对比的首次观察视频：1
@@ -15,7 +15,7 @@
 
 | 首次观察（北京） | 原视频发布时间（北京） | 来源 | 链接 | 当前播放量 | 上次采样至今增长 |
 |---|---|---|---|---:|---:|
-| 2026-12-15 12:59 | 2026-12-15 00:00 | League of Legends Official | [the roster just got bigger. meet some of the newest faces joining the League Partner Program](https://www.youtube.com/watch?v=VQtY0OKpMgM) | 14511 | — |
+| 2026-12-16 11:40 | 2026-12-16 03:00 | League of Legends Official | [last Your Shop of the year, did you get everything on your list?](https://www.youtube.com/watch?v=KvioUBTSH6c) | 28431 | — |
 
 ## 审核规则
 
