@@ -2,10 +2,10 @@
 
 Report date: **2026-12-16**
 
-- URL rows reviewed: **60**
-- Distinct URL observations: **60**
-- Keyword candidates preserved (including earlier scans): **4475**
-- Keywords without verified Trends evidence: **4475**
+- URL rows reviewed: **93**
+- Distinct URL observations: **93**
+- Keyword candidates preserved (including earlier scans): **4492**
+- Keywords without verified Trends evidence: **4492**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,7 +13,13 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **theater going insane ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/theater-going-insane-ai-trend
 - **mi version barrio ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/mi-version-barrio-ai-trend
+- **i feel like a female bird ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/i-feel-like-a-female-bird-ai-trend
+- **great teacher onizuka ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/great-teacher-onizuka-ai-trend
+- **gd anthem ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/gd-anthem-ai-trend
+- **cat transition ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/cat-transition-ai-trend
+- **analog horror ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/analog-horror-ai-trend
 - **show you off ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/show-you-off-ai-trend
 - **run around the earth ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/run-around-the-earth-ai-trend
 - **pet revenge smash phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pet-revenge-smash-phone-ai-trend
@@ -27,9 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **365 elevator ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/365-elevator-ai-trend
 - **mexico pterodactyl ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/mexico-pterodactyl-ai-trend
 - **kiss your phone ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/kiss-your-phone-ai-trend
-- **pixar snow globe ai filter** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/pixar-snow-globe-ai-filter
-- **old town road ai video** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/old-town-road-ai-video
-- **world hold on dance ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/world-hold-on-dance-ai-trend
-- **theater going insane ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/theater-going-insane-ai-trend
-- **i feel like a female bird ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/i-feel-like-a-female-bird-ai-trend
-- **great teacher onizuka ai trend** — 2 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/great-teacher-onizuka-ai-trend
