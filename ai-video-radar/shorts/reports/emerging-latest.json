@@ -1,44 +1,122 @@
 {
-  "generated_at": "2026-12-15T05:04:58.783039+00:00",
-  "source_snapshot_at": "2026-12-15T05:04:55Z",
-  "source_video_count": 1392,
-  "published_last_24h_with_channel": 153,
-  "shared_name_groups": 1,
+  "generated_at": "2026-12-16T03:43:36.225226+00:00",
+  "source_snapshot_at": "2026-12-16T03:43:33Z",
+  "source_video_count": 1276,
+  "published_last_24h_with_channel": 145,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "rabbit stole carrot",
+      "anchor": "sheru bhai",
       "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
+      "unique_channels": 9,
+      "ai_claimed_channels": 6,
+      "video_count": 9,
       "title_actions_shared": [],
-      "classification": "possible_reuploads",
-      "near_duplicate_caption_fraction": 1.0,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 12,
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.11,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
-          "channel": "Ss Toys Update ",
-          "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
-          "url": "https://www.youtube.com/watch?v=fphySWKE1d0",
-          "published_at": "2026-12-14T10:40:29Z",
-          "first_seen_at": "2026-12-15T05:04:55Z",
-          "views": 852190,
+          "title": "Sheru Bhai Ki Sister AI Character Makeup Transformation 😍🔥 | AI Character Look",
+          "channel": "nancygurlyy",
+          "channel_id": "UCBQ1GGXexAHtd8P6lZ0CnOg",
+          "url": "https://www.youtube.com/watch?v=8e368sVUokY",
+          "published_at": "2026-12-15T17:32:17Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 6629,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
+          "channel": "@karan_2K",
+          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
+          "url": "https://www.youtube.com/watch?v=YCwkman5oZY",
+          "published_at": "2026-12-15T14:58:20Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 6524,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Sheru Bhai Ki GF 🐯 Tigress Look | AI Transformation 😂🔥#sherubhaiai #tigress#facepaint#youtubeshorts",
+          "channel": "Deepshikha rajput ",
+          "channel_id": "UC0Vn7JM9djR8NnRKy3ui4NA",
+          "url": "https://www.youtube.com/watch?v=Ad8QuvKq8dU",
+          "published_at": "2026-12-15T08:32:55Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 5265,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
-          "channel": "Krishna Clay",
-          "channel_id": "UCTLnqaWRgR6AzY7tx_9-crQ",
-          "url": "https://www.youtube.com/watch?v=CN3LXfp9SSo",
-          "published_at": "2026-12-14T11:32:38Z",
-          "first_seen_at": "2026-12-15T05:04:55Z",
-          "views": 776982,
+          "title": "Small To Big Sheru Bhai || #sheru #shorts #animals #transformation #ai",
+          "channel": "Adi Animal Growth",
+          "channel_id": "UCi4VM4wKYYI-TvNQFZQeJsg",
+          "url": "https://www.youtube.com/watch?v=avafnUOZmf8",
+          "published_at": "2026-12-15T12:30:13Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 1416,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "😱 Shiva Cartoon All Characters in DOCTOR Version 🩺💉 || AI Transformation 😱💉",
+          "channel": "R.D Rocks",
+          "channel_id": "UCHr1Ftgi62t5hCFrgOJJTsw",
+          "url": "https://www.youtube.com/watch?v=t4xjgl27ZEw",
+          "published_at": "2026-12-15T06:31:19Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 2378,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Nussa dan Rara - All Characters In Real life | AI Transformation",
+          "channel": "Ani_Real",
+          "channel_id": "UC_x-btnZFhrACrLRslcfdpA",
+          "url": "https://www.youtube.com/watch?v=I6FGzfem0MU",
+          "published_at": "2026-12-15T22:06:05Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 998,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🔥Doraemon All Cartoon Characters Chocolate Life Me Banke I Chocolate Look I Ai Generated",
+          "channel": "THE REAL TOON",
+          "channel_id": "UCzY033oLi_IpMSeegHcc0aw",
+          "url": "https://www.youtube.com/watch?v=xGNTh56iMLM",
+          "published_at": "2026-12-15T07:30:37Z",
+          "first_seen_at": "2026-12-16T03:43:33Z",
+          "views": 533,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -46,38 +124,5 @@
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
-      "channel": "Ss Toys Update ",
-      "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
-      "url": "https://www.youtube.com/watch?v=fphySWKE1d0",
-      "published_at": "2026-12-14T10:40:29Z",
-      "first_seen_at": "2026-12-15T05:04:55Z",
-      "views": 852190,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "rabbit stole carrot",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
-      "channel": "Krishna Clay",
-      "channel_id": "UCTLnqaWRgR6AzY7tx_9-crQ",
-      "url": "https://www.youtube.com/watch?v=CN3LXfp9SSo",
-      "published_at": "2026-12-14T11:32:38Z",
-      "first_seen_at": "2026-12-15T05:04:55Z",
-      "views": 776982,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "rabbit stole carrot",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }

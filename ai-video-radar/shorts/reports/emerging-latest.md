@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-15 13:04
-- 数据库视频：1392；24小时内且有频道ID的非教程候选：153
-- 自动发现跨账号同名/同词线索：1
+- 最新成功快照（北京）：2026-12-16 11:43
+- 数据库视频：1276；24小时内且有频道ID的非教程候选：145
+- 自动发现跨账号同名/同词线索：2
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,23 +13,36 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. rabbit stole carrot
+### 1. sheru bhai
 
-- 初判：多账号粘贴近似相同标题——疑似批量转发，未证实独立创作；历史快照里是否发现更早视频：未观察到（不等于新）
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：100%；人工复核优先级分：12/100（并非SEO评分）
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：9；其中AI文字自述频道：6；视频：9
+- 相同动作词：无；主文案复用比例：11%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Ss Toys Update  | [Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation](https://www.youtube.com/watch?v=fphySWKE1d0) | 2026-12-14 18:40 | 2026-12-15 13:04 | 852190 | 待多次采样 | 作者文字自述AI |
-| Krishna Clay | [Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation](https://www.youtube.com/watch?v=CN3LXfp9SSo) | 2026-12-14 19:32 | 2026-12-15 13:04 | 776982 | 待多次采样 | 作者文字自述AI |
+| nancygurlyy | [Sheru Bhai Ki Sister AI Character Makeup Transformation 😍🔥 / AI Character Look](https://www.youtube.com/watch?v=8e368sVUokY) | 2026-12-16 01:32 | 2026-12-16 11:43 | 6629 | 待多次采样 | AI制作未验证 |
+| @karan_2K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=YCwkman5oZY) | 2026-12-15 22:58 | 2026-12-16 11:43 | 6524 | 待多次采样 | AI制作未验证 |
+| Deepshikha rajput  | [Sheru Bhai Ki GF 🐯 Tigress Look / AI Transformation 😂🔥#sherubhaiai #tigress#facepaint#youtubeshorts](https://www.youtube.com/watch?v=Ad8QuvKq8dU) | 2026-12-15 16:32 | 2026-12-16 11:43 | 5265 | 待多次采样 | 作者文字自述AI |
+| Adi Animal Growth | [Small To Big Sheru Bhai // #sheru #shorts #animals #transformation #ai](https://www.youtube.com/watch?v=avafnUOZmf8) | 2026-12-15 20:30 | 2026-12-16 11:43 | 1416 | 待多次采样 | 作者文字自述AI |
+
+### 2. all characters
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：3；其中AI文字自述频道：3；视频：3
+- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| R.D Rocks | [😱 Shiva Cartoon All Characters in DOCTOR Version 🩺💉 // AI Transformation 😱💉](https://www.youtube.com/watch?v=t4xjgl27ZEw) | 2026-12-15 14:31 | 2026-12-16 11:43 | 2378 | 待多次采样 | 作者文字自述AI |
+| Ani_Real | [Nussa dan Rara - All Characters In Real life / AI Transformation](https://www.youtube.com/watch?v=I6FGzfem0MU) | 2026-12-16 06:06 | 2026-12-16 11:43 | 998 | 待多次采样 | 作者文字自述AI |
+| THE REAL TOON | [🔥Doraemon All Cartoon Characters Chocolate Life Me Banke I Chocolate Look I Ai Generated](https://www.youtube.com/watch?v=xGNTh56iMLM) | 2026-12-15 15:30 | 2026-12-16 11:43 | 533 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Ss Toys Update  | [Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation](https://www.youtube.com/watch?v=fphySWKE1d0) | 10万级早期观察，不是爆款 | 2026-12-14 18:40 | 2026-12-15 13:04 | 852190 | 待二次采样 |
-| Krishna Clay | [Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation](https://www.youtube.com/watch?v=CN3LXfp9SSo) | 10万级早期观察，不是爆款 | 2026-12-14 19:32 | 2026-12-15 13:04 | 776982 | 待二次采样 |
+| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
 
 ## 人工核验清单
 
