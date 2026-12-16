@@ -1,50 +1,12 @@
 {
-  "generated_at": "2026-12-16T15:23:31.384420+00:00",
-  "source_snapshot_at": "2026-12-16T15:23:28Z",
-  "source_video_count": 1314,
-  "published_last_24h_with_channel": 161,
-  "shared_name_groups": 3,
+  "generated_at": "2026-12-16T23:02:37.610525+00:00",
+  "source_snapshot_at": "2026-12-16T23:02:34Z",
+  "source_video_count": 1399,
+  "published_last_24h_with_channel": 208,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
-    {
-      "anchor": "#aianime",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "IS THE AI ANIMATION HEAT?? #aianime #hottake #anime #animation #opm",
-          "channel": "Noah Max ",
-          "channel_id": "UC1gM3D_h4tVBXREpWRaYKDA",
-          "url": "https://www.youtube.com/watch?v=8xPVG1IYQ-w",
-          "published_at": "2026-12-15T22:03:13Z",
-          "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 53504,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "IS AI THE FUTURE OF ANIME? #klingai #aianimation #aianime #anime #animeshorts #shorts #ai",
-          "channel": "KMF | Anime & Cosplay",
-          "channel_id": "UC6m_z7F17RW2TV--aMA-F-A",
-          "url": "https://www.youtube.com/watch?v=52qWAJXWLC8",
-          "published_at": "2026-12-15T20:44:23Z",
-          "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 27232,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
     {
       "anchor": "#clayart",
       "anchor_type": "tag",
@@ -64,8 +26,8 @@
           "url": "https://www.youtube.com/watch?v=nWhKL-pwwQs",
           "published_at": "2026-12-16T01:30:08Z",
           "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 537409,
-          "observed_growth_per_hour": null,
+          "views": 597840,
+          "observed_growth_per_hour": 7897.8,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -76,8 +38,8 @@
           "url": "https://www.youtube.com/watch?v=CEtqvfiItzk",
           "published_at": "2026-12-16T01:30:10Z",
           "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 65201,
-          "observed_growth_per_hour": null,
+          "views": 67033,
+          "observed_growth_per_hour": 239.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -102,8 +64,8 @@
           "url": "https://www.youtube.com/watch?v=wkYuJ8X1iv8",
           "published_at": "2026-12-16T03:50:03Z",
           "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 35444,
-          "observed_growth_per_hour": null,
+          "views": 38739,
+          "observed_growth_per_hour": 430.6,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -114,8 +76,8 @@
           "url": "https://www.youtube.com/watch?v=p64Ou5_7evI",
           "published_at": "2026-12-16T02:02:53Z",
           "first_seen_at": "2026-12-16T15:23:28Z",
-          "views": 26333,
-          "observed_growth_per_hour": null,
+          "views": 28505,
+          "observed_growth_per_hour": 283.9,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -124,14 +86,30 @@
   ],
   "high_velocity_single_creator_watchlist": [
     {
+      "title": "AI animation is cool until somebody tells you it can REPLACE the people who made this😭 #animation",
+      "channel": "WovenVoid",
+      "channel_id": "UC3X_-x4FBImUENn-F29wq_w",
+      "url": "https://www.youtube.com/watch?v=eS0QsJGxkmE",
+      "published_at": "2026-12-16T04:29:53Z",
+      "first_seen_at": "2026-12-16T15:23:28Z",
+      "views": 216902,
+      "observed_growth_per_hour": 16305.6,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "somebody tells can replace",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
       "title": "The Rabbit Stole His Carrot 🥕😭😱 #ClayAnimation #ClayArt #AIAnimation #ViralShorts #Shorts",
       "channel": "ROKEN Clay Art",
       "channel_id": "UCLHzTVrDYVfmqzXZQ0anqlQ",
       "url": "https://www.youtube.com/watch?v=nWhKL-pwwQs",
       "published_at": "2026-12-16T01:30:08Z",
       "first_seen_at": "2026-12-16T15:23:28Z",
-      "views": 537409,
-      "observed_growth_per_hour": null,
+      "views": 597840,
+      "observed_growth_per_hour": 7897.8,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "rabbit stole carrot",
