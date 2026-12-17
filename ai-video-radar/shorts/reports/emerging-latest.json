@@ -1,12 +1,62 @@
 {
-  "generated_at": "2026-12-17T15:04:25.225021+00:00",
-  "source_snapshot_at": "2026-12-17T15:04:19Z",
-  "source_video_count": 1490,
-  "published_last_24h_with_channel": 191,
-  "shared_name_groups": 3,
+  "generated_at": "2026-12-17T20:33:45.896345+00:00",
+  "source_snapshot_at": "2026-12-17T20:33:42Z",
+  "source_video_count": 1587,
+  "published_last_24h_with_channel": 243,
+  "shared_name_groups": 5,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 3,
+      "ai_claimed_channels": 2,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "sheru bhai ko follow kar do please 🙏 sheru #aianimation #3danimation #3danimation #viralshort",
+          "channel": "Sheru Bhai",
+          "channel_id": "UC7goOE2JvkdnRwlWxIKWrLg",
+          "url": "https://www.youtube.com/watch?v=_A_Ol_x-Gms",
+          "published_at": "2026-12-17T02:44:26Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 5768,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😼 जब अमीर Billu Badmash की भिड़ंत हुई Sheru Bhai से! 🦁🔥 आज होगी अकड़ की लड़ाई या निकलेगा कोई बड़ा",
+          "channel": "MEOW X AI ",
+          "channel_id": "UC6SPVQGxVW9vC10xwxnpjKQ",
+          "url": "https://www.youtube.com/watch?v=qL7f6OQG8ik",
+          "published_at": "2026-12-17T07:30:07Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 1350,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "sheru bhai ko LIKE Follow 👍#sheru #viral #trending #ai ##trendingshorts #aivideo #viralvideo",
+          "channel": "Manku viral",
+          "channel_id": "UCCJSEHafMqo2_2lMwm6a_Qw",
+          "url": "https://www.youtube.com/watch?v=SvLjD0yzbmc",
+          "published_at": "2026-12-17T14:20:35Z",
+          "first_seen_at": "2026-12-17T15:04:19Z",
+          "views": 1057,
+          "observed_growth_per_hour": 174.3,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
     {
       "anchor": "#tranding",
       "anchor_type": "tag",
@@ -26,8 +76,8 @@
           "url": "https://www.youtube.com/watch?v=PSB5RL5JFEo",
           "published_at": "2026-12-17T01:55:19Z",
           "first_seen_at": "2026-12-17T05:50:58Z",
-          "views": 2043,
-          "observed_growth_per_hour": 123.7,
+          "views": 2477,
+          "observed_growth_per_hour": 79.1,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -38,8 +88,8 @@
           "url": "https://www.youtube.com/watch?v=w9VcTOgNQuY",
           "published_at": "2026-12-17T12:00:32Z",
           "first_seen_at": "2026-12-17T15:04:19Z",
-          "views": 104,
-          "observed_growth_per_hour": null,
+          "views": 177,
+          "observed_growth_per_hour": 13.3,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
@@ -51,6 +101,82 @@
           "published_at": "2026-12-17T10:43:25Z",
           "first_seen_at": "2026-12-17T15:04:19Z",
           "views": 2,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#fighting",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "AI goes WILD #shorts  #ai #aianimation #animation  #fighting",
+          "channel": "icedbananamilk",
+          "channel_id": "UC8oaBlGLE16DhjLW1jUNGpg",
+          "url": "https://www.youtube.com/watch?v=9qCa6-xhQMY",
+          "published_at": "2026-12-16T22:14:23Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 90126,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Girls Hair problems #relateable #cute #fighting #ComedyShorts #viral #treanding #AIAnimation",
+          "channel": "S Creations Ai",
+          "channel_id": "UCfLMCsbzRj81d0YNKGQXqXQ",
+          "url": "https://www.youtube.com/watch?v=f1VLHJr-lk4",
+          "published_at": "2026-12-17T06:00:25Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 5832,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#wildlife",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "आशीष और मोंटू चाचा गए मदकू द्वीप |🤣 Ai animation cat video #cat #pets #3danimation #wildlife #funny",
+          "channel": "Aaryarockstar27",
+          "channel_id": "UCKQpGr67uoiARpEGSLVi21Q",
+          "url": "https://www.youtube.com/watch?v=PSB5RL5JFEo",
+          "published_at": "2026-12-17T01:55:19Z",
+          "first_seen_at": "2026-12-17T05:50:58Z",
+          "views": 2477,
+          "observed_growth_per_hour": 79.1,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Ai animation cat video          #cat #pets #3danimation #wildlife #funny #animallife",
+          "channel": "Aditya Prakash",
+          "channel_id": "UC2ryMR-9txH6ai6ite-eIsw",
+          "url": "https://www.youtube.com/watch?v=EJ6GlYqq89s",
+          "published_at": "2026-12-17T10:45:59Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 2442,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -70,64 +196,26 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
+          "title": "Hard work🐶🐹 #Shorts #AIanimation #PongAndYuan #hamster #chowchow #aianimals #aishorts #christmas",
+          "channel": "Pong&Yuan",
+          "channel_id": "UC0r-awudThYMldKQEp7kDiQ",
+          "url": "https://www.youtube.com/watch?v=YHt5XOM2sH0",
+          "published_at": "2026-12-16T23:30:32Z",
+          "first_seen_at": "2026-12-17T20:33:42Z",
+          "views": 36238,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
           "title": "Jesus The King | Merry Christmas 🎅 🎄 ❤️ #jesus #king #christmas #bible #joy #happy #ai",
           "channel": "Eastindian Beats ",
           "channel_id": "UC41LBvpN88pmSZVSH0NruVw",
           "url": "https://www.youtube.com/watch?v=HMojOIHEBcc",
           "published_at": "2026-12-17T04:10:04Z",
           "first_seen_at": "2026-12-17T15:04:19Z",
-          "views": 1385,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "I became Santa's Intern with one selfie 🎅 #shorts",
-          "channel": "Trindy",
-          "channel_id": "UCW9YY0f69ucmxREMXEIqruw",
-          "url": "https://www.youtube.com/watch?v=CEgBmmAaJgQ",
-          "published_at": "2026-12-16T20:12:41Z",
-          "first_seen_at": "2026-12-16T23:02:34Z",
-          "views": 1,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#sherubhaiai",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "1subscribe 🙏#viralvideo #trending #viralshorts #explore #aivideo #aishorts #sherubhaiai #explore 🙏♥️",
-          "channel": "jay shree Ram 🫸🫷",
-          "channel_id": "UCeiXoqakfWNy9XJdMqBJRLA",
-          "url": "https://www.youtube.com/watch?v=LhWzxpnb2DU",
-          "published_at": "2026-12-17T12:26:27Z",
-          "first_seen_at": "2026-12-17T15:04:19Z",
-          "views": 5,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "#SheruBhai #SheruBhaiAI #AIAnimation #AIVideo #AIStory #LionKing #TalkingLion #FunnyAI",
-          "channel": "N HAR",
-          "channel_id": "UCeZTlXh_gupNXRbrgtcH73w",
-          "url": "https://www.youtube.com/watch?v=iOBACmjQa3I",
-          "published_at": "2026-12-16T16:09:33Z",
-          "first_seen_at": "2026-12-16T23:02:34Z",
-          "views": 5,
-          "observed_growth_per_hour": 0.4,
+          "views": 1760,
+          "observed_growth_per_hour": 68.3,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -136,17 +224,35 @@
   ],
   "high_velocity_single_creator_watchlist": [
     {
-      "title": "Jojos ALWAYS wins #jojosbizarreadventure #jojos #jjba #aianimation #ai #klingai #animation #anime",
-      "channel": "Kalil Diaz",
-      "channel_id": "UCZalKbC-jBN1smdQXlnhZ1g",
-      "url": "https://www.youtube.com/watch?v=3Tc911BuEHk",
-      "published_at": "2026-12-16T18:55:17Z",
-      "first_seen_at": "2026-12-17T05:50:58Z",
-      "views": 423138,
-      "observed_growth_per_hour": 14633.1,
+      "title": "murga fry ka plan 😋😋 #aifunnyvideo #funny #funny #aianimation #aianimation #comedy",
+      "channel": "@shorts_ai1815",
+      "channel_id": "UCypB-DxanFppl870CvbhXuw",
+      "url": "https://www.youtube.com/watch?v=MCqn7JMR1Gs",
+      "published_at": "2026-12-17T01:35:56Z",
+      "first_seen_at": "2026-12-17T20:33:42Z",
+      "views": 209799,
+      "observed_growth_per_hour": null,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
-      "suggested_search_phrase_unverified": "jojos always wins",
+      "suggested_search_phrase_unverified": "murga fry ka plan",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "Two Cute Kittens Cooking Together! 😂❤️🐱 | Funny Cat Moments #Shorts #cat #status",
+      "channel": "Cute kitty world ",
+      "channel_id": "UCQOKCMn8ybPCvotQVomTfgA",
+      "url": "https://www.youtube.com/watch?v=lpvsOS6F1is",
+      "published_at": "2026-12-17T04:50:34Z",
+      "first_seen_at": "2026-12-17T20:33:42Z",
+      "views": 136462,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [
+        "cook"
+      ],
+      "suggested_search_phrase_unverified": "two kittens cooking together",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
