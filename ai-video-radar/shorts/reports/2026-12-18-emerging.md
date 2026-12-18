@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-18 13:21
-- 数据库视频：1692；24小时内且有频道ID的非教程候选：243
-- 自动发现跨账号同名/同词线索：2
+- 最新成功快照（北京）：2026-12-18 23:00
+- 数据库视频：1755；24小时内且有频道ID的非教程候选：219
+- 自动发现跨账号同名/同词线索：3
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,7 +13,7 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. #tranding
+### 1. #wildlife
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：3；其中AI文字自述频道：2；视频：3
@@ -21,11 +21,11 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| ZENO XITERS | [The Fruit Chutney Al Video is the cutest new cartoon trend on #viral #tranding #comedyshorts](https://www.youtube.com/watch?v=w9VcTOgNQuY) | 2026-12-17 20:00 | 2026-12-17 23:04 | 177 | 13.3 | AI制作未验证 |
-| Ai-Adda | [#AIVideo #SnakeAnimation #FunnyVideo #3DCartoon #AIAnimation #FunnyShorts #ViralReels #Comedy #Trend](https://www.youtube.com/watch?v=64rrBFOmLG8) | 2026-12-18 08:40 | 2026-12-18 13:21 | 29 | 待多次采样 | 作者文字自述AI |
-| Cute & Funny World | [The Fruit Chutney AI Video is the cutest new cartoon trend on Instagram #viral #tranding #comedyshor](https://www.youtube.com/watch?v=LH1zdZnmf6Q) | 2026-12-17 18:43 | 2026-12-17 23:04 | 2 | 待多次采样 | 作者文字自述AI |
+| Sahil ff | [💗😘🌎🫂🫂#cat #pets #3danimation #wildlife #funny #animallife #viral #ajjubhaiinmymatch #garenafreefire](https://www.youtube.com/watch?v=C6G4F8sb8lk) | 2026-12-18 14:19 | 2026-12-18 23:00 | 2399 | 待多次采样 | AI制作未验证 |
+| Meow toons | [Ai generated video of cat🐱 #ai #cat #pet #wildlife #shortvideos](https://www.youtube.com/watch?v=06vULJvS6kk) | 2026-12-18 17:25 | 2026-12-18 23:00 | 1515 | 待多次采样 | 作者文字自述AI |
+| DAS BABU 1M | [Ai animation cat video #cat #pets #3danimation #wildlife #funny #animallife](https://www.youtube.com/watch?v=VDI6QJ5YIBI) | 2026-12-18 17:59 | 2026-12-18 23:00 | 1313 | 待多次采样 | 作者文字自述AI |
 
-### 2. #aitools
+### 2. #aianimatiom
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -33,14 +33,28 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Smart Work AI | [Turn 1 Prompt Into a Viral AI Video in Minutes! ⚡ #ai #aitools #shorts](https://www.youtube.com/watch?v=Jppj08R-EAo) | 2026-12-18 02:31 | 2026-12-18 13:21 | 1190 | 待多次采样 | 作者文字自述AI |
-| kanha ai | [network ki dikkat🤣🤣 #trending #viral #ai #aitools #aivideos #comedy aivideo #aivideo #innovation](https://www.youtube.com/watch?v=LgRdD42Bj_o) | 2026-12-17 22:10 | 2026-12-17 23:04 | 110 | 14.9 | 作者文字自述AI |
+| S9G BANTI 2M | [She Slapped Parrot 🦜😭💔 #ClayArt #AiAnimation #Emotional #VialShorts #Shorts](https://www.youtube.com/watch?v=5YhTTywmTWA) | 2026-12-18 10:02 | 2026-12-18 23:00 | 1107860 | 待多次采样 | 作者文字自述AI |
+| S9G FACT 1M | [She Destroyed Mom's Cooking Again 😳😱🔥 #Shorts #AIAnimation #ViralShorts #Shorts](https://www.youtube.com/watch?v=gtV3BrJPPoU) | 2026-12-18 10:07 | 2026-12-18 23:00 | 56519 | 待多次采样 | 作者文字自述AI |
+
+### 3. #christmas
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Pong&Yuan | [The vibe🐶🐹 #Shorts #AIanimation #PongAndYuan #hamster #chowchow #aianimals #aishorts #christmas](https://www.youtube.com/watch?v=xrggsNXEAUQ) | 2026-12-18 07:45 | 2026-12-18 23:00 | 7413 | 待多次采样 | 作者文字自述AI |
+| SaruShorts21 | [😭😂😭😂😭 #ai #aivideo #aishorts #shorts #shortvideo #short #trending #christmas #2026 #gift #trend](https://www.youtube.com/watch?v=kxErtSN628s) | 2026-12-18 02:28 | 2026-12-18 13:21 | 1115 | 0.4 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
+| 𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚 | [It’s A-na and Rora AI btw!😭🥀#babymonster#rora#edit#ai#aivideo#aishorts#fyp#viral#dance#kpop#fypシ](https://www.youtube.com/watch?v=rspvoM-0SeQ) | 10万级早期观察，不是爆款 | 2026-12-18 03:39 | 2026-12-18 13:21 | 155218 | 13,399.1 |
+| S9G BANTI 2M | [She Slapped Parrot 🦜😭💔 #ClayArt #AiAnimation #Emotional #VialShorts #Shorts](https://www.youtube.com/watch?v=5YhTTywmTWA) | 百万播放候选，仍需验证AI | 2026-12-18 10:02 | 2026-12-18 23:00 | 1107860 | 待二次采样 |
+| @shorts_ai1815 | [registaan me pyaas lagi🤠🤠 #aianimation #aifunnyvideo #comedy #cartoon #funnyreels #saapkicomedy](https://www.youtube.com/watch?v=EffOP-Oqzfk) | 10万级早期观察，不是爆款 | 2026-12-18 08:35 | 2026-12-18 23:00 | 475031 | 待二次采样 |
+| Should03 | [The man broke the hungry pigeon’s egg 🥲 #shorts #viralshorts #trending #aianimation](https://www.youtube.com/watch?v=HK8oKXBHShg) | 10万级早期观察，不是爆款 | 2026-12-18 08:30 | 2026-12-18 23:00 | 132401 | 待二次采样 |
 
 ## 人工核验清单
 
