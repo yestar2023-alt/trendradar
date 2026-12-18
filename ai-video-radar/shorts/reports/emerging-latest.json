@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T15:00:05.778673+00:00",
-  "source_snapshot_at": "2026-12-18T15:00:00Z",
-  "source_video_count": 1755,
-  "published_last_24h_with_channel": 219,
+  "generated_at": "2026-12-18T20:31:17.772047+00:00",
+  "source_snapshot_at": "2026-12-18T20:31:14Z",
+  "source_video_count": 1856,
+  "published_last_24h_with_channel": 230,
   "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
@@ -26,8 +26,8 @@
           "url": "https://www.youtube.com/watch?v=C6G4F8sb8lk",
           "published_at": "2026-12-18T06:19:40Z",
           "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 2399,
-          "observed_growth_per_hour": null,
+          "views": 3487,
+          "observed_growth_per_hour": 197.1,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
@@ -38,8 +38,8 @@
           "url": "https://www.youtube.com/watch?v=06vULJvS6kk",
           "published_at": "2026-12-18T09:25:14Z",
           "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 1515,
-          "observed_growth_per_hour": null,
+          "views": 2564,
+          "observed_growth_per_hour": 190.0,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -50,7 +50,57 @@
           "url": "https://www.youtube.com/watch?v=VDI6QJ5YIBI",
           "published_at": "2026-12-18T09:59:05Z",
           "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 1313,
+          "views": 1330,
+          "observed_growth_per_hour": 3.1,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#christmas",
+      "anchor_type": "tag",
+      "unique_channels": 3,
+      "ai_claimed_channels": 2,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
+          "channel": "The Johnson Brothers",
+          "channel_id": "UCJN8qUaNK6M6WG-Kz5SjI9A",
+          "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
+          "published_at": "2026-12-17T23:01:33Z",
+          "first_seen_at": "2026-12-18T20:31:14Z",
+          "views": 8767694,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "The vibe🐶🐹 #Shorts #AIanimation #PongAndYuan #hamster #chowchow #aianimals #aishorts #christmas",
+          "channel": "Pong&Yuan",
+          "channel_id": "UC0r-awudThYMldKQEp7kDiQ",
+          "url": "https://www.youtube.com/watch?v=xrggsNXEAUQ",
+          "published_at": "2026-12-17T23:45:34Z",
+          "first_seen_at": "2026-12-18T15:00:00Z",
+          "views": 13967,
+          "observed_growth_per_hour": 1187.2,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "The Fox's Snow Maze. #cute #magic #ai #christmas #cartoon #trending #kids #video #trend #aivideo",
+          "channel": "ZuvviMagic",
+          "channel_id": "UChqgKZUixxLCBJl4Jnt-2ww",
+          "url": "https://www.youtube.com/watch?v=I9CwF7Ugo5w",
+          "published_at": "2026-12-18T14:49:44Z",
+          "first_seen_at": "2026-12-18T20:31:14Z",
+          "views": 4,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -76,8 +126,8 @@
           "url": "https://www.youtube.com/watch?v=5YhTTywmTWA",
           "published_at": "2026-12-18T02:02:46Z",
           "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 1107860,
-          "observed_growth_per_hour": null,
+          "views": 1247886,
+          "observed_growth_per_hour": 25364.5,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -88,71 +138,17 @@
           "url": "https://www.youtube.com/watch?v=gtV3BrJPPoU",
           "published_at": "2026-12-18T02:07:34Z",
           "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 56519,
-          "observed_growth_per_hour": null,
+          "views": 66604,
+          "observed_growth_per_hour": 1826.8,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "cook"
           ]
         }
       ]
-    },
-    {
-      "anchor": "#christmas",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "The vibe🐶🐹 #Shorts #AIanimation #PongAndYuan #hamster #chowchow #aianimals #aishorts #christmas",
-          "channel": "Pong&Yuan",
-          "channel_id": "UC0r-awudThYMldKQEp7kDiQ",
-          "url": "https://www.youtube.com/watch?v=xrggsNXEAUQ",
-          "published_at": "2026-12-17T23:45:34Z",
-          "first_seen_at": "2026-12-18T15:00:00Z",
-          "views": 7413,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "😭😂😭😂😭 #ai #aivideo #aishorts #shorts #shortvideo #short #trending #christmas #2026 #gift #trend",
-          "channel": "SaruShorts21",
-          "channel_id": "UCVEtFzRAaBN5-U-_I0VjLdw",
-          "url": "https://www.youtube.com/watch?v=kxErtSN628s",
-          "published_at": "2026-12-17T18:28:03Z",
-          "first_seen_at": "2026-12-18T05:21:08Z",
-          "views": 1115,
-          "observed_growth_per_hour": 0.4,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
     }
   ],
   "high_velocity_single_creator_watchlist": [
-    {
-      "title": "It’s A-na and Rora AI btw!😭🥀#babymonster#rora#edit#ai#aivideo#aishorts#fyp#viral#dance#kpop#fypシ",
-      "channel": "𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚",
-      "channel_id": "UCs2hWA-hVmqRQX4zA7k_giA",
-      "url": "https://www.youtube.com/watch?v=rspvoM-0SeQ",
-      "published_at": "2026-12-17T19:39:44Z",
-      "first_seen_at": "2026-12-18T05:21:08Z",
-      "views": 155218,
-      "observed_growth_per_hour": 13399.1,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "#babymonster",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
     {
       "title": "She Slapped Parrot 🦜😭💔 #ClayArt #AiAnimation #Emotional #VialShorts #Shorts",
       "channel": "S9G BANTI 2M",
@@ -160,8 +156,8 @@
       "url": "https://www.youtube.com/watch?v=5YhTTywmTWA",
       "published_at": "2026-12-18T02:02:46Z",
       "first_seen_at": "2026-12-18T15:00:00Z",
-      "views": 1107860,
-      "observed_growth_per_hour": null,
+      "views": 1247886,
+      "observed_growth_per_hour": 25364.5,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "she slapped parrot",
@@ -176,8 +172,8 @@
       "url": "https://www.youtube.com/watch?v=EffOP-Oqzfk",
       "published_at": "2026-12-18T00:35:57Z",
       "first_seen_at": "2026-12-18T15:00:00Z",
-      "views": 475031,
-      "observed_growth_per_hour": null,
+      "views": 518914,
+      "observed_growth_per_hour": 7949.0,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "registaan me pyaas lagi",
@@ -192,8 +188,8 @@
       "url": "https://www.youtube.com/watch?v=HK8oKXBHShg",
       "published_at": "2026-12-18T00:30:39Z",
       "first_seen_at": "2026-12-18T15:00:00Z",
-      "views": 132401,
-      "observed_growth_per_hour": null,
+      "views": 138315,
+      "observed_growth_per_hour": 1071.3,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "broke hungry pigeon egg",
