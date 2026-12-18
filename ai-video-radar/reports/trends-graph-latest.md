@@ -1,15 +1,15 @@
 # Free Google Trends Related Queries graph
 
-Checked: 2026-12-17T03:33:48+00:00
+Checked: 2026-12-18T02:46:56+00:00
 
 - Mode: LIVE_HTTP
-- New seed names imported: 57
-- Provider calls attempted: 1
-- Successful requests: 0
+- New seed names imported: 27
+- Provider calls attempted: 3
+- Successful requests: 3
 - New related-query nodes: 0
-- Pending requests: 4847
-- Google throttled this run: True
-- Total graph nodes: 4932
+- Pending requests: 4871
+- Google throttled this run: False
+- Total graph nodes: 4959
 - Total parent-child edges: 750
 
 A Google Trends relative-interest value is NOT search volume.
