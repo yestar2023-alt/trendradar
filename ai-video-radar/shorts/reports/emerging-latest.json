@@ -1,12 +1,74 @@
 {
-  "generated_at": "2026-12-19T19:49:52.261706+00:00",
-  "source_snapshot_at": "2026-12-19T19:49:48Z",
-  "source_video_count": 2019,
-  "published_last_24h_with_channel": 228,
-  "shared_name_groups": 1,
+  "generated_at": "2026-12-19T23:00:23.434521+00:00",
+  "source_snapshot_at": "2026-12-19T23:00:19Z",
+  "source_video_count": 2132,
+  "published_last_24h_with_channel": 323,
+  "shared_name_groups": 4,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
+    {
+      "anchor": "#clayart",
+      "anchor_type": "tag",
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 5,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.2,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "She Was Just Taking a Bath… 😨🦖 #Shorts #ClayArt #AIAnimation",
+          "channel": "Ss Toys Update ",
+          "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
+          "url": "https://www.youtube.com/watch?v=_LZNS7jUayU",
+          "published_at": "2026-12-19T04:38:56Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 100450,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "A Giant Crocodile Stole Her Baby 😭💔🔥 #ClayArt #ClayShorts #AIAnimation #Viralshorts #Shorts",
+          "channel": "S9G BANTI 2M",
+          "channel_id": "UC04MqdwphOtCScVJX7drrfw",
+          "url": "https://www.youtube.com/watch?v=cS28yuMrlH8",
+          "published_at": "2026-12-19T12:30:29Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 52155,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Hen Slapped Him 😂😭😱 #ClayArt #ClayShorts #FunnyShorts #AIAnimation #ViralSjorts #Shorts",
+          "channel": "S9G BANTI 2M",
+          "channel_id": "UC04MqdwphOtCScVJX7drrfw",
+          "url": "https://www.youtube.com/watch?v=QffTnL32WOE",
+          "published_at": "2026-12-19T03:04:18Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 44883,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "A Giant Crab Stole Her Son 😱😭🔥 #Shorts #ClayArt #AIAnimation #Viral #Shorts",
+          "channel": "S9G FACT 1M",
+          "channel_id": "UCMFHPp6zQJMYI6KhDqiPnlw",
+          "url": "https://www.youtube.com/watch?v=DpqKaxNbr74",
+          "published_at": "2026-12-19T03:11:39Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 41605,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
     {
       "anchor": "invisible bike",
       "anchor_type": "phrase",
@@ -44,21 +106,149 @@
           "actions": []
         }
       ]
+    },
+    {
+      "anchor": "#aimusic",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "hey friend this is cake or real ball #ai #aishorts #aianimation #aimusic #aitrendingshorts #aiart",
+          "channel": "AI_WARRIOR ",
+          "channel_id": "UCoyc315DA5AklcsQD4JXWHA",
+          "url": "https://www.youtube.com/watch?v=rh1DbQ4MZhk",
+          "published_at": "2026-12-19T00:57:22Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 28704,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Untitled #ai #aivideo #aishorts #aimusic",
+          "channel": "Pintu Mewada",
+          "channel_id": "UCnkoZlz3RdmBvrUjEbay4pA",
+          "url": "https://www.youtube.com/watch?v=Q1FEURf2FCY",
+          "published_at": "2026-12-19T01:30:45Z",
+          "first_seen_at": "2026-12-19T19:49:48Z",
+          "views": 2509,
+          "observed_growth_per_hour": 2.5,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#desicomedy",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "😂😂 #1million #aianimation #aivideo",
+          "channel": "Antima_Ai63",
+          "channel_id": "UCSjyUaSqcNSgbi8Z4aNXOvg",
+          "url": "https://www.youtube.com/watch?v=aphgpLrTHPo",
+          "published_at": "2026-12-19T00:17:55Z",
+          "first_seen_at": "2026-12-19T23:00:19Z",
+          "views": 26458,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Saiya Le Aile Doliya Part 2! 😂💃 AI Dance #bhojpuri #shorts #desicomedy",
+          "channel": "Pk Comedy junction ",
+          "channel_id": "UCro0frkOiYoiiwJ1X2Kmm5w",
+          "url": "https://www.youtube.com/watch?v=luQKw9Kbq5U",
+          "published_at": "2026-12-19T01:00:10Z",
+          "first_seen_at": "2026-12-19T19:49:48Z",
+          "views": 1221,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "dance"
+          ]
+        }
+      ]
     }
   ],
   "high_velocity_single_creator_watchlist": [
     {
-      "title": "Jiwoo and Asa AI btw!😭🥀#babymonster#asa#jiwoo#edit#ai#aishorts#aivideo#shorts#viral#kpop#fyp#fypシ",
-      "channel": "𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚",
-      "channel_id": "UCs2hWA-hVmqRQX4zA7k_giA",
-      "url": "https://www.youtube.com/watch?v=79ZR5h5aToA",
-      "published_at": "2026-12-18T21:45:08Z",
-      "first_seen_at": "2026-12-19T19:49:48Z",
-      "views": 254537,
+      "title": "saitama vs mash part 2 #onepunchman #mashle #ai #anime #animation",
+      "channel": "أندرويد جيمز",
+      "channel_id": "UCiCBUi8EUFTA-5s0395_CQw",
+      "url": "https://www.youtube.com/watch?v=GFWpOmS1168",
+      "published_at": "2026-12-18T23:30:16Z",
+      "first_seen_at": "2026-12-19T23:00:19Z",
+      "views": 351587,
       "observed_growth_per_hour": null,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
-      "suggested_search_phrase_unverified": "jiwoo asa btw",
+      "suggested_search_phrase_unverified": "saitama mash",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "Comment ‘Class’ to see how i make the video. #ai #aianimation #aishorts",
+      "channel": "courseais",
+      "channel_id": "UCDF7EB0YGSFP36ACHHvjtcQ",
+      "url": "https://www.youtube.com/watch?v=66TGu1zyUn0",
+      "published_at": "2026-12-18T23:47:01Z",
+      "first_seen_at": "2026-12-19T23:00:19Z",
+      "views": 169114,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "comment class see make",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "cat is eating pizza #3danimation #cartooncomedy #ai #cat #catandmouse #funny",
+      "channel": "House of laughter 09",
+      "channel_id": "UCAsrxK_yh36KdKE8AsrrhKA",
+      "url": "https://www.youtube.com/watch?v=gEJnL4JSZbg",
+      "published_at": "2026-12-19T01:01:26Z",
+      "first_seen_at": "2026-12-19T23:00:19Z",
+      "views": 112451,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [
+        "eat"
+      ],
+      "suggested_search_phrase_unverified": "eating pizza",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "She Was Just Taking a Bath… 😨🦖 #Shorts #ClayArt #AIAnimation",
+      "channel": "Ss Toys Update ",
+      "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
+      "url": "https://www.youtube.com/watch?v=_LZNS7jUayU",
+      "published_at": "2026-12-19T04:38:56Z",
+      "first_seen_at": "2026-12-19T23:00:19Z",
+      "views": 100450,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "she just taking bath",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
