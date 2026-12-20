@@ -1,7 +1,7 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-20 22:32
-- 数据库视频：2255；24小时内且有频道ID的非教程候选：205
+- 最新成功快照（北京）：2026-12-21 04:04
+- 数据库视频：2378；24小时内且有频道ID的非教程候选：208
 - 自动发现跨账号同名/同词线索：0
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
@@ -18,8 +18,9 @@
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| 𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚 | [Ian and Chiquita AI btw!😭🥀#babymonster#ian#chiquita#viral#edit#ai#aivideo#aishorts#fyp#fypシ#tiktok](https://www.youtube.com/watch?v=JIRA63Npzxg) | 10万级早期观察，不是爆款 | 2026-12-20 07:14 | 2026-12-20 12:58 | 373887 | 37,772.7 |
-| Ss Suraj Sunita | [The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=adMXu58J2pk) | 10万级早期观察，不是爆款 | 2026-12-20 13:49 | 2026-12-20 22:32 | 148019 | 待二次采样 |
+| Ss Suraj Sunita | [The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=adMXu58J2pk) | 10万级早期观察，不是爆款 | 2026-12-20 13:49 | 2026-12-20 22:32 | 559720 | 74,403.8 |
+| 𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚 | [Ian and Chiquita AI btw!😭🥀#babymonster#ian#chiquita#viral#edit#ai#aivideo#aishorts#fyp#fypシ#tiktok](https://www.youtube.com/watch?v=JIRA63Npzxg) | 10万级早期观察，不是爆款 | 2026-12-20 07:14 | 2026-12-20 12:58 | 557183 | 33,125.8 |
+| StoryMania | [🐴 एक छोटी सी कहानी, लेकिन सीख बहुत बड़ी!#aivideo #aianimation #shortvideo](https://www.youtube.com/watch?v=6ES3ZBZioK4) | 10万级早期观察，不是爆款 | 2026-12-20 10:32 | 2026-12-20 22:32 | 128645 | 21,314.6 |
 
 ## 人工核验清单
 
