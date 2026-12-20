@@ -1,7 +1,7 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-20 07:00
-- 数据库视频：2132；24小时内且有频道ID的非教程候选：323
+- 最新成功快照（北京）：2026-12-20 12:58
+- 数据库视频：2231；24小时内且有频道ID的非教程候选：276
 - 自动发现跨账号同名/同词线索：4
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
@@ -13,20 +13,7 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. #clayart
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：3；其中AI文字自述频道：3；视频：5
-- 相同动作词：无；主文案复用比例：20%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Ss Toys Update  | [She Was Just Taking a Bath… 😨🦖 #Shorts #ClayArt #AIAnimation](https://www.youtube.com/watch?v=_LZNS7jUayU) | 2026-12-19 12:38 | 2026-12-20 07:00 | 100450 | 待多次采样 | 作者文字自述AI |
-| S9G BANTI 2M | [A Giant Crocodile Stole Her Baby 😭💔🔥 #ClayArt #ClayShorts #AIAnimation #Viralshorts #Shorts](https://www.youtube.com/watch?v=cS28yuMrlH8) | 2026-12-19 20:30 | 2026-12-20 07:00 | 52155 | 待多次采样 | 作者文字自述AI |
-| S9G BANTI 2M | [Hen Slapped Him 😂😭😱 #ClayArt #ClayShorts #FunnyShorts #AIAnimation #ViralSjorts #Shorts](https://www.youtube.com/watch?v=QffTnL32WOE) | 2026-12-19 11:04 | 2026-12-20 07:00 | 44883 | 待多次采样 | 作者文字自述AI |
-| S9G FACT 1M | [A Giant Crab Stole Her Son 😱😭🔥 #Shorts #ClayArt #AIAnimation #Viral #Shorts](https://www.youtube.com/watch?v=DpqKaxNbr74) | 2026-12-19 11:11 | 2026-12-20 07:00 | 41605 | 待多次采样 | 作者文字自述AI |
-
-### 2. invisible bike
+### 1. sheru bhai
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -34,10 +21,10 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Manoj Editing Creation | [Instagram New Viral Invisible Riding Trend: Invisible Bike Al Video Prompt with Google Flow (Free)](https://www.youtube.com/watch?v=h7KjsMIMtVY) | 2026-12-19 12:31 | 2026-12-19 22:09 | 324 | 13.9 | 作者文字自述AI |
-| Prince pro tips | [Viral Invisible Bike Ride AI Video 🔥😱 / Bike Gayab Ho Gayi 😂 / Google Flow AI](https://www.youtube.com/watch?v=oUISW5AfqVU) | 2026-12-19 11:30 | 2026-12-19 22:09 | 80 | 0.7 | 作者文字自述AI |
+| SHIRO BHAI | [SHERU BHAI 🦁 New follower ki THAR ROCK #sherubhaiai#teluguai#aianimation#telugushorts #cartoonvideo](https://www.youtube.com/watch?v=naN2P01NEho) | 2026-12-19 18:54 | 2026-12-20 07:00 | 13983 | 57.5 | 作者文字自述AI |
+| ai ka badshah  | [sheru bhai ka Trend khatm 🥺   #sheru #bhai #ai #video #and #freefire #viral #trending #shorts](https://www.youtube.com/watch?v=yPSrtwc2zoc) | 2026-12-20 11:24 | 2026-12-20 12:58 | 211 | 待多次采样 | 作者文字自述AI |
 
-### 3. #aimusic
+### 2. #aivedio
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -45,28 +32,36 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| AI_WARRIOR  | [hey friend this is cake or real ball #ai #aishorts #aianimation #aimusic #aitrendingshorts #aiart](https://www.youtube.com/watch?v=rh1DbQ4MZhk) | 2026-12-19 08:57 | 2026-12-20 07:00 | 28704 | 待多次采样 | 作者文字自述AI |
-| Pintu Mewada | [Untitled #ai #aivideo #aishorts #aimusic](https://www.youtube.com/watch?v=Q1FEURf2FCY) | 2026-12-19 09:30 | 2026-12-20 03:49 | 2509 | 2.5 | 作者文字自述AI |
+| TD AI shorts | [🎂 Birthday Party Surprise In An Indian Village #aianimation #ai #aivideo #aivedio #comeback #bass](https://www.youtube.com/watch?v=vUr3G6hyccw) | 2026-12-19 16:18 | 2026-12-20 03:49 | 31287 | 710.9 | 作者文字自述AI |
+| Soniya Official | [#birds #trend #trending #aivideo #viral #shortsvideo 20 December 2026](https://www.youtube.com/watch?v=5EVwmvC9U_Q) | 2026-12-20 10:08 | 2026-12-20 12:58 | 609 | 待多次采样 | 作者文字自述AI |
 
-### 4. #desicomedy
+### 3. #islamicvideo
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Antima_Ai63 | [😂😂 #1million #aianimation #aivideo](https://www.youtube.com/watch?v=aphgpLrTHPo) | 2026-12-19 08:17 | 2026-12-20 07:00 | 26458 | 待多次采样 | 作者文字自述AI |
-| Pk Comedy junction  | [Saiya Le Aile Doliya Part 2! 😂💃 AI Dance #bhojpuri #shorts #desicomedy](https://www.youtube.com/watch?v=luQKw9Kbq5U) | 2026-12-19 09:00 | 2026-12-20 03:49 | 1221 | 待多次采样 | 作者文字自述AI |
+| ai_islamic_video | [Allah Ke Upar Bharosa Rakhna #trending #trendingshorts #trend #islamicvideo #aivideo #ai](https://www.youtube.com/watch?v=jRsDAol5yUk) | 2026-12-19 17:48 | 2026-12-19 22:09 | 5 | 待多次采样 | 作者文字自述AI |
+| 𝓓🅰️𝔫𝐢𝓼Ĥ | [Islamic Ai creation Short video #viralvideo #trending #aivideo #youtubeshorts #islamicvideo #trend](https://www.youtube.com/watch?v=8q9eBdhO3E4) | 2026-12-20 12:32 | 2026-12-20 12:58 | 0 | 待多次采样 | 作者文字自述AI |
+
+### 4. #clayart
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| S9G BANTI 2M | [A Giant Crocodile Stole Her Baby 😭💔🔥 #ClayArt #ClayShorts #AIAnimation #Viralshorts #Shorts](https://www.youtube.com/watch?v=cS28yuMrlH8) | 2026-12-19 20:30 | 2026-12-20 07:00 | 53746 | 266.8 | 作者文字自述AI |
+| Ss Toys Update  | [Wild Boar Attack 😱 / Shocking Village Story! 🐗 #Shorts #ViralShorts #AIAnimation #Trending #ClayArt](https://www.youtube.com/watch?v=YDDtYyrnGfQ) | 2026-12-19 15:13 | 2026-12-20 07:00 | 21591 | 100.3 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| أندرويد جيمز | [saitama vs mash part 2 #onepunchman #mashle #ai #anime #animation](https://www.youtube.com/watch?v=GFWpOmS1168) | 10万级早期观察，不是爆款 | 2026-12-19 07:30 | 2026-12-20 07:00 | 351587 | 待二次采样 |
-| courseais | [Comment ‘Class’ to see how i make the video. #ai #aianimation #aishorts](https://www.youtube.com/watch?v=66TGu1zyUn0) | 10万级早期观察，不是爆款 | 2026-12-19 07:47 | 2026-12-20 07:00 | 169114 | 待二次采样 |
-| House of laughter 09 | [cat is eating pizza #3danimation #cartooncomedy #ai #cat #catandmouse #funny](https://www.youtube.com/watch?v=gEJnL4JSZbg) | 10万级早期观察，不是爆款 | 2026-12-19 09:01 | 2026-12-20 07:00 | 112451 | 待二次采样 |
-| Ss Toys Update  | [She Was Just Taking a Bath… 😨🦖 #Shorts #ClayArt #AIAnimation](https://www.youtube.com/watch?v=_LZNS7jUayU) | 10万级早期观察，不是爆款 | 2026-12-19 12:38 | 2026-12-20 07:00 | 100450 | 待二次采样 |
+| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
 
 ## 人工核验清单
 
