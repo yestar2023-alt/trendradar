@@ -1,164 +1,44 @@
 {
-  "generated_at": "2026-12-20T04:58:07.377166+00:00",
-  "source_snapshot_at": "2026-12-20T04:58:04Z",
-  "source_video_count": 2231,
-  "published_last_24h_with_channel": 276,
-  "shared_name_groups": 4,
+  "generated_at": "2026-12-20T14:32:21.331001+00:00",
+  "source_snapshot_at": "2026-12-20T14:32:17Z",
+  "source_video_count": 2255,
+  "published_last_24h_with_channel": 205,
+  "shared_name_groups": 0,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [
+  "cross_creator_groups": [],
+  "high_velocity_single_creator_watchlist": [
     {
-      "anchor": "sheru bhai",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "SHERU BHAI 🦁 New follower ki THAR ROCK #sherubhaiai#teluguai#aianimation#telugushorts #cartoonvideo",
-          "channel": "SHIRO BHAI",
-          "channel_id": "UCr2RU9TD2Xz4BlY_PBHd7fQ",
-          "url": "https://www.youtube.com/watch?v=naN2P01NEho",
-          "published_at": "2026-12-19T10:54:01Z",
-          "first_seen_at": "2026-12-19T23:00:19Z",
-          "views": 13983,
-          "observed_growth_per_hour": 57.5,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "sheru bhai ka Trend khatm 🥺   #sheru #bhai #ai #video #and #freefire #viral #trending #shorts",
-          "channel": "ai ka badshah ",
-          "channel_id": "UCdTCQrjMHWIhjNIaPF6B2Hg",
-          "url": "https://www.youtube.com/watch?v=yPSrtwc2zoc",
-          "published_at": "2026-12-20T03:24:59Z",
-          "first_seen_at": "2026-12-20T04:58:04Z",
-          "views": 211,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
+      "title": "Ian and Chiquita AI btw!😭🥀#babymonster#ian#chiquita#viral#edit#ai#aivideo#aishorts#fyp#fypシ#tiktok",
+      "channel": "𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚",
+      "channel_id": "UCs2hWA-hVmqRQX4zA7k_giA",
+      "url": "https://www.youtube.com/watch?v=JIRA63Npzxg",
+      "published_at": "2026-12-19T23:14:11Z",
+      "first_seen_at": "2026-12-20T04:58:04Z",
+      "views": 373887,
+      "observed_growth_per_hour": 37772.7,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "ian chiquita btw",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
     },
     {
-      "anchor": "#aivedio",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "🎂 Birthday Party Surprise In An Indian Village #aianimation #ai #aivideo #aivedio #comeback #bass",
-          "channel": "TD AI shorts",
-          "channel_id": "UCFLnB7XnOdxP9kjm1Odi0vw",
-          "url": "https://www.youtube.com/watch?v=vUr3G6hyccw",
-          "published_at": "2026-12-19T08:18:15Z",
-          "first_seen_at": "2026-12-19T19:49:48Z",
-          "views": 31287,
-          "observed_growth_per_hour": 710.9,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "#birds #trend #trending #aivideo #viral #shortsvideo 20 December 2026",
-          "channel": "Soniya Official",
-          "channel_id": "UC4WkPaWg2g6h7X1ouf6c42Q",
-          "url": "https://www.youtube.com/watch?v=5EVwmvC9U_Q",
-          "published_at": "2026-12-20T02:08:33Z",
-          "first_seen_at": "2026-12-20T04:58:04Z",
-          "views": 609,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#islamicvideo",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Allah Ke Upar Bharosa Rakhna #trending #trendingshorts #trend #islamicvideo #aivideo #ai",
-          "channel": "ai_islamic_video",
-          "channel_id": "UCaWcNDPH9rzQDoYgn0xiTcw",
-          "url": "https://www.youtube.com/watch?v=jRsDAol5yUk",
-          "published_at": "2026-12-19T09:48:24Z",
-          "first_seen_at": "2026-12-19T14:09:38Z",
-          "views": 5,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Islamic Ai creation Short video #viralvideo #trending #aivideo #youtubeshorts #islamicvideo #trend",
-          "channel": "𝓓🅰️𝔫𝐢𝓼Ĥ",
-          "channel_id": "UCiZwRwz62efqGj78cNyrhhA",
-          "url": "https://www.youtube.com/watch?v=8q9eBdhO3E4",
-          "published_at": "2026-12-20T04:32:55Z",
-          "first_seen_at": "2026-12-20T04:58:04Z",
-          "views": 0,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#clayart",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "A Giant Crocodile Stole Her Baby 😭💔🔥 #ClayArt #ClayShorts #AIAnimation #Viralshorts #Shorts",
-          "channel": "S9G BANTI 2M",
-          "channel_id": "UC04MqdwphOtCScVJX7drrfw",
-          "url": "https://www.youtube.com/watch?v=cS28yuMrlH8",
-          "published_at": "2026-12-19T12:30:29Z",
-          "first_seen_at": "2026-12-19T23:00:19Z",
-          "views": 53746,
-          "observed_growth_per_hour": 266.8,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Wild Boar Attack 😱 | Shocking Village Story! 🐗 #Shorts #ViralShorts #AIAnimation #Trending #ClayArt",
-          "channel": "Ss Toys Update ",
-          "channel_id": "UCFZt9K5bc9vxjNzrGDsZs7g",
-          "url": "https://www.youtube.com/watch?v=YDDtYyrnGfQ",
-          "published_at": "2026-12-19T07:13:11Z",
-          "first_seen_at": "2026-12-19T23:00:19Z",
-          "views": 21591,
-          "observed_growth_per_hour": 100.3,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
+      "title": "The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending",
+      "channel": "Ss Suraj Sunita",
+      "channel_id": "UCt05xc8AqSoKDf71VleFDlw",
+      "url": "https://www.youtube.com/watch?v=adMXu58J2pk",
+      "published_at": "2026-12-20T05:49:17Z",
+      "first_seen_at": "2026-12-20T14:32:17Z",
+      "views": 148019,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "giant roti took away",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
     }
-  ],
-  "high_velocity_single_creator_watchlist": []
+  ]
 }
