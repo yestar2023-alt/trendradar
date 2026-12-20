@@ -1,12 +1,51 @@
 {
-  "generated_at": "2026-12-20T20:04:21.310076+00:00",
-  "source_snapshot_at": "2026-12-20T20:04:17Z",
-  "source_video_count": 2378,
-  "published_last_24h_with_channel": 208,
-  "shared_name_groups": 0,
+  "generated_at": "2026-12-20T23:33:47.466303+00:00",
+  "source_snapshot_at": "2026-12-20T23:33:44Z",
+  "source_video_count": 2435,
+  "published_last_24h_with_channel": 225,
+  "shared_name_groups": 1,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [],
+  "cross_creator_groups": [
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "sheru bhai ka Trend khatm 🥺   #sheru #bhai #ai #video #and #freefire #viral #trending #shorts",
+          "channel": "ai ka badshah ",
+          "channel_id": "UCdTCQrjMHWIhjNIaPF6B2Hg",
+          "url": "https://www.youtube.com/watch?v=yPSrtwc2zoc",
+          "published_at": "2026-12-20T03:24:59Z",
+          "first_seen_at": "2026-12-20T04:58:04Z",
+          "views": 211,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru Bhai jesi viral AI video kese bnae#short",
+          "channel": "Shahmeer bhai",
+          "channel_id": "UCJQcncYHxWGSfRhNXi6DU-Q",
+          "url": "https://www.youtube.com/watch?v=48ZGltVQik0",
+          "published_at": "2026-12-20T10:23:18Z",
+          "first_seen_at": "2026-12-20T23:33:44Z",
+          "views": 51,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    }
+  ],
   "high_velocity_single_creator_watchlist": [
     {
       "title": "The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending",
@@ -15,27 +54,11 @@
       "url": "https://www.youtube.com/watch?v=adMXu58J2pk",
       "published_at": "2026-12-20T05:49:17Z",
       "first_seen_at": "2026-12-20T14:32:17Z",
-      "views": 559720,
-      "observed_growth_per_hour": 74403.8,
+      "views": 573941,
+      "observed_growth_per_hour": 4073.8,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "giant roti took away",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Ian and Chiquita AI btw!😭🥀#babymonster#ian#chiquita#viral#edit#ai#aivideo#aishorts#fyp#fypシ#tiktok",
-      "channel": "𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚",
-      "channel_id": "UCs2hWA-hVmqRQX4zA7k_giA",
-      "url": "https://www.youtube.com/watch?v=JIRA63Npzxg",
-      "published_at": "2026-12-19T23:14:11Z",
-      "first_seen_at": "2026-12-20T04:58:04Z",
-      "views": 557183,
-      "observed_growth_per_hour": 33125.8,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "ian chiquita btw",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
@@ -47,8 +70,8 @@
       "url": "https://www.youtube.com/watch?v=6ES3ZBZioK4",
       "published_at": "2026-12-20T02:32:51Z",
       "first_seen_at": "2026-12-20T14:32:17Z",
-      "views": 128645,
-      "observed_growth_per_hour": 21314.6,
+      "views": 128764,
+      "observed_growth_per_hour": 34.1,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "#storymania",

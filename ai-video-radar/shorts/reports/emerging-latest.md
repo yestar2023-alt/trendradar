@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-21 04:04
-- 数据库视频：2378；24小时内且有频道ID的非教程候选：208
-- 自动发现跨账号同名/同词线索：0
+- 最新成功快照（北京）：2026-12-21 07:33
+- 数据库视频：2435；24小时内且有频道ID的非教程候选：225
+- 自动发现跨账号同名/同词线索：1
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,14 +13,23 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-本轮没有足够具体且由两个独立作者共同使用的名字或标签。
+### 1. sheru bhai
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| ai ka badshah  | [sheru bhai ka Trend khatm 🥺   #sheru #bhai #ai #video #and #freefire #viral #trending #shorts](https://www.youtube.com/watch?v=yPSrtwc2zoc) | 2026-12-20 11:24 | 2026-12-20 12:58 | 211 | 待多次采样 | 作者文字自述AI |
+| Shahmeer bhai | [Sheru Bhai jesi viral AI video kese bnae#short](https://www.youtube.com/watch?v=48ZGltVQik0) | 2026-12-20 18:23 | 2026-12-21 07:33 | 51 | 待多次采样 | 作者文字自述AI |
+
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Ss Suraj Sunita | [The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=adMXu58J2pk) | 10万级早期观察，不是爆款 | 2026-12-20 13:49 | 2026-12-20 22:32 | 559720 | 74,403.8 |
-| 𝐌𝐨𝐧𝐬𝐭𝐢𝐞𝐳 𝐄𝐫𝐚 | [Ian and Chiquita AI btw!😭🥀#babymonster#ian#chiquita#viral#edit#ai#aivideo#aishorts#fyp#fypシ#tiktok](https://www.youtube.com/watch?v=JIRA63Npzxg) | 10万级早期观察，不是爆款 | 2026-12-20 07:14 | 2026-12-20 12:58 | 557183 | 33,125.8 |
-| StoryMania | [🐴 एक छोटी सी कहानी, लेकिन सीख बहुत बड़ी!#aivideo #aianimation #shortvideo](https://www.youtube.com/watch?v=6ES3ZBZioK4) | 10万级早期观察，不是爆款 | 2026-12-20 10:32 | 2026-12-20 22:32 | 128645 | 21,314.6 |
+| Ss Suraj Sunita | [The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=adMXu58J2pk) | 10万级早期观察，不是爆款 | 2026-12-20 13:49 | 2026-12-20 22:32 | 573941 | 4,073.8 |
+| StoryMania | [🐴 एक छोटी सी कहानी, लेकिन सीख बहुत बड़ी!#aivideo #aianimation #shortvideo](https://www.youtube.com/watch?v=6ES3ZBZioK4) | 10万级早期观察，不是爆款 | 2026-12-20 10:32 | 2026-12-20 22:32 | 128764 | 34.1 |
 
 ## 人工核验清单
 
