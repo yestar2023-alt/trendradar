@@ -1,9 +1,9 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-21 13:39
-- 数据库视频：2523；24小时内且有频道ID的非教程候选：250
-- 自动发现跨账号同名/同词线索：5
-- 其中“同名+共同动作词+至少2个AI自述账号”：0
+- 最新成功快照（北京）：2026-12-22 01:54
+- 数据库视频：2542；24小时内且有频道ID的非教程候选：175
+- 自动发现跨账号同名/同词线索：3
+- 其中“同名+共同动作词+至少2个AI自述账号”：1
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
 > **证据边界：** 自动挖掘的是“共同标题片段/标签”，不是视频画面或视觉内容的相似度。
@@ -13,45 +13,31 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. sheru bhai
+### 1. radha krishna
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：3；视频：4
-- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Scalpo | [Can My Brother Find Sheru Bhai in GTA 5 to Win a Real Snake Truck 😱](https://www.youtube.com/watch?v=2A9VniLm0Co) | 2026-12-20 14:30 | 2026-12-21 13:39 | 3161378 | 待多次采样 | AI制作未验证 |
-| a_cupofmakeup | [Sheru Bhai Ki GF Itni Cute? 😍😂 / AI Animation #shorts #makeup #transformation #sherubhaiai](https://www.youtube.com/watch?v=AH3koPAVkwU) | 2026-12-20 18:27 | 2026-12-21 13:39 | 11205 | 待多次采样 | 作者文字自述AI |
-| The_ Tushaar | [Sheru Bhai Ne 40 Arab Kharban Tarban Mein Dubai Kharid Liya 😂🦁 #shorts #familydrama #sherubhaiai](https://www.youtube.com/watch?v=lyEbLgQMueQ) | 2026-12-20 15:07 | 2026-12-21 13:39 | 10264 | 待多次采样 | 作者文字自述AI |
-| Shahmeer bhai | [Sheru Bhai jesi viral AI video kese bnae#short](https://www.youtube.com/watch?v=48ZGltVQik0) | 2026-12-20 18:23 | 2026-12-21 07:33 | 51 | 待多次采样 | 作者文字自述AI |
-
-### 2. #sherubhaiai
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：3；其中AI文字自述频道：3；视频：3
-- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+- 初判：同名且有共同动作描述——优先人工比对镜头；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：dance；主文案复用比例：50%；人工复核优先级分：87.3/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Mimo_ai_4u | [A Hidden Bond😯🐰/ Part 1 #sherubhaiai #ai #viral #shorts #shortsfeed #sheru #trending](https://www.youtube.com/watch?v=A1nGwX1W7uI) | 2026-12-20 20:27 | 2026-12-21 13:39 | 608204 | 待多次采样 | 作者文字自述AI |
-| a_cupofmakeup | [Sheru Bhai Ki GF Itni Cute? 😍😂 / AI Animation #shorts #makeup #transformation #sherubhaiai](https://www.youtube.com/watch?v=AH3koPAVkwU) | 2026-12-20 18:27 | 2026-12-21 13:39 | 11205 | 待多次采样 | 作者文字自述AI |
-| The_ Tushaar | [Sheru Bhai Ne 40 Arab Kharban Tarban Mein Dubai Kharid Liya 😂🦁 #shorts #familydrama #sherubhaiai](https://www.youtube.com/watch?v=lyEbLgQMueQ) | 2026-12-20 15:07 | 2026-12-21 13:39 | 10264 | 待多次采样 | 作者文字自述AI |
+| 𝑫𝒆𝒂𝒓 𝑴𝒐𝒎𝒆𝒏𝒕𝒔 | [Radha Krishna Aeroplane Dance Trend ✈️🔥 / Viral AI Dance #shorts](https://www.youtube.com/watch?v=oKp2fK4bSTw) | 2026-12-21 12:04 | 2026-12-22 01:54 | 6799 | 待多次采样 | 作者文字自述AI |
+| Cartoon_wala_ Vedio | [🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha](https://www.youtube.com/watch?v=QzgoyNd9koQ) | 2026-12-21 05:36 | 2026-12-22 01:54 | 1209 | 待多次采样 | 作者文字自述AI |
 
-### 3. #tranding
+### 2. #cinematic
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：2；视频：4
-- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：2；其中AI文字自述频道：2；视频：4
+- 相同动作词：无；主文案复用比例：75%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| 𝗔𝗜𝗫𝗢𝗥𝗔 𝗔𝗜 | [Papa Became a Money King 😂💸 / Red Bull & Unlimited Money 🔥 / #Ghibli #shorts](https://www.youtube.com/watch?v=pD2dcF4GcLA) | 2026-12-20 16:30 | 2026-12-21 13:39 | 125750 | 待多次采样 | AI制作未验证 |
-| AI Garla video stories 156 | [#AI #Garla #stories #video #full #tranding #video ❤️ viral #new ❤️](https://www.youtube.com/watch?v=o9WRtPhA1Bk) | 2026-12-20 20:31 | 2026-12-21 04:04 | 5015 | 602.0 | AI制作未验证 |
-| Aaryarockstar27 | [हंडा निकालने का प्लान,🤣🤣 comady 🤣 Ai animation cat video #cat #pets #3danimation #wildlife #funny](https://www.youtube.com/watch?v=p7EWjzQSjGQ) | 2026-12-20 15:04 | 2026-12-21 13:39 | 1325 | 待多次采样 | 作者文字自述AI |
-| Ai Cartoon | [The Fruit Chutney AI Video is the cutest new cartoon trend on Instagram #tranding #comedyshorts](https://www.youtube.com/watch?v=CoxDl9s06Sk) | 2026-12-20 21:52 | 2026-12-21 04:04 | 1 | 待多次采样 | 作者文字自述AI |
+| Hansu Meshram | [#aivideo #cinematic  #viralvideo #trend #cartoon #lifeisbutadream #funny #ekmotahathighumechala](https://www.youtube.com/watch?v=o3gCGvFw3Fw) | 2026-12-21 02:30 | 2026-12-21 07:33 | 24 | 0.2 | 作者文字自述AI |
+| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=0NRYt2C2Oik) | 2026-12-21 04:46 | 2026-12-22 01:54 | 1 | 待多次采样 | 作者文字自述AI |
+| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=9K13FvlFQAc) | 2026-12-21 04:32 | 2026-12-22 01:54 | 0 | 待多次采样 | 作者文字自述AI |
+| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=Sg0T7L3R7kY) | 2026-12-21 04:39 | 2026-12-22 01:54 | 0 | 待多次采样 | 作者文字自述AI |
 
-### 4. #sherubhai
+### 3. #radhakrishna
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -59,30 +45,15 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| bozcode | [BOXER SHERU Part 3 🔥 ഷേരുഭായിയുടെ യഥാർത്ഥ ശക്തി! 🦁🥊 / Malayalam AI Animation](https://www.youtube.com/watch?v=4oWaoxTOYJQ) | 2026-12-20 20:44 | 2026-12-21 13:39 | 9330 | 待多次采样 | 作者文字自述AI |
-| Amit. Bainsla  | [🐕 Meet Sheru: The New Face of AI Animation #short video #viral feed #sherubhai #diy](https://www.youtube.com/watch?v=sHAwz2c4Ubo) | 2026-12-20 19:39 | 2026-12-21 04:04 | 920 | 待多次采样 | 作者文字自述AI |
-
-### 5. #lifeisbutadream
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Sachin Patel | [💍 The Iconic Wedding Ring Find Competition #lifeisbutadream #song #artifacts #aivideo #aianimation#d](https://www.youtube.com/watch?v=NcbP0e8AEak) | 2026-12-20 15:42 | 2026-12-21 13:39 | 9816 | 待多次采样 | 作者文字自述AI |
-| Hansu Meshram | [#aivideo #cinematic  #viralvideo #trend #cartoon #lifeisbutadream #funny #ekmotahathighumechala](https://www.youtube.com/watch?v=o3gCGvFw3Fw) | 2026-12-21 02:30 | 2026-12-21 07:33 | 21 | 待多次采样 | 作者文字自述AI |
+| Bharti Panchal  | [#radhakrishna #love #AI Dance Video #viralshorts](https://www.youtube.com/watch?v=x64bBfjVok4) | 2026-12-21 05:41 | 2026-12-22 01:54 | 2501 | 待多次采样 | 作者文字自述AI |
+| Cartoon_wala_ Vedio | [🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha](https://www.youtube.com/watch?v=QzgoyNd9koQ) | 2026-12-21 05:36 | 2026-12-22 01:54 | 1209 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Ss Suraj Sunita | [The Giant Roti Took Her Baby Away! 😱😭 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=adMXu58J2pk) | 10万级早期观察，不是爆款 | 2026-12-20 13:49 | 2026-12-20 22:32 | 591639 | 2,907.0 |
-| Krishna Clay | [Monkey Stolen Little Baby's Roti! 😭🐒 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=kCv5EPdqVS0) | 百万播放候选，仍需验证AI | 2026-12-20 15:43 | 2026-12-21 13:39 | 1981051 | 待二次采样 |
-| Mimo_ai_4u | [A Hidden Bond😯🐰/ Part 1 #sherubhaiai #ai #viral #shorts #shortsfeed #sheru #trending](https://www.youtube.com/watch?v=A1nGwX1W7uI) | 10万级早期观察，不是爆款 | 2026-12-20 20:27 | 2026-12-21 13:39 | 608204 | 待二次采样 |
-| MaiChemical | [Street Fighter vs Mortal Kombat - AI Animation](https://www.youtube.com/watch?v=pp9rfxtIZU4) | 10万级早期观察，不是爆款 | 2026-12-21 02:44 | 2026-12-21 13:39 | 258025 | 待二次采样 |
-| Animated Bhakti | [Kanha ne mitti nahi khaayi🤭✨ #littlekrishna #aianimation #animatedbhakti](https://www.youtube.com/watch?v=iC2QuuL9H0U) | 10万级早期观察，不是爆款 | 2026-12-20 14:45 | 2026-12-21 13:39 | 142641 | 待二次采样 |
-| MeowMates🐾 | [Orange Cat's PANCAKE FAIL! 😂🥞 / Funny AI Cat #shorts](https://www.youtube.com/watch?v=ZlFpcEmKDdc) | 10万级早期观察，不是爆款 | 2026-12-20 20:08 | 2026-12-21 13:39 | 119228 | 待二次采样 |
+| MaiChemical | [Street Fighter vs Mortal Kombat - AI Animation](https://www.youtube.com/watch?v=pp9rfxtIZU4) | 10万级早期观察，不是爆款 | 2026-12-21 02:44 | 2026-12-21 13:39 | 349778 | 7,483.1 |
+| KlingAICom | [The Cleaning Bear 🐻🧹 / Cutest AI Video Ever! 😂 #shorts](https://www.youtube.com/watch?v=WJ0Voq_qvgk) | 10万级早期观察，不是爆款 | 2026-12-21 10:30 | 2026-12-22 01:54 | 283519 | 待二次采样 |
 
 ## 人工核验清单
 
