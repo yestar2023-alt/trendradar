@@ -1,113 +1,226 @@
 {
-  "generated_at": "2026-12-22T11:35:45.852042+00:00",
-  "source_snapshot_at": "2026-12-22T11:35:42Z",
-  "source_video_count": 2717,
-  "published_last_24h_with_channel": 180,
-  "shared_name_groups": 1,
-  "independent_claimed_and_same_action_candidates": 0,
+  "generated_at": "2026-12-22T19:18:52.277539+00:00",
+  "source_snapshot_at": "2026-12-22T19:18:48Z",
+  "source_video_count": 2758,
+  "published_last_24h_with_channel": 179,
+  "shared_name_groups": 4,
+  "independent_claimed_and_same_action_candidates": 1,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#mahadev",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
+      "anchor": "honey bunny all",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [
+        "transform"
+      ],
+      "classification": "potential_same_action",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 83.4,
+      "examples": [
+        {
+          "title": "🧑🏻‍⚕️Honey Bunny Cartoon All Carecters in DOCTOR -LIFE version 🧑🏻‍⚕️|| Ai Transformation♥️",
+          "channel": "A1facts",
+          "channel_id": "UCVO7KMGLwI1H8rMrhW9KdXg",
+          "url": "https://www.youtube.com/watch?v=zWuHynO-ris",
+          "published_at": "2026-12-22T04:10:17Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 712,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "😱❤️ Honey Bunny Cartoon All Characters in FAMILY LIFE Version 👨‍👩‍👧‍👦🔥 || AI Transformation ",
+          "channel": "Diwakar Singh official ",
+          "channel_id": "UCsKQ9M_WmRnxKYl1GO9OHgA",
+          "url": "https://www.youtube.com/watch?v=QoB0OWVOHnw",
+          "published_at": "2026-12-22T02:30:22Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 509,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 5,
+      "ai_claimed_channels": 5,
+      "video_count": 5,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
+      "near_duplicate_caption_fraction": 0.2,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "इक दिन वो भोलेभंडारी भजन ✨️🌹🙏##youtubeshorts #Mahadev Parvati #ai #aivideo",
-          "channel": "DivyaDershanai01",
-          "channel_id": "UCYDjEERK43VjjK5lwk0SNaA",
-          "url": "https://www.youtube.com/watch?v=foiveHXWD78",
-          "published_at": "2026-12-21T13:20:34Z",
-          "first_seen_at": "2026-12-22T11:35:42Z",
-          "views": 571778,
+          "title": "🔥 Shiva Cartoon All Characters In Bhikaari Life | Gareeb Look | AI Generated Transformation",
+          "channel": "SK TOONS",
+          "channel_id": "UCnw7OhlvS05UwPenEjM4onA",
+          "url": "https://www.youtube.com/watch?v=AK-cPQ3Gdqg",
+          "published_at": "2026-12-22T04:04:21Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 1867,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "जब ज़िद पे आ गईं पार्वती 😱 फिर क्या हुआ? 🔱 #Mahadev #shorts",
-          "channel": "@Jeetu Kumar AI comedy ",
-          "channel_id": "UCv1S0nD7HLMBMbwGKWUOrYg",
-          "url": "https://www.youtube.com/watch?v=jceJYGLPgIw",
-          "published_at": "2026-12-21T12:50:35Z",
-          "first_seen_at": "2026-12-22T11:35:42Z",
-          "views": 5398,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "⚡ The Powerful Tandava Dance of Mount Kailash #shorts #aishorts #mahadev",
-          "channel": "Jk Bhakti AI",
-          "channel_id": "UChlsu45GpM-6GTZk2A5Ua6A",
-          "url": "https://www.youtube.com/watch?v=YlIiEgxlMQY",
-          "published_at": "2026-12-21T13:35:44Z",
-          "first_seen_at": "2026-12-22T11:35:42Z",
-          "views": 1640,
+          "title": "🕷 Rudra Cartoon All Characters in Spider Man Look || Cartoon Ai Transformation",
+          "channel": "Enjoyment_Mithun",
+          "channel_id": "UC_UGVvSDRq6_OShGPPWuTJg",
+          "url": "https://www.youtube.com/watch?v=ChY80P3vZuI",
+          "published_at": "2026-12-22T05:30:13Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 790,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": [
-            "dance"
+            "transform"
           ]
+        },
+        {
+          "title": "Doraemon All Characters In Mermaid Life 🧜‍♀️ | Cartoon Life To Jalpari Life | Magical Transformation",
+          "channel": "Tushar Longus Tv",
+          "channel_id": "UC2C_GAUs-EIXq4AzTrfnMeA",
+          "url": "https://www.youtube.com/watch?v=4SNaboKeivY",
+          "published_at": "2026-12-22T03:16:33Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 632,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😱❤️ Honey Bunny Cartoon All Characters in FAMILY LIFE Version 👨‍👩‍👧‍👦🔥 || AI Transformation ",
+          "channel": "Diwakar Singh official ",
+          "channel_id": "UCsKQ9M_WmRnxKYl1GO9OHgA",
+          "url": "https://www.youtube.com/watch?v=QoB0OWVOHnw",
+          "published_at": "2026-12-22T02:30:22Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 509,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 7,
+      "ai_claimed_channels": 4,
+      "video_count": 7,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.29,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "Shandhya paswan 2.0",
+          "channel_id": "UCDSk_KhveA_sy5lm3tPo7Gg",
+          "url": "https://www.youtube.com/watch?v=PqLCaF0Cihs",
+          "published_at": "2026-12-22T06:36:46Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 80246,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🔥 Hunny Bunny Ka Jholmaal Sheru Bhai Ke Sath Aa Gye | With Sheru Bhai Look 🦁🔥",
+          "channel": "TOON TO REAL",
+          "channel_id": "UCMo3krZFWep8ZYf-ChRtOsw",
+          "url": "https://www.youtube.com/watch?v=U4Vj9ZHtHAk",
+          "published_at": "2026-12-22T05:00:25Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 6983,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru Bhai Ki Crush Tigress 🐯🔥|AI Character Makeup Transformation#ytshorts",
+          "channel": "Mimi's world",
+          "channel_id": "UCSRwcsZC7tctuhJb7_kAhQA",
+          "url": "https://www.youtube.com/watch?v=C4OCHhc04Bs",
+          "published_at": "2026-12-22T03:30:23Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 6374,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
+          "channel": "@karan_2K",
+          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
+          "url": "https://www.youtube.com/watch?v=OfeghzjChJc",
+          "published_at": "2026-12-22T00:13:03Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 3536,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#rudracartoon",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🕷 Rudra Cartoon All Characters in Spider Man Look || Cartoon Ai Transformation",
+          "channel": "Enjoyment_Mithun",
+          "channel_id": "UC_UGVvSDRq6_OShGPPWuTJg",
+          "url": "https://www.youtube.com/watch?v=ChY80P3vZuI",
+          "published_at": "2026-12-22T05:30:13Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 790,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Rudra Cartoon with Sheru Bhai 😱🔥 | All Characters AI Transformation | Unbelievable New Looks | ",
+          "channel": "Kexro",
+          "channel_id": "UCCjdLpmWEDG9JhLdStY184A",
+          "url": "https://www.youtube.com/watch?v=M8DsKd0PuHU",
+          "published_at": "2026-12-22T05:18:57Z",
+          "first_seen_at": "2026-12-22T19:18:48Z",
+          "views": 561,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "इक दिन वो भोलेभंडारी भजन ✨️🌹🙏##youtubeshorts #Mahadev Parvati #ai #aivideo",
-      "channel": "DivyaDershanai01",
-      "channel_id": "UCYDjEERK43VjjK5lwk0SNaA",
-      "url": "https://www.youtube.com/watch?v=foiveHXWD78",
-      "published_at": "2026-12-21T13:20:34Z",
-      "first_seen_at": "2026-12-22T11:35:42Z",
-      "views": 571778,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "#mahadev",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "La Ilaha Illallah by Muslim Kids | Emotional AI-Generated Short #viral #shorts",
-      "channel": "Qari",
-      "channel_id": "UCgWUIrWv6cRGFlT9byQ7oUg",
-      "url": "https://www.youtube.com/watch?v=hTB10h6MtVQ",
-      "published_at": "2026-12-21T16:30:02Z",
-      "first_seen_at": "2026-12-22T11:35:42Z",
-      "views": 538644,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "ilaha illallah muslim",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Dad Caught HER… What About Me? 🥹 #Shorts",
-      "channel": "Mika Has A Plan",
-      "channel_id": "UC3o-sOJ7J9ky-GMe-dntiFA",
-      "url": "https://www.youtube.com/watch?v=S-PoQaDp1oA",
-      "published_at": "2026-12-21T14:49:04Z",
-      "first_seen_at": "2026-12-22T11:35:42Z",
-      "views": 180272,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "dad caught about me",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
