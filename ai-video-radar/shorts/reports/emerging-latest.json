@@ -1,176 +1,13 @@
 {
-  "generated_at": "2026-12-21T17:54:47.545594+00:00",
-  "source_snapshot_at": "2026-12-21T17:54:42Z",
-  "source_video_count": 2542,
-  "published_last_24h_with_channel": 175,
-  "shared_name_groups": 3,
-  "independent_claimed_and_same_action_candidates": 1,
+  "generated_at": "2026-12-22T02:08:29.690124+00:00",
+  "source_snapshot_at": "2026-12-22T02:08:25Z",
+  "source_video_count": 2671,
+  "published_last_24h_with_channel": 217,
+  "shared_name_groups": 0,
+  "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
-  "cross_creator_groups": [
-    {
-      "anchor": "radha krishna",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [
-        "dance"
-      ],
-      "classification": "potential_same_action",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 87.3,
-      "examples": [
-        {
-          "title": "Radha Krishna Aeroplane Dance Trend ✈️🔥 | Viral AI Dance #shorts",
-          "channel": "𝑫𝒆𝒂𝒓 𝑴𝒐𝒎𝒆𝒏𝒕𝒔",
-          "channel_id": "UC517cooroEg8OYyzt-ZIMVA",
-          "url": "https://www.youtube.com/watch?v=oKp2fK4bSTw",
-          "published_at": "2026-12-21T04:04:30Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 6799,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "dance"
-          ]
-        },
-        {
-          "title": "🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha",
-          "channel": "Cartoon_wala_ Vedio",
-          "channel_id": "UCPXyDi2BqM3_R3SmgFt9XYw",
-          "url": "https://www.youtube.com/watch?v=QzgoyNd9koQ",
-          "published_at": "2026-12-20T21:36:15Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 1209,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "dance"
-          ]
-        }
-      ]
-    },
-    {
-      "anchor": "#cinematic",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 4,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.75,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "#aivideo #cinematic  #viralvideo #trend #cartoon #lifeisbutadream #funny #ekmotahathighumechala",
-          "channel": "Hansu Meshram",
-          "channel_id": "UCZusnyu51_fqRfGduKY09zw",
-          "url": "https://www.youtube.com/watch?v=o3gCGvFw3Fw",
-          "published_at": "2026-12-20T18:30:33Z",
-          "first_seen_at": "2026-12-20T23:33:44Z",
-          "views": 24,
-          "observed_growth_per_hour": 0.2,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Cyberpunk Neon Street AI Generated #shorts",
-          "channel": "MovieAmateur",
-          "channel_id": "UC1re2bHWmd5ddJohIaMTmBg",
-          "url": "https://www.youtube.com/watch?v=0NRYt2C2Oik",
-          "published_at": "2026-12-20T20:46:51Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 1,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Cyberpunk Neon Street AI Generated #shorts",
-          "channel": "MovieAmateur",
-          "channel_id": "UC1re2bHWmd5ddJohIaMTmBg",
-          "url": "https://www.youtube.com/watch?v=9K13FvlFQAc",
-          "published_at": "2026-12-20T20:32:02Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 0,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Cyberpunk Neon Street AI Generated #shorts",
-          "channel": "MovieAmateur",
-          "channel_id": "UC1re2bHWmd5ddJohIaMTmBg",
-          "url": "https://www.youtube.com/watch?v=Sg0T7L3R7kY",
-          "published_at": "2026-12-20T20:39:17Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 0,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#radhakrishna",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "#radhakrishna #love #AI Dance Video #viralshorts",
-          "channel": "Bharti Panchal ",
-          "channel_id": "UCVnCVdfvGikRvKJXO6ieHMw",
-          "url": "https://www.youtube.com/watch?v=x64bBfjVok4",
-          "published_at": "2026-12-20T21:41:00Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 2501,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha",
-          "channel": "Cartoon_wala_ Vedio",
-          "channel_id": "UCPXyDi2BqM3_R3SmgFt9XYw",
-          "url": "https://www.youtube.com/watch?v=QzgoyNd9koQ",
-          "published_at": "2026-12-20T21:36:15Z",
-          "first_seen_at": "2026-12-21T17:54:42Z",
-          "views": 1209,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "dance"
-          ]
-        }
-      ]
-    }
-  ],
+  "cross_creator_groups": [],
   "high_velocity_single_creator_watchlist": [
-    {
-      "title": "Street Fighter vs Mortal Kombat - AI Animation",
-      "channel": "MaiChemical",
-      "channel_id": "UC6Z0YuYirFRYmmkgCpWbcZA",
-      "url": "https://www.youtube.com/watch?v=pp9rfxtIZU4",
-      "published_at": "2026-12-20T18:44:48Z",
-      "first_seen_at": "2026-12-21T05:39:01Z",
-      "views": 349778,
-      "observed_growth_per_hour": 7483.1,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "street fighter mortal kombat",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
     {
       "title": "The Cleaning Bear 🐻🧹 | Cutest AI Video Ever! 😂 #shorts",
       "channel": "KlingAICom",
@@ -178,8 +15,8 @@
       "url": "https://www.youtube.com/watch?v=WJ0Voq_qvgk",
       "published_at": "2026-12-21T02:30:13Z",
       "first_seen_at": "2026-12-21T17:54:42Z",
-      "views": 283519,
-      "observed_growth_per_hour": null,
+      "views": 292902,
+      "observed_growth_per_hour": 1140.3,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "cleaning bear",

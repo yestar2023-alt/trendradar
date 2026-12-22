@@ -1,9 +1,9 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-22 01:54
-- 数据库视频：2542；24小时内且有频道ID的非教程候选：175
-- 自动发现跨账号同名/同词线索：3
-- 其中“同名+共同动作词+至少2个AI自述账号”：1
+- 最新成功快照（北京）：2026-12-22 10:08
+- 数据库视频：2671；24小时内且有频道ID的非教程候选：217
+- 自动发现跨账号同名/同词线索：0
+- 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
 > **证据边界：** 自动挖掘的是“共同标题片段/标签”，不是视频画面或视觉内容的相似度。
@@ -13,47 +13,12 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. radha krishna
-
-- 初判：同名且有共同动作描述——优先人工比对镜头；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：dance；主文案复用比例：50%；人工复核优先级分：87.3/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| 𝑫𝒆𝒂𝒓 𝑴𝒐𝒎𝒆𝒏𝒕𝒔 | [Radha Krishna Aeroplane Dance Trend ✈️🔥 / Viral AI Dance #shorts](https://www.youtube.com/watch?v=oKp2fK4bSTw) | 2026-12-21 12:04 | 2026-12-22 01:54 | 6799 | 待多次采样 | 作者文字自述AI |
-| Cartoon_wala_ Vedio | [🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha](https://www.youtube.com/watch?v=QzgoyNd9koQ) | 2026-12-21 05:36 | 2026-12-22 01:54 | 1209 | 待多次采样 | 作者文字自述AI |
-
-### 2. #cinematic
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
-- 独立频道：2；其中AI文字自述频道：2；视频：4
-- 相同动作词：无；主文案复用比例：75%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Hansu Meshram | [#aivideo #cinematic  #viralvideo #trend #cartoon #lifeisbutadream #funny #ekmotahathighumechala](https://www.youtube.com/watch?v=o3gCGvFw3Fw) | 2026-12-21 02:30 | 2026-12-21 07:33 | 24 | 0.2 | 作者文字自述AI |
-| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=0NRYt2C2Oik) | 2026-12-21 04:46 | 2026-12-22 01:54 | 1 | 待多次采样 | 作者文字自述AI |
-| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=9K13FvlFQAc) | 2026-12-21 04:32 | 2026-12-22 01:54 | 0 | 待多次采样 | 作者文字自述AI |
-| MovieAmateur | [Cyberpunk Neon Street AI Generated #shorts](https://www.youtube.com/watch?v=Sg0T7L3R7kY) | 2026-12-21 04:39 | 2026-12-22 01:54 | 0 | 待多次采样 | 作者文字自述AI |
-
-### 3. #radhakrishna
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Bharti Panchal  | [#radhakrishna #love #AI Dance Video #viralshorts](https://www.youtube.com/watch?v=x64bBfjVok4) | 2026-12-21 05:41 | 2026-12-22 01:54 | 2501 | 待多次采样 | 作者文字自述AI |
-| Cartoon_wala_ Vedio | [🪈 Radha Krishna Divine Moonlight Dance #shortvideo #cartoonvideo #ai #aivideo #radhakrishna #radha](https://www.youtube.com/watch?v=QzgoyNd9koQ) | 2026-12-21 05:36 | 2026-12-22 01:54 | 1209 | 待多次采样 | 作者文字自述AI |
-
+本轮没有足够具体且由两个独立作者共同使用的名字或标签。
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| MaiChemical | [Street Fighter vs Mortal Kombat - AI Animation](https://www.youtube.com/watch?v=pp9rfxtIZU4) | 10万级早期观察，不是爆款 | 2026-12-21 02:44 | 2026-12-21 13:39 | 349778 | 7,483.1 |
-| KlingAICom | [The Cleaning Bear 🐻🧹 / Cutest AI Video Ever! 😂 #shorts](https://www.youtube.com/watch?v=WJ0Voq_qvgk) | 10万级早期观察，不是爆款 | 2026-12-21 10:30 | 2026-12-22 01:54 | 283519 | 待二次采样 |
+| KlingAICom | [The Cleaning Bear 🐻🧹 / Cutest AI Video Ever! 😂 #shorts](https://www.youtube.com/watch?v=WJ0Voq_qvgk) | 10万级早期观察，不是爆款 | 2026-12-21 10:30 | 2026-12-22 01:54 | 292902 | 1,140.3 |
 
 ## 人工核验清单
 
