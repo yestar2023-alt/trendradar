@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T19:18:52.277539+00:00",
-  "source_snapshot_at": "2026-12-22T19:18:48Z",
-  "source_video_count": 2758,
-  "published_last_24h_with_channel": 179,
+  "generated_at": "2026-12-23T00:28:53.549289+00:00",
+  "source_snapshot_at": "2026-12-23T00:28:50Z",
+  "source_video_count": 2836,
+  "published_last_24h_with_channel": 216,
   "shared_name_groups": 4,
   "independent_claimed_and_same_action_candidates": 1,
   "confirmed_new_seo_keywords": 0,
@@ -70,8 +70,8 @@
           "url": "https://www.youtube.com/watch?v=AK-cPQ3Gdqg",
           "published_at": "2026-12-22T04:04:21Z",
           "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 1867,
-          "observed_growth_per_hour": null,
+          "views": 2242,
+          "observed_growth_per_hour": 72.6,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -136,8 +136,8 @@
           "url": "https://www.youtube.com/watch?v=PqLCaF0Cihs",
           "published_at": "2026-12-22T06:36:46Z",
           "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 80246,
-          "observed_growth_per_hour": null,
+          "views": 84805,
+          "observed_growth_per_hour": 882.3,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -148,8 +148,8 @@
           "url": "https://www.youtube.com/watch?v=U4Vj9ZHtHAk",
           "published_at": "2026-12-22T05:00:25Z",
           "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 6983,
-          "observed_growth_per_hour": null,
+          "views": 7281,
+          "observed_growth_per_hour": 57.7,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -160,24 +160,26 @@
           "url": "https://www.youtube.com/watch?v=C4OCHhc04Bs",
           "published_at": "2026-12-22T03:30:23Z",
           "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 6374,
-          "observed_growth_per_hour": null,
+          "views": 6591,
+          "observed_growth_per_hour": 42.0,
           "ai_evidence": "AI制作未验证",
           "actions": [
             "transform"
           ]
         },
         {
-          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
-          "channel": "@karan_2K",
-          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
-          "url": "https://www.youtube.com/watch?v=OfeghzjChJc",
-          "published_at": "2026-12-22T00:13:03Z",
-          "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 3536,
+          "title": "🦁 Sheru Bhai Aur Sheru Ki Wife Ka Zabardast Dance! 💃#viral#song #tranding #dance",
+          "channel": "@sherubhai0315-T",
+          "channel_id": "UCaffIU54ujPQyxOkl9em_Tw",
+          "url": "https://www.youtube.com/watch?v=v73dpJ0En4U",
+          "published_at": "2026-12-22T02:11:51Z",
+          "first_seen_at": "2026-12-23T00:28:50Z",
+          "views": 5906,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
-          "actions": []
+          "actions": [
+            "dance"
+          ]
         }
       ]
     },
@@ -222,5 +224,22 @@
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "HEY THAT'S MY SHIRT 👕 #AIVideos #short  #AIGenerated  #YouTubeShorts #OURFICTION",
+      "channel": "OUR FICTION",
+      "channel_id": "UCv-bWXV7pp_C3x7W07QIJiA",
+      "url": "https://www.youtube.com/watch?v=fYknMZmS6_U",
+      "published_at": "2026-12-22T03:33:59Z",
+      "first_seen_at": "2026-12-23T00:28:50Z",
+      "views": 325879,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "hey my shirt",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }
