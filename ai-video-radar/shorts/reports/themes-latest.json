@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-23T11:28:32.984125+00:00",
-  "source_snapshot_at": "2026-12-23T11:28:29Z",
-  "snapshot_video_count": 2803,
-  "named_theme_count": 1,
+  "built_at": "2026-12-23T18:59:06.744411+00:00",
+  "source_snapshot_at": "2026-12-23T18:59:02Z",
+  "snapshot_video_count": 2792,
+  "named_theme_count": 2,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
   "themes": [
@@ -17,39 +17,13 @@
       "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
       "existing_before": null,
       "previous_evidence_url": null,
-      "videos": 3,
-      "channel_count": 2,
+      "videos": 1,
+      "channel_count": 1,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 2151,
+      "max_observed_views": 2640,
       "first_observed_at": "2026-12-23T11:28:29Z",
       "examples": [
-        {
-          "video_id": "zDfTOGRM5dA",
-          "title": "2010 HYUNDAI i20 🔥 STREET BEAST V2 | AI Car Transformation",
-          "url": "https://www.youtube.com/watch?v=zDfTOGRM5dA",
-          "channel": "TORQEN BUILDS",
-          "channel_id": "UCpqV7EkqXvDmM7poWmIMiFA",
-          "published_at": "2026-12-22T12:15:18Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 2151,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "bfpcNZZEp7s",
-          "title": "I Turned a Wooden Block Into a REAL Black Toyota Fortuner! 😱🖤 | AI Car Transformation",
-          "url": "https://www.youtube.com/watch?v=bfpcNZZEp7s",
-          "channel": "AutoCraft AI",
-          "channel_id": "UC30xmNG6ZPq0lsfMkJGB7GA",
-          "published_at": "2026-12-22T14:10:27Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 1778,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
         {
           "video_id": "kw5aTgYGluE",
           "title": "MARUTI SUZUKI ALTO K10 🔥 DEVIL EDITION | AI Car Transformation",
@@ -58,7 +32,40 @@
           "channel_id": "UCpqV7EkqXvDmM7poWmIMiFA",
           "published_at": "2026-12-23T04:15:32Z",
           "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 1439,
+          "views": 2640,
+          "observed_growth_per_hour": 159.9,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    },
+    {
+      "theme_id": "a2o_lite_neon",
+      "name": "A2O LITE NEON AI 双人舞蹈",
+      "status": "已有玩法/不算今日新词",
+      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
+      "concept": "替换NEON双人编舞原角色进行动作模仿",
+      "input": "两张获得授权的成年人照片或宠物照片",
+      "risk": "音乐、编舞、角色/艺人肖像与粉丝衍生作品授权",
+      "caution": "10月20日已有生成器教程；作者自标日期并非独立归档首发验证，不能称今天才出现",
+      "existing_before": "2026-10-20",
+      "previous_evidence_url": "https://www.summrs.com/blog/how-to-make-a2o-lite-neon-ai-dance-video",
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 143769,
+      "first_observed_at": "2026-12-23T18:59:02Z",
+      "examples": [
+        {
+          "video_id": "5VWqXpT71Yo",
+          "title": "아이찡 시리 둘이 여는 NEON 인트로 · A2O LITE 'NEON'",
+          "url": "https://www.youtube.com/watch?v=5VWqXpT71Yo",
+          "channel": "최애찡",
+          "channel_id": "UCIiCbotyIrYSW-SWmyrysWQ",
+          "published_at": "2026-12-23T01:00:26Z",
+          "first_seen_at": "2026-12-23T18:59:02Z",
+          "views": 143769,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
@@ -66,15 +73,5 @@
       ]
     }
   ],
-  "unmatched_creative_candidates": [
-    {
-      "title": "Isn't this coziest childhood memory? #ghibli #shorts #villagelife #anime",
-      "url": "https://www.youtube.com/watch?v=MtH3a2adSSQ",
-      "views": 2580022,
-      "channel": "The Ghibli Stories",
-      "first_seen_at": "2026-12-23T11:28:29Z",
-      "published_at": "2026-12-22T11:54:09Z",
-      "observed_growth_per_hour": null
-    }
-  ]
+  "unmatched_creative_candidates": []
 }

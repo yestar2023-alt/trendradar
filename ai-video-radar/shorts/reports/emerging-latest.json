@@ -1,159 +1,73 @@
 {
-  "generated_at": "2026-12-23T11:28:33.219320+00:00",
-  "source_snapshot_at": "2026-12-23T11:28:29Z",
-  "source_video_count": 2803,
-  "published_last_24h_with_channel": 178,
-  "shared_name_groups": 2,
-  "independent_claimed_and_same_action_candidates": 0,
+  "generated_at": "2026-12-23T18:59:06.861015+00:00",
+  "source_snapshot_at": "2026-12-23T18:59:02Z",
+  "source_video_count": 2792,
+  "published_last_24h_with_channel": 197,
+  "shared_name_groups": 1,
+  "independent_claimed_and_same_action_candidates": 1,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "sheru bhai",
+      "anchor": "doctor doom",
       "anchor_type": "phrase",
-      "unique_channels": 4,
-      "ai_claimed_channels": 3,
-      "video_count": 4,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.25,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "😱 Shiva Cartoon or Sheru Bhai Ka FRIENDSHIP LIFE Version 👬🐾 || AI Transformation 😱❤️",
-          "channel": "Nirob Official 🔍💸 ",
-          "channel_id": "UCxajdw9CP4IvW4atqbRbsUA",
-          "url": "https://www.youtube.com/watch?v=0d3tLW7KirE",
-          "published_at": "2026-12-22T11:59:21Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 32742,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "transform"
-          ]
-        },
-        {
-          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
-          "channel": "@karan_2K",
-          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
-          "url": "https://www.youtube.com/watch?v=e2vu-aMDJlU",
-          "published_at": "2026-12-23T00:15:19Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 2229,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "Sheru Bhai Aesthetic Look 😎🦁 | White Lion Boss Entry | AI Animal Shorts #Shorts",
-          "channel": "AIVerse 🌌",
-          "channel_id": "UCcXprUdwZCk4I79z45mxkog",
-          "url": "https://www.youtube.com/watch?v=gLTgprzPqA8",
-          "published_at": "2026-12-22T11:37:55Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 1827,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "🦁 Mowgli With Sheru Bhai | AI Transformation | Sheru Bhai | Mowgli",
-          "channel": "Actors Media",
-          "channel_id": "UCJllQnajqtlF9obcewEkOEA",
-          "url": "https://www.youtube.com/watch?v=jMLzH1354Qs",
-          "published_at": "2026-12-23T06:09:39Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 630,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#football",
-      "anchor_type": "tag",
-      "unique_channels": 4,
+      "unique_channels": 2,
       "ai_claimed_channels": 2,
-      "video_count": 5,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.2,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
+      "video_count": 2,
+      "title_actions_shared": [
+        "dance"
+      ],
+      "classification": "potential_same_action",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 85.4,
       "examples": [
         {
-          "title": "How AI Memes Turned Into China's Giant Bucket Boba Craze 🧋🤖",
-          "channel": "Matt Lab",
-          "channel_id": "UCgkXSZ-GzKJabxhfYS5Cbcg",
-          "url": "https://www.youtube.com/watch?v=-XTM837EnpM",
-          "published_at": "2026-12-22T14:43:21Z",
-          "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 11047,
-          "observed_growth_per_hour": 593.1,
+          "title": "Avengers Doing Desi Naach?! 😂 AI Superhero Dance Edit (Thor, Cap & Doctor Doom)",
+          "channel": "SA Entrainment 📷",
+          "channel_id": "UCnsPYYeB7gwEBiX15jluQAw",
+          "url": "https://www.youtube.com/watch?v=8MXxw0KtyVc",
+          "published_at": "2026-12-23T07:24:56Z",
+          "first_seen_at": "2026-12-23T18:59:02Z",
+          "views": 2236,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": [
-            "turn"
+            "dance"
           ]
         },
         {
-          "title": "الحاجة تصنع الحظث وتخكف الانظار #football #ai #memes",
-          "channel": "ghost tv",
-          "channel_id": "UC_ACT1ynHPUotry3uFuup9A",
-          "url": "https://www.youtube.com/watch?v=62SxNiILnnQ",
-          "published_at": "2026-12-22T14:55:13Z",
-          "first_seen_at": "2026-12-22T19:18:48Z",
-          "views": 7340,
-          "observed_growth_per_hour": 246.6,
-          "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "Ronaldo & Messi Crazy Transformation! 🔥 #transformation #cristianoronaldo #messi  #football",
-          "channel": "GlowUpfc",
-          "channel_id": "UCLgg9_6IwNyXoDgoZVFa-1Q",
-          "url": "https://www.youtube.com/watch?v=l_6Gvk8WeU4",
-          "published_at": "2026-12-22T15:00:34Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 3323,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未验证",
-          "actions": [
-            "transform"
-          ]
-        },
-        {
-          "title": "ملخص مباراه اليوم #ai #football #aivideo #memes",
-          "channel": "ghost tv",
-          "channel_id": "UC_ACT1ynHPUotry3uFuup9A",
-          "url": "https://www.youtube.com/watch?v=YdHErTQNk8Q",
-          "published_at": "2026-12-22T16:26:48Z",
-          "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 2548,
+          "title": "Doctor Doom & Loki - Doorway Dance #shorts",
+          "channel": "The Remix Room",
+          "channel_id": "UCP_PkBQpT3S-Jzo-tLFqKXQ",
+          "url": "https://www.youtube.com/watch?v=bq78W2n7Cg4",
+          "published_at": "2026-12-23T06:40:29Z",
+          "first_seen_at": "2026-12-23T18:59:02Z",
+          "views": 1372,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
-          "actions": []
+          "actions": [
+            "dance"
+          ]
         }
       ]
     }
   ],
   "high_velocity_single_creator_watchlist": [
     {
-      "title": "Isn't this coziest childhood memory? #ghibli #shorts #villagelife #anime",
-      "channel": "The Ghibli Stories",
-      "channel_id": "UCI2l_BfrHpSUZt4pXJsyTKg",
-      "url": "https://www.youtube.com/watch?v=MtH3a2adSSQ",
-      "published_at": "2026-12-22T11:54:09Z",
-      "first_seen_at": "2026-12-23T11:28:29Z",
-      "views": 2580022,
+      "title": "AI checked KATSEYE's Hootie Frutti sync… 95.6% 🤯 #katseye #hootiefrutti",
+      "channel": "KATSFRAME",
+      "channel_id": "UCHVQlLVvrJEP4Nw6IjUTp-w",
+      "url": "https://www.youtube.com/watch?v=l8wbsoRXxE8",
+      "published_at": "2026-12-23T01:35:16Z",
+      "first_seen_at": "2026-12-23T18:59:02Z",
+      "views": 136732,
       "observed_growth_per_hour": null,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
-      "suggested_search_phrase_unverified": "isn coziest childhood memory",
+      "suggested_search_phrase_unverified": "checked katseye hootie frutti",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
-      "view_tier": "百万播放候选，仍需验证AI"
+      "view_tier": "10万级早期观察，不是爆款"
     }
   ]
 }

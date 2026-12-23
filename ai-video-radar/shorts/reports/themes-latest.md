@@ -1,8 +1,8 @@
 # AI Shorts 新玩法归组与独立模仿证据（自动候选）
 
-- 数据时间（北京）：2026-12-23 19:28
+- 数据时间（北京）：2026-12-24 02:59
 - 本次由已有 YouTube Data API 视频快照分组；没有新增 API 查询
-- 保存的历史状态池：2803 条；仅使用最近24小时发布的视频归组为 1 个主题
+- 保存的历史状态池：2792 条；仅使用最近24小时发布的视频归组为 2 个主题
 - 有两个及以上独立账号文字自述AI的**候选主题**：0（不等于同一玩法的模仿已证实）
 - 经核实真正新关键词：**0（自动分类器不能确认新SEO词）**
 
@@ -16,22 +16,33 @@
 ### 1. Car Transformation / 废车变超跑
 
 - 自动状态：**仅候选/尚未确认新玩法**；建议：单个或未核实AI视频；仅观察，不建议立即建站
-- 近期匹配视频：3；不同频道：2；文字自述AI的视频：0；其中独立作者频道：0
-- 最大单条观测播放量：2151；首次系统观察：2026-12-23 19:28（不等于真实首发）
+- 近期匹配视频：1；不同频道：1；文字自述AI的视频：0；其中独立作者频道：0
+- 最大单条观测播放量：2640；首次系统观察：2026-12-23 19:28（不等于真实首发）
 - 可复刻概念：车辆从废旧到崭新的视觉变化；输入素材：一张车辆照片
 - 混淆与排除：汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分；风险：汽车品牌/Logo 商标与真实维修误导
 
 | 频道 | 原视频 | 原发布日期（北京） | 系统首见（北京） | 单条播放 | AI证据 | 真实采样增速/时 |
 |---|---|---|---|---:|---|---:|
-| TORQEN BUILDS | [2010 HYUNDAI i20 🔥 STREET BEAST V2 / AI Car Transformation](https://www.youtube.com/watch?v=zDfTOGRM5dA) | 2026-12-22 20:15 | 2026-12-23 19:28 | 2151 | AI制作未核实 | 待多次采样 |
-| AutoCraft AI | [I Turned a Wooden Block Into a REAL Black Toyota Fortuner! 😱🖤 / AI Car Transformation](https://www.youtube.com/watch?v=bfpcNZZEp7s) | 2026-12-22 22:10 | 2026-12-23 19:28 | 1778 | AI制作未核实 | 待多次采样 |
-| TORQEN BUILDS | [MARUTI SUZUKI ALTO K10 🔥 DEVIL EDITION / AI Car Transformation](https://www.youtube.com/watch?v=kw5aTgYGluE) | 2026-12-23 12:15 | 2026-12-23 19:28 | 1439 | AI制作未核实 | 待多次采样 |
+| TORQEN BUILDS | [MARUTI SUZUKI ALTO K10 🔥 DEVIL EDITION / AI Car Transformation](https://www.youtube.com/watch?v=kw5aTgYGluE) | 2026-12-23 12:15 | 2026-12-23 19:28 | 2640 | AI制作未核实 | 159.9 |
+
+### 2. A2O LITE NEON AI 双人舞蹈
+
+- 自动状态：**已有玩法/不算今日新词**；建议：排除今日新增词；只做历史/现有竞品跟踪
+- 近期匹配视频：1；不同频道：1；文字自述AI的视频：0；其中独立作者频道：0
+- 最大单条观测播放量：143769；首次系统观察：2026-12-24 02:59（不等于真实首发）
+- 可复刻概念：替换NEON双人编舞原角色进行动作模仿；输入素材：两张获得授权的成年人照片或宠物照片
+- 混淆与排除：10月20日已有生成器教程；作者自标日期并非独立归档首发验证，不能称今天才出现；风险：音乐、编舞、角色/艺人肖像与粉丝衍生作品授权
+- **不属于今日新发现玩法的历史证据：** 不晚于 2026-10-20 已有相关内容或商业页面（不能推断真正起源），[https://www.summrs.com/blog/how-to-make-a2o-lite-neon-ai-dance-video](https://www.summrs.com/blog/how-to-make-a2o-lite-neon-ai-dance-video)
+
+| 频道 | 原视频 | 原发布日期（北京） | 系统首见（北京） | 单条播放 | AI证据 | 真实采样增速/时 |
+|---|---|---|---|---:|---|---:|
+| 최애찡 | [아이찡 시리 둘이 여는 NEON 인트로 · A2O LITE 'NEON'](https://www.youtube.com/watch?v=5VWqXpT71Yo) | 2026-12-23 09:00 | 2026-12-24 02:59 | 143769 | AI制作未核实 | 待多次采样 |
 
 ## 单条超过100万播放，但尚未匹配具体玩法的 AI 自述视频
 
 | 原视频 | 频道 | 播放量 | 观测增速/时 |
 |---|---|---:|---:|
-| [Isn't this coziest childhood memory? #ghibli #shorts #villagelife #anime](https://www.youtube.com/watch?v=MtH3a2adSSQ) | The Ghibli Stories | 2580022 | 待多次采样 |
+| — | — | — | — |
 
 ## 当天是否可以建站？
 
