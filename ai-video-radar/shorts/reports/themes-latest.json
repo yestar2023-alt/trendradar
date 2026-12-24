@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-23T18:59:06.744411+00:00",
-  "source_snapshot_at": "2026-12-23T18:59:02Z",
-  "snapshot_video_count": 2792,
+  "built_at": "2026-12-24T00:20:44.939749+00:00",
+  "source_snapshot_at": "2026-12-24T00:20:41Z",
+  "snapshot_video_count": 2841,
   "named_theme_count": 2,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
@@ -17,11 +17,11 @@
       "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
       "existing_before": null,
       "previous_evidence_url": null,
-      "videos": 1,
-      "channel_count": 1,
+      "videos": 3,
+      "channel_count": 3,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 2640,
+      "max_observed_views": 2892,
       "first_observed_at": "2026-12-23T11:28:29Z",
       "examples": [
         {
@@ -32,8 +32,34 @@
           "channel_id": "UCpqV7EkqXvDmM7poWmIMiFA",
           "published_at": "2026-12-23T04:15:32Z",
           "first_seen_at": "2026-12-23T11:28:29Z",
-          "views": 2640,
-          "observed_growth_per_hour": 159.9,
+          "views": 2892,
+          "observed_growth_per_hour": 47.0,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        },
+        {
+          "video_id": "ajkD0JzhKPU",
+          "title": "Abandoned Bugatti Restoration 😱 From Wrecked to Brand New Supercar! 🔥 | AI Car Restoration",
+          "url": "https://www.youtube.com/watch?v=ajkD0JzhKPU",
+          "channel": "Editing Guru car",
+          "channel_id": "UCrHNlypKNm6wXb7bwV4hbYQ",
+          "published_at": "2026-12-23T03:57:42Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 1434,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        },
+        {
+          "video_id": "cTNHZA93B28",
+          "title": "BMW M13 GOLD HYPERCAR TRANSFORMATION! 🏆🔥  Miniature ASMR 4K",
+          "url": "https://www.youtube.com/watch?v=cTNHZA93B28",
+          "channel": "Turbo AI Studio",
+          "channel_id": "UCfnpXplr8dQjulCXsRYwC3g",
+          "published_at": "2026-12-23T09:21:27Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 1367,
+          "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
         }
@@ -54,7 +80,7 @@
       "channel_count": 1,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 143769,
+      "max_observed_views": 149917,
       "first_observed_at": "2026-12-23T18:59:02Z",
       "examples": [
         {
@@ -65,8 +91,8 @@
           "channel_id": "UCIiCbotyIrYSW-SWmyrysWQ",
           "published_at": "2026-12-23T01:00:26Z",
           "first_seen_at": "2026-12-23T18:59:02Z",
-          "views": 143769,
-          "observed_growth_per_hour": null,
+          "views": 149917,
+          "observed_growth_per_hour": 1146.8,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
         }

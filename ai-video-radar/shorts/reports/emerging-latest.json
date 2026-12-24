@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T18:59:06.861015+00:00",
-  "source_snapshot_at": "2026-12-23T18:59:02Z",
-  "source_video_count": 2792,
-  "published_last_24h_with_channel": 197,
-  "shared_name_groups": 1,
+  "generated_at": "2026-12-24T00:20:45.045203+00:00",
+  "source_snapshot_at": "2026-12-24T00:20:41Z",
+  "source_video_count": 2841,
+  "published_last_24h_with_channel": 246,
+  "shared_name_groups": 6,
   "independent_claimed_and_same_action_candidates": 1,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
@@ -19,7 +19,7 @@
       "classification": "potential_same_action",
       "near_duplicate_caption_fraction": 0.5,
       "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 85.4,
+      "priority_points_not_seo_score": 95.0,
       "examples": [
         {
           "title": "Avengers Doing Desi Naach?! 😂 AI Superhero Dance Edit (Thor, Cap & Doctor Doom)",
@@ -28,8 +28,8 @@
           "url": "https://www.youtube.com/watch?v=8MXxw0KtyVc",
           "published_at": "2026-12-23T07:24:56Z",
           "first_seen_at": "2026-12-23T18:59:02Z",
-          "views": 2236,
-          "observed_growth_per_hour": null,
+          "views": 3183,
+          "observed_growth_per_hour": 176.7,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "dance"
@@ -42,17 +42,327 @@
           "url": "https://www.youtube.com/watch?v=bq78W2n7Cg4",
           "published_at": "2026-12-23T06:40:29Z",
           "first_seen_at": "2026-12-23T18:59:02Z",
-          "views": 1372,
-          "observed_growth_per_hour": null,
+          "views": 1441,
+          "observed_growth_per_hour": 12.9,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "dance"
           ]
         }
       ]
+    },
+    {
+      "anchor": "mowgli sheru",
+      "anchor_type": "phrase",
+      "unique_channels": 6,
+      "ai_claimed_channels": 6,
+      "video_count": 6,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "Lucky Kashyap 1.0",
+          "channel_id": "UCN_ZY2_uhRlMiAGACsNplPg",
+          "url": "https://www.youtube.com/watch?v=PWi8SWo3GKQ",
+          "published_at": "2026-12-23T02:30:28Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 39392,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "VSP 99",
+          "channel_id": "UCsamszOkNMYF9vTiLbJj9EQ",
+          "url": "https://www.youtube.com/watch?v=VWYXREdDmRI",
+          "published_at": "2026-12-23T05:02:06Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 14388,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🦁 Mowgli With Sheru Bhai | AI Transformation | Sheru Bhai | Mowgli",
+          "channel": "Actors Media",
+          "channel_id": "UCJllQnajqtlF9obcewEkOEA",
+          "url": "https://www.youtube.com/watch?v=jMLzH1354Qs",
+          "published_at": "2026-12-23T06:09:39Z",
+          "first_seen_at": "2026-12-23T11:28:29Z",
+          "views": 5573,
+          "observed_growth_per_hour": 9.7,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "Yt__Cartoon__98",
+          "channel_id": "UCCUYNtfPyZTR6JXkWDUNJfA",
+          "url": "https://www.youtube.com/watch?v=yPCdPYq2RuI",
+          "published_at": "2026-12-23T07:28:36Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 4817,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 10,
+      "ai_claimed_channels": 5,
+      "video_count": 10,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.3,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "Lucky Kashyap 1.0",
+          "channel_id": "UCN_ZY2_uhRlMiAGACsNplPg",
+          "url": "https://www.youtube.com/watch?v=PWi8SWo3GKQ",
+          "published_at": "2026-12-23T02:30:28Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 39392,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Mowgli Cartoon With Sheru Bhai 🦁🔥 | Jungle Book Characters In Luxury Look | AI Transformation",
+          "channel": "VSP 99",
+          "channel_id": "UCsamszOkNMYF9vTiLbJj9EQ",
+          "url": "https://www.youtube.com/watch?v=VWYXREdDmRI",
+          "published_at": "2026-12-23T05:02:06Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 14388,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "\"Sheru Bhai Ki Tigress 🐯❤️” | AI Character Makeup Transformation",
+          "channel": "being priyanka",
+          "channel_id": "UCb6-i8_jG3x1yaG3qtvTDfw",
+          "url": "https://www.youtube.com/watch?v=mjQazhuN-40",
+          "published_at": "2026-12-23T13:03:57Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 10334,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "🦁 Honey Bunny Ka Jholmaal All Characters With Sheru Bhai | 4K Transformation | Sheru Bhai",
+          "channel": "Cartoon Heroes TV",
+          "channel_id": "UCeEGzxtdvz-vv5wDnKFJbMQ",
+          "url": "https://www.youtube.com/watch?v=3BKg--nyHLM",
+          "published_at": "2026-12-23T06:09:42Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 6178,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "honey bunny",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 2,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.25,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Honey Bunny Cartoon 🐰 Sheru Life Version 🦁 | Honey Bunny in Real Life | AI Transformation 🔥😱",
+          "channel": "VickyBhai.02",
+          "channel_id": "UCNe759-lnLcfvkFORg1opBA",
+          "url": "https://www.youtube.com/watch?v=a5ccl8pY1Dc",
+          "published_at": "2026-12-23T04:35:31Z",
+          "first_seen_at": "2026-12-23T11:28:29Z",
+          "views": 9528,
+          "observed_growth_per_hour": 25.9,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😱 Honey Bunny All Characters in wedding Life ll 5K Transformation l Wedding Life 🧬",
+          "channel": "vip_narayan_youtube",
+          "channel_id": "UC_EExhDS4O6xMKMho0ik5Xg",
+          "url": "https://www.youtube.com/watch?v=3WmaB4Gm6lU",
+          "published_at": "2026-12-23T05:03:31Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 7203,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🦁 Honey Bunny Ka Jholmaal All Characters With Sheru Bhai | 4K Transformation | Sheru Bhai",
+          "channel": "Cartoon Heroes TV",
+          "channel_id": "UCeEGzxtdvz-vv5wDnKFJbMQ",
+          "url": "https://www.youtube.com/watch?v=3BKg--nyHLM",
+          "published_at": "2026-12-23T06:09:42Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 6178,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "😱 Honey Bunny All Characters in Wedding Life ll 4K Transformation | Wedding Life 💍",
+          "channel": "Toons Duniya",
+          "channel_id": "UCAWRpOAz-Xt7gewa5C45jjg",
+          "url": "https://www.youtube.com/watch?v=IDiY8tlDOq8",
+          "published_at": "2026-12-23T05:27:57Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 973,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 2,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.25,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "😱 Honey Bunny All Characters in wedding Life ll 5K Transformation l Wedding Life 🧬",
+          "channel": "vip_narayan_youtube",
+          "channel_id": "UC_EExhDS4O6xMKMho0ik5Xg",
+          "url": "https://www.youtube.com/watch?v=3WmaB4Gm6lU",
+          "published_at": "2026-12-23T05:03:31Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 7203,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🦁 Honey Bunny Ka Jholmaal All Characters With Sheru Bhai | 4K Transformation | Sheru Bhai",
+          "channel": "Cartoon Heroes TV",
+          "channel_id": "UCeEGzxtdvz-vv5wDnKFJbMQ",
+          "url": "https://www.youtube.com/watch?v=3BKg--nyHLM",
+          "published_at": "2026-12-23T06:09:42Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 6178,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Shiva All Characters Real Life Version 😍 | Cartoon To Real Life AI Transformation",
+          "channel": "Prince Robal ",
+          "channel_id": "UC_W1Jbcx_z1lib_IfvfxAtA",
+          "url": "https://www.youtube.com/watch?v=BUmf3Pc9t00",
+          "published_at": "2026-12-23T06:02:05Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 4186,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😱 Honey Bunny All Characters in Wedding Life ll 4K Transformation | Wedding Life 💍",
+          "channel": "Toons Duniya",
+          "channel_id": "UCAWRpOAz-Xt7gewa5C45jjg",
+          "url": "https://www.youtube.com/watch?v=IDiY8tlDOq8",
+          "published_at": "2026-12-23T05:27:57Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 973,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "chhota bheem",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🔥 Chhota Bheem Bhikaari Ban Gye 😂 | Gareeb Look Part 4 | Cartoon To Real Life AI Transformation",
+          "channel": "Abhay Toons 4k",
+          "channel_id": "UC_SbnyIiQ5OvxmuFn8Udb8Q",
+          "url": "https://www.youtube.com/watch?v=4NycMtsSvn0",
+          "published_at": "2026-12-23T04:58:02Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 9828,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Chhota Bheem Cartoon Characters As Wedding Life💑👰‍♂️ | Cartoon vs Wedding Life | Ai Transformation ",
+          "channel": "Toon Reality 2.o",
+          "channel_id": "UCJIybQbU4H4lGwT16I_44WA",
+          "url": "https://www.youtube.com/watch?v=A7c-CDkF9LA",
+          "published_at": "2026-12-23T04:40:18Z",
+          "first_seen_at": "2026-12-24T00:20:41Z",
+          "views": 4540,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
     }
   ],
   "high_velocity_single_creator_watchlist": [
+    {
+      "title": "Hey! Hausmeister! Hol den Vermieter. Sofort! #shorts",
+      "channel": "Hollywood Calvin",
+      "channel_id": "UCHX8U68TGp3lkqYKcUPHk9g",
+      "url": "https://www.youtube.com/watch?v=q00ZgkoTwOE",
+      "published_at": "2026-12-23T11:00:34Z",
+      "first_seen_at": "2026-12-23T18:59:02Z",
+      "views": 125651,
+      "observed_growth_per_hour": 11088.9,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "hausmeister hol den vermieter",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
     {
       "title": "AI checked KATSEYE's Hootie Frutti sync… 95.6% 🤯 #katseye #hootiefrutti",
       "channel": "KATSFRAME",
@@ -60,11 +370,29 @@
       "url": "https://www.youtube.com/watch?v=l8wbsoRXxE8",
       "published_at": "2026-12-23T01:35:16Z",
       "first_seen_at": "2026-12-23T18:59:02Z",
-      "views": 136732,
-      "observed_growth_per_hour": null,
+      "views": 161558,
+      "observed_growth_per_hour": 4631.0,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "checked katseye hootie frutti",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "🥺🥰Masha cartoon character ka old man life || part 2 ||transformation Ai  generated🔥",
+      "channel": "Aamil Real Toon",
+      "channel_id": "UCBB9W4XZYwQZ3n3e1kAEgoQ",
+      "url": "https://www.youtube.com/watch?v=ILKAXYjee8I",
+      "published_at": "2026-12-23T06:53:39Z",
+      "first_seen_at": "2026-12-24T00:20:41Z",
+      "views": 471102,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [
+        "transform"
+      ],
+      "suggested_search_phrase_unverified": "masha character ka old",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
