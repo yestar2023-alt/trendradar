@@ -1,44 +1,10 @@
 {
-  "built_at": "2026-12-24T11:28:19.164263+00:00",
-  "source_snapshot_at": "2026-12-24T11:28:15Z",
-  "snapshot_video_count": 2808,
-  "named_theme_count": 1,
+  "built_at": "2026-12-24T18:43:48.939741+00:00",
+  "source_snapshot_at": "2026-12-24T18:43:44Z",
+  "snapshot_video_count": 2798,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "living_food",
-      "name": "Living Food / 食物拟人短剧",
-      "status": "仅候选/尚未确认新玩法",
-      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
-      "concept": "食物拟人化并说话/表演",
-      "input": "食物照片或文字描述",
-      "risk": "商标包装、音乐、童声和配音",
-      "caution": "标签只是类别线索，需验证是否是具体相同镜头/动作而非食物动画泛类",
-      "existing_before": null,
-      "previous_evidence_url": null,
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 1,
-      "independent_claimed_creator_count": 1,
-      "max_observed_views": 12981,
-      "first_observed_at": "2026-12-24T11:28:15Z",
-      "examples": [
-        {
-          "video_id": "7OJLmFO5N1Y",
-          "title": "🌮 When Food Comes Alive! 😂😍 | AI Generated Animation #shorts",
-          "url": "https://www.youtube.com/watch?v=7OJLmFO5N1Y",
-          "channel": "VISIONX AI",
-          "channel_id": "UCysCIJj_vdbsRwPyQqamVdw",
-          "published_at": "2026-12-23T13:25:26Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 12981,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字/标签自述AI",
-          "creative_claimed": true
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }

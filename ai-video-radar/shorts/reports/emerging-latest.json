@@ -1,61 +1,17 @@
 {
-  "generated_at": "2026-12-24T11:28:19.266234+00:00",
-  "source_snapshot_at": "2026-12-24T11:28:15Z",
-  "source_video_count": 2808,
-  "published_last_24h_with_channel": 170,
-  "shared_name_groups": 2,
-  "independent_claimed_and_same_action_candidates": 1,
+  "generated_at": "2026-12-24T18:43:49.055761+00:00",
+  "source_snapshot_at": "2026-12-24T18:43:44Z",
+  "source_video_count": 2798,
+  "published_last_24h_with_channel": 191,
+  "shared_name_groups": 4,
+  "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "jingle bell",
+      "anchor": "sheru bhai",
       "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [
-        "dance"
-      ],
-      "classification": "potential_same_action",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 88.0,
-      "examples": [
-        {
-          "title": "Jingle bell robot dance 🤖🔔 #christmas #dance #robot #robotdance #jinglebell #xmas #aidance #aigirl",
-          "channel": "AI Dreamer",
-          "channel_id": "UCX9d-Oc93UwHVnC5RzSHbyQ",
-          "url": "https://www.youtube.com/watch?v=kgyys5uUSZQ",
-          "published_at": "2026-12-23T21:00:22Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 28350,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "dance"
-          ]
-        },
-        {
-          "title": "Jingle Bell × Brazilian Dance 💃🔥 | Christmas Carnival Vibes | AI Bollywood Dance #Shorts",
-          "channel": "SushriSaanvi",
-          "channel_id": "UCJxMhQwpjjstTGt-XeEoc0Q",
-          "url": "https://www.youtube.com/watch?v=wCcFCJx4YCE",
-          "published_at": "2026-12-23T11:42:32Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 1509,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": [
-            "dance"
-          ]
-        }
-      ]
-    },
-    {
-      "anchor": "#christmas",
-      "anchor_type": "tag",
-      "unique_channels": 4,
-      "ai_claimed_channels": 2,
+      "unique_channels": 7,
+      "ai_claimed_channels": 3,
       "video_count": 7,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
@@ -64,55 +20,216 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "I really miss Noah! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters",
-          "channel": "𝐴𝑞𝑜𝑟𝑎",
-          "channel_id": "UCHVd3JL-e9Suext5oNVwgZg",
-          "url": "https://www.youtube.com/watch?v=2oKIZbv2KBs",
-          "published_at": "2026-12-23T18:07:58Z",
-          "first_seen_at": "2026-12-24T00:20:41Z",
-          "views": 6750827,
-          "observed_growth_per_hour": 427848.4,
+          "title": "Dyana 🦁|| Sheru bhai ki Sister || Viral AI Character transformation ||",
+          "channel": "Nach Basanti",
+          "channel_id": "UCQR3YrnpnZn0NhE_BzGvh_A",
+          "url": "https://www.youtube.com/watch?v=_4lVDTVYdL4",
+          "published_at": "2026-12-24T10:30:01Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 32702,
+          "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Shiva Cartoon with Sheru Bhai 🦁🔥| Shiva Charcters in Luxury Look | AI Transformation",
+          "channel": "Your Shivaman",
+          "channel_id": "UC18qXoYQRdritfxMWQr70Xw",
+          "url": "https://www.youtube.com/watch?v=Tu03sMEwJ2k",
+          "published_at": "2026-12-24T02:30:22Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 3280,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Get out of this house! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters",
-          "channel": "𝐴𝑞𝑜𝑟𝑎",
-          "channel_id": "UCHVd3JL-e9Suext5oNVwgZg",
-          "url": "https://www.youtube.com/watch?v=OdBiT_J1pFc",
-          "published_at": "2026-12-23T19:48:29Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 1465285,
+          "title": "😱🦁\"Shiva\"Characters In Real life With Sheru Bhai Shiva | Al   Transformation 🦁",
+          "channel": "Millu Funny Toons",
+          "channel_id": "UCSvGbHJL6oQIVvrObSdIc2g",
+          "url": "https://www.youtube.com/watch?v=5-gzeoWXn3k",
+          "published_at": "2026-12-24T11:30:27Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 2436,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
         {
-          "title": "I'm done with you, Bryce! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters",
-          "channel": "𝐴𝑞𝑜𝑟𝑎",
-          "channel_id": "UCHVd3JL-e9Suext5oNVwgZg",
-          "url": "https://www.youtube.com/watch?v=906cvDRMMhM",
-          "published_at": "2026-12-23T16:42:39Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 1354610,
+          "title": "🔥 Chikoo Aur Bunty In Sheru Bhai Style 🦁😎 | AI Transformation ✨",
+          "channel": "Official Uma_5c",
+          "channel_id": "UCb-cBLra12M6MDjBHeJXszQ",
+          "url": "https://www.youtube.com/watch?v=W2ti-tbWu5s",
+          "published_at": "2026-12-24T04:51:50Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 1920,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 6,
+      "ai_claimed_channels": 3,
+      "video_count": 6,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.17,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Shiva Cartoon All Characters in Mermaid Life 🧜‍♀️🫧😍|Magical Mermaid Transformation | #shiva ",
+          "channel": "Cartoon Life • 5.3M views • 8 hours ago... ",
+          "channel_id": "UC5rpXBniYkcr_1bhxwhUAog",
+          "url": "https://www.youtube.com/watch?v=KEQjvvBX5Bo",
+          "published_at": "2026-12-24T03:30:24Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 20143,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🤩Shiva All Characters in Wending Version | Ai Transformation",
+          "channel": "Cartoon Life 2.1M views 6 hours ago...",
+          "channel_id": "UCGkYKNVRakkIgU1iJ6v0plg",
+          "url": "https://www.youtube.com/watch?v=l0aYGzXxo_E",
+          "published_at": "2026-12-24T04:41:10Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 11560,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "You ruined my Christmas! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters",
-          "channel": "𝐴𝑞𝑜𝑟𝑎",
-          "channel_id": "UCHVd3JL-e9Suext5oNVwgZg",
-          "url": "https://www.youtube.com/watch?v=BgejxSJAWwU",
-          "published_at": "2026-12-23T12:10:44Z",
-          "first_seen_at": "2026-12-24T11:28:15Z",
-          "views": 1086881,
+          "title": "Masha & The Bear All Characters in RICH LIFE 😱| Real Life | AI Transformation",
+          "channel": "GOBIND OFFICIAL  186",
+          "channel_id": "UCjngPaXFFoq8dmj3pVLz-Cw",
+          "url": "https://www.youtube.com/watch?v=n1RJDXQWCpY",
+          "published_at": "2026-12-24T05:09:05Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 6629,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Rudra Cartoon All Characters in Little Baby Version | Cute Baby Transformation | AI Cartoon",
+          "channel": "Cartoon_ka_duniya",
+          "channel_id": "UC8RM5zke5P-AVT43OdED8Dg",
+          "url": "https://www.youtube.com/watch?v=b1jXk2cDMPU",
+          "published_at": "2026-12-24T04:30:38Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 2699,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": []
         }
       ]
+    },
+    {
+      "anchor": "masha character",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Masha cartoon character ka old man life😱🤯 || part 2 ||transformation Ai generated 🔥",
+          "channel": "R.D Rocks",
+          "channel_id": "UCHr1Ftgi62t5hCFrgOJJTsw",
+          "url": "https://www.youtube.com/watch?v=IfjNAqKn5SU",
+          "published_at": "2026-12-24T06:30:08Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 15011,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🥺❤️ Masha Cartoon Character Old Woman Life 😱 | AI Transformation 🔥 @ToonmoraX",
+          "channel": "ToonmiraX",
+          "channel_id": "UC6WKLSDHtX2PmYwsdJdHzig",
+          "url": "https://www.youtube.com/watch?v=Tjx0QhNdUdg",
+          "published_at": "2026-12-24T12:35:33Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 1750,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "luxury look",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Shiva Cartoon with Sheru Bhai 🦁🔥| Shiva Charcters in Luxury Look | AI Transformation",
+          "channel": "Your Shivaman",
+          "channel_id": "UC18qXoYQRdritfxMWQr70Xw",
+          "url": "https://www.youtube.com/watch?v=Tu03sMEwJ2k",
+          "published_at": "2026-12-24T02:30:22Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 3280,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🔥 Old Fortuner को मिला नया Luxury Look! 😍#Fortuner #CarTransformation #CarRestoration  #ViralShorts",
+          "channel": "Anurag AI Auto Lab",
+          "channel_id": "UCbqmKM4CasDo8A--50Nl4yg",
+          "url": "https://www.youtube.com/watch?v=bJ6LPu-S4jQ",
+          "published_at": "2026-12-24T02:31:53Z",
+          "first_seen_at": "2026-12-24T18:43:44Z",
+          "views": 3089,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
     }
   ],
-  "high_velocity_single_creator_watchlist": []
+  "high_velocity_single_creator_watchlist": [
+    {
+      "title": "Jesus in the Christmas Sky 🙏✨ #Shorts",
+      "channel": "SkyLume Moments",
+      "channel_id": "UCHfbTOxjHEzElCs_WgUS63g",
+      "url": "https://www.youtube.com/watch?v=FjkOZJKC6W8",
+      "published_at": "2026-12-24T01:00:32Z",
+      "first_seen_at": "2026-12-24T11:28:15Z",
+      "views": 130159,
+      "observed_growth_per_hour": 17238.8,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "jesus christmas sky",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    }
+  ]
 }

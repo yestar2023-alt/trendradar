@@ -1,9 +1,9 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-24 19:28
-- 数据库视频：2808；24小时内且有频道ID的非教程候选：170
-- 自动发现跨账号同名/同词线索：2
-- 其中“同名+共同动作词+至少2个AI自述账号”：1
+- 最新成功快照（北京）：2026-12-25 02:43
+- 数据库视频：2798；24小时内且有频道ID的非教程候选：191
+- 自动发现跨账号同名/同词线索：4
+- 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
 > **证据边界：** 自动挖掘的是“共同标题片段/标签”，不是视频画面或视觉内容的相似度。
@@ -13,35 +13,59 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. jingle bell
-
-- 初判：同名且有共同动作描述——优先人工比对镜头；历史快照里是否发现更早视频：未观察到（不等于新）
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：dance；主文案复用比例：50%；人工复核优先级分：88.0/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| AI Dreamer | [Jingle bell robot dance 🤖🔔 #christmas #dance #robot #robotdance #jinglebell #xmas #aidance #aigirl](https://www.youtube.com/watch?v=kgyys5uUSZQ) | 2026-12-24 05:00 | 2026-12-24 19:28 | 28350 | 待多次采样 | 作者文字自述AI |
-| SushriSaanvi | [Jingle Bell × Brazilian Dance 💃🔥 / Christmas Carnival Vibes / AI Bollywood Dance #Shorts](https://www.youtube.com/watch?v=wCcFCJx4YCE) | 2026-12-23 19:42 | 2026-12-24 19:28 | 1509 | 待多次采样 | 作者文字自述AI |
-
-### 2. #christmas
+### 1. sheru bhai
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：2；视频：7
+- 独立频道：7；其中AI文字自述频道：3；视频：7
 - 相同动作词：无；主文案复用比例：14%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| 𝐴𝑞𝑜𝑟𝑎 | [I really miss Noah! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters](https://www.youtube.com/watch?v=2oKIZbv2KBs) | 2026-12-24 02:07 | 2026-12-24 08:20 | 6750827 | 427,848.4 | AI制作未验证 |
-| 𝐴𝑞𝑜𝑟𝑎 | [Get out of this house! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters](https://www.youtube.com/watch?v=OdBiT_J1pFc) | 2026-12-24 03:48 | 2026-12-24 19:28 | 1465285 | 待多次采样 | AI制作未验证 |
-| 𝐴𝑞𝑜𝑟𝑎 | [I'm done with you, Bryce! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters](https://www.youtube.com/watch?v=906cvDRMMhM) | 2026-12-24 00:42 | 2026-12-24 19:28 | 1354610 | 待多次采样 | AI制作未验证 |
-| 𝐴𝑞𝑜𝑟𝑎 | [You ruined my Christmas! #aceakers #bryceparker #edit #christmas #kalogerasisters #kalogerassisters](https://www.youtube.com/watch?v=BgejxSJAWwU) | 2026-12-23 20:10 | 2026-12-24 19:28 | 1086881 | 待多次采样 | AI制作未验证 |
+| Nach Basanti | [Dyana 🦁// Sheru bhai ki Sister // Viral AI Character transformation //](https://www.youtube.com/watch?v=_4lVDTVYdL4) | 2026-12-24 18:30 | 2026-12-25 02:43 | 32702 | 待多次采样 | AI制作未验证 |
+| Your Shivaman | [Shiva Cartoon with Sheru Bhai 🦁🔥/ Shiva Charcters in Luxury Look / AI Transformation](https://www.youtube.com/watch?v=Tu03sMEwJ2k) | 2026-12-24 10:30 | 2026-12-25 02:43 | 3280 | 待多次采样 | 作者文字自述AI |
+| Millu Funny Toons | [😱🦁"Shiva"Characters In Real life With Sheru Bhai Shiva / Al   Transformation 🦁](https://www.youtube.com/watch?v=5-gzeoWXn3k) | 2026-12-24 19:30 | 2026-12-25 02:43 | 2436 | 待多次采样 | AI制作未验证 |
+| Official Uma_5c | [🔥 Chikoo Aur Bunty In Sheru Bhai Style 🦁😎 / AI Transformation ✨](https://www.youtube.com/watch?v=W2ti-tbWu5s) | 2026-12-24 12:51 | 2026-12-25 02:43 | 1920 | 待多次采样 | 作者文字自述AI |
+
+### 2. all characters
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：6；其中AI文字自述频道：3；视频：6
+- 相同动作词：无；主文案复用比例：17%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Cartoon Life • 5.3M views • 8 hours ago...  | [Shiva Cartoon All Characters in Mermaid Life 🧜‍♀️🫧😍/Magical Mermaid Transformation / #shiva ](https://www.youtube.com/watch?v=KEQjvvBX5Bo) | 2026-12-24 11:30 | 2026-12-25 02:43 | 20143 | 待多次采样 | AI制作未验证 |
+| Cartoon Life 2.1M views 6 hours ago... | [🤩Shiva All Characters in Wending Version / Ai Transformation](https://www.youtube.com/watch?v=l0aYGzXxo_E) | 2026-12-24 12:41 | 2026-12-25 02:43 | 11560 | 待多次采样 | 作者文字自述AI |
+| GOBIND OFFICIAL  186 | [Masha & The Bear All Characters in RICH LIFE 😱/ Real Life / AI Transformation](https://www.youtube.com/watch?v=n1RJDXQWCpY) | 2026-12-24 13:09 | 2026-12-25 02:43 | 6629 | 待多次采样 | 作者文字自述AI |
+| Cartoon_ka_duniya | [Rudra Cartoon All Characters in Little Baby Version / Cute Baby Transformation / AI Cartoon](https://www.youtube.com/watch?v=b1jXk2cDMPU) | 2026-12-24 12:30 | 2026-12-25 02:43 | 2699 | 待多次采样 | AI制作未验证 |
+
+### 3. masha character
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| R.D Rocks | [Masha cartoon character ka old man life😱🤯 // part 2 //transformation Ai generated 🔥](https://www.youtube.com/watch?v=IfjNAqKn5SU) | 2026-12-24 14:30 | 2026-12-25 02:43 | 15011 | 待多次采样 | 作者文字自述AI |
+| ToonmiraX | [🥺❤️ Masha Cartoon Character Old Woman Life 😱 / AI Transformation 🔥 @ToonmoraX](https://www.youtube.com/watch?v=Tjx0QhNdUdg) | 2026-12-24 20:35 | 2026-12-25 02:43 | 1750 | 待多次采样 | 作者文字自述AI |
+
+### 4. luxury look
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Your Shivaman | [Shiva Cartoon with Sheru Bhai 🦁🔥/ Shiva Charcters in Luxury Look / AI Transformation](https://www.youtube.com/watch?v=Tu03sMEwJ2k) | 2026-12-24 10:30 | 2026-12-25 02:43 | 3280 | 待多次采样 | 作者文字自述AI |
+| Anurag AI Auto Lab | [🔥 Old Fortuner को मिला नया Luxury Look! 😍#Fortuner #CarTransformation #CarRestoration  #ViralShorts](https://www.youtube.com/watch?v=bJ6LPu-S4jQ) | 2026-12-24 10:31 | 2026-12-25 02:43 | 3089 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
+| SkyLume Moments | [Jesus in the Christmas Sky 🙏✨ #Shorts](https://www.youtube.com/watch?v=FjkOZJKC6W8) | 10万级早期观察，不是爆款 | 2026-12-24 09:00 | 2026-12-24 19:28 | 130159 | 17,238.8 |
 
 ## 人工核验清单
 
