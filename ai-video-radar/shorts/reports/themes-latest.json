@@ -1,10 +1,120 @@
 {
-  "built_at": "2026-12-24T18:43:48.939741+00:00",
-  "source_snapshot_at": "2026-12-24T18:43:44Z",
-  "snapshot_video_count": 2798,
-  "named_theme_count": 0,
+  "built_at": "2026-12-25T00:14:53.176170+00:00",
+  "source_snapshot_at": "2026-12-25T00:14:49Z",
+  "snapshot_video_count": 2841,
+  "named_theme_count": 3,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [],
-  "unmatched_creative_candidates": []
+  "themes": [
+    {
+      "theme_id": "robot_girl",
+      "name": "Robot Girl Dance / 机械人偶跳舞",
+      "status": "仅候选/尚未确认新玩法",
+      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
+      "concept": "仿真人偶启动并跳舞",
+      "input": "成年人自有肖像或原创虚构角色",
+      "risk": "肖像、深伪误导与过度性化",
+      "caution": "同一作者连续发片不代表跨作者爆发，可能是真实拍摄/剪辑",
+      "existing_before": null,
+      "previous_evidence_url": null,
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 13817,
+      "first_observed_at": "2026-12-25T00:14:49Z",
+      "examples": [
+        {
+          "video_id": "73TmnLa2u5Q",
+          "title": "🤖🎀 Fluffy Hat AI Robot Doll Fried Chicken Dance! ⚡ ふわふわ帽子のAIロボット少女 #AI #RobotGirl #dance",
+          "url": "https://www.youtube.com/watch?v=73TmnLa2u5Q",
+          "channel": "Barbin.ili芭比",
+          "channel_id": "UCV6rVpeDc16dZXJf15fUUCQ",
+          "published_at": "2026-12-24T09:39:28Z",
+          "first_seen_at": "2026-12-25T00:14:49Z",
+          "views": 13817,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    },
+    {
+      "theme_id": "gangnam_trio",
+      "name": "Gangnam Style AI Dance / 三人轮流跳舞",
+      "status": "已有玩法/不算今日新词",
+      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
+      "concept": "三人轮流跟随舞蹈动作",
+      "input": "一至三张成年人授权照片",
+      "risk": "歌曲音乐版权与原舞蹈素材授权",
+      "caution": "商业生成器已经存在；不能把同歌的不同舞蹈自动合并为单一模板",
+      "existing_before": "2026-10-12",
+      "previous_evidence_url": "https://www.makeviral.ai/templates/gangnam-style-ai-dance",
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 31102,
+      "first_observed_at": "2026-12-25T00:14:49Z",
+      "examples": [
+        {
+          "video_id": "cxzQfdJjeUA",
+          "title": "Gangnam Style 😎 Who Still Remembers This Dance?! 🔥",
+          "url": "https://www.youtube.com/watch?v=cxzQfdJjeUA",
+          "channel": "NAugenschein",
+          "channel_id": "UCCA_PhQOQsGXluAAfiK2iMA",
+          "published_at": "2026-12-24T13:08:52Z",
+          "first_seen_at": "2026-12-25T00:14:49Z",
+          "views": 31102,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    },
+    {
+      "theme_id": "a2o_lite_neon",
+      "name": "A2O LITE NEON AI 双人舞蹈",
+      "status": "已有玩法/不算今日新词",
+      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
+      "concept": "替换NEON双人编舞原角色进行动作模仿",
+      "input": "两张获得授权的成年人照片或宠物照片",
+      "risk": "音乐、编舞、角色/艺人肖像与粉丝衍生作品授权",
+      "caution": "10月20日已有生成器教程；作者自标日期并非独立归档首发验证，不能称今天才出现",
+      "existing_before": "2026-10-20",
+      "previous_evidence_url": "https://www.summrs.com/blog/how-to-make-a2o-lite-neon-ai-dance-video",
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 3769,
+      "first_observed_at": "2026-12-25T00:14:49Z",
+      "examples": [
+        {
+          "video_id": "axsIlYqSHFo",
+          "title": "リアルver！ ♪ NEON / A2O LITE ♪ 踊ってみました🧡💚　#NEON #柑乃まか #まかピ #ダンス #踊ってみた #バーチャルダンサー #AI",
+          "url": "https://www.youtube.com/watch?v=axsIlYqSHFo",
+          "channel": "柑乃まか",
+          "channel_id": "UCb6e3Vjek7PI5Cs98DQWx9w",
+          "published_at": "2026-12-24T03:00:24Z",
+          "first_seen_at": "2026-12-25T00:14:49Z",
+          "views": 3769,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    }
+  ],
+  "unmatched_creative_candidates": [
+    {
+      "title": "AYAH BUBARIN PIKNIK, PADAHAL SUNGAINYA CUMA SEMATA KAKI #animasi #shorts #psikologi",
+      "url": "https://www.youtube.com/watch?v=jalhxw6i7Wk",
+      "views": 1657510,
+      "channel": "Rasya",
+      "first_seen_at": "2026-12-25T00:14:49Z",
+      "published_at": "2026-12-24T08:02:22Z",
+      "observed_growth_per_hour": null
+    }
+  ]
 }

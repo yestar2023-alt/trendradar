@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T18:43:49.055761+00:00",
-  "source_snapshot_at": "2026-12-24T18:43:44Z",
-  "source_video_count": 2798,
-  "published_last_24h_with_channel": 191,
+  "generated_at": "2026-12-25T00:14:53.319405+00:00",
+  "source_snapshot_at": "2026-12-25T00:14:49Z",
+  "source_video_count": 2841,
+  "published_last_24h_with_channel": 235,
   "shared_name_groups": 4,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
@@ -10,12 +10,12 @@
     {
       "anchor": "sheru bhai",
       "anchor_type": "phrase",
-      "unique_channels": 7,
-      "ai_claimed_channels": 3,
-      "video_count": 7,
+      "unique_channels": 8,
+      "ai_claimed_channels": 4,
+      "video_count": 8,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.14,
+      "near_duplicate_caption_fraction": 0.12,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
@@ -26,11 +26,25 @@
           "url": "https://www.youtube.com/watch?v=_4lVDTVYdL4",
           "published_at": "2026-12-24T10:30:01Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 32702,
-          "observed_growth_per_hour": null,
+          "views": 42233,
+          "observed_growth_per_hour": 1727.2,
           "ai_evidence": "AI制作未验证",
           "actions": [
             "transform"
+          ]
+        },
+        {
+          "title": "Sheru bhai romantic dance #viral #minecraft #viralvideo #viralshorts #ai #aivideo",
+          "channel": "lengthyboylength",
+          "channel_id": "UCSqCaRv2Zg5FLYRUDGm4USA",
+          "url": "https://www.youtube.com/watch?v=F233Z2efDqQ",
+          "published_at": "2026-12-24T06:19:42Z",
+          "first_seen_at": "2026-12-25T00:14:49Z",
+          "views": 7363,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "dance"
           ]
         },
         {
@@ -40,8 +54,8 @@
           "url": "https://www.youtube.com/watch?v=Tu03sMEwJ2k",
           "published_at": "2026-12-24T02:30:22Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 3280,
-          "observed_growth_per_hour": null,
+          "views": 3517,
+          "observed_growth_per_hour": 42.9,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -52,21 +66,9 @@
           "url": "https://www.youtube.com/watch?v=5-gzeoWXn3k",
           "published_at": "2026-12-24T11:30:27Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 2436,
-          "observed_growth_per_hour": null,
+          "views": 2717,
+          "observed_growth_per_hour": 50.9,
           "ai_evidence": "AI制作未验证",
-          "actions": []
-        },
-        {
-          "title": "🔥 Chikoo Aur Bunty In Sheru Bhai Style 🦁😎 | AI Transformation ✨",
-          "channel": "Official Uma_5c",
-          "channel_id": "UCb-cBLra12M6MDjBHeJXszQ",
-          "url": "https://www.youtube.com/watch?v=W2ti-tbWu5s",
-          "published_at": "2026-12-24T04:51:50Z",
-          "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 1920,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
@@ -90,8 +92,8 @@
           "url": "https://www.youtube.com/watch?v=KEQjvvBX5Bo",
           "published_at": "2026-12-24T03:30:24Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 20143,
-          "observed_growth_per_hour": null,
+          "views": 21089,
+          "observed_growth_per_hour": 171.4,
           "ai_evidence": "AI制作未验证",
           "actions": [
             "transform"
@@ -104,8 +106,8 @@
           "url": "https://www.youtube.com/watch?v=l0aYGzXxo_E",
           "published_at": "2026-12-24T04:41:10Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 11560,
-          "observed_growth_per_hour": null,
+          "views": 12276,
+          "observed_growth_per_hour": 129.8,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -116,8 +118,8 @@
           "url": "https://www.youtube.com/watch?v=n1RJDXQWCpY",
           "published_at": "2026-12-24T05:09:05Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 6629,
-          "observed_growth_per_hour": null,
+          "views": 7147,
+          "observed_growth_per_hour": 93.9,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -128,8 +130,8 @@
           "url": "https://www.youtube.com/watch?v=b1jXk2cDMPU",
           "published_at": "2026-12-24T04:30:38Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 2699,
-          "observed_growth_per_hour": null,
+          "views": 3011,
+          "observed_growth_per_hour": 56.5,
           "ai_evidence": "AI制作未验证",
           "actions": []
         }
@@ -154,8 +156,8 @@
           "url": "https://www.youtube.com/watch?v=IfjNAqKn5SU",
           "published_at": "2026-12-24T06:30:08Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 15011,
-          "observed_growth_per_hour": null,
+          "views": 15288,
+          "observed_growth_per_hour": 50.2,
           "ai_evidence": "作者文字自述AI",
           "actions": [
             "transform"
@@ -168,8 +170,8 @@
           "url": "https://www.youtube.com/watch?v=Tjx0QhNdUdg",
           "published_at": "2026-12-24T12:35:33Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 1750,
-          "observed_growth_per_hour": null,
+          "views": 3607,
+          "observed_growth_per_hour": 336.5,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -194,8 +196,8 @@
           "url": "https://www.youtube.com/watch?v=Tu03sMEwJ2k",
           "published_at": "2026-12-24T02:30:22Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 3280,
-          "observed_growth_per_hour": null,
+          "views": 3517,
+          "observed_growth_per_hour": 42.9,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -206,8 +208,8 @@
           "url": "https://www.youtube.com/watch?v=bJ6LPu-S4jQ",
           "published_at": "2026-12-24T02:31:53Z",
           "first_seen_at": "2026-12-24T18:43:44Z",
-          "views": 3089,
-          "observed_growth_per_hour": null,
+          "views": 3197,
+          "observed_growth_per_hour": 19.6,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -216,20 +218,54 @@
   ],
   "high_velocity_single_creator_watchlist": [
     {
+      "title": "The goat of dancing and streamiong . Red carpet ai meme streamers Doomsday Gta6 Lucia edit",
+      "channel": "somethingaasdad",
+      "channel_id": "UCY83OkwiiyIbPyqkhXeSgLQ",
+      "url": "https://www.youtube.com/watch?v=8M5QUaZErKY",
+      "published_at": "2026-12-24T04:59:50Z",
+      "first_seen_at": "2026-12-24T18:43:44Z",
+      "views": 318928,
+      "observed_growth_per_hour": 40011.7,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [
+        "dance"
+      ],
+      "suggested_search_phrase_unverified": "streamiong red carpet streamers",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
       "title": "Jesus in the Christmas Sky 🙏✨ #Shorts",
       "channel": "SkyLume Moments",
       "channel_id": "UCHfbTOxjHEzElCs_WgUS63g",
       "url": "https://www.youtube.com/watch?v=FjkOZJKC6W8",
       "published_at": "2026-12-24T01:00:32Z",
       "first_seen_at": "2026-12-24T11:28:15Z",
-      "views": 130159,
-      "observed_growth_per_hour": 17238.8,
+      "views": 337497,
+      "observed_growth_per_hour": 37574.5,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "jesus christmas sky",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "AYAH BUBARIN PIKNIK, PADAHAL SUNGAINYA CUMA SEMATA KAKI #animasi #shorts #psikologi",
+      "channel": "Rasya",
+      "channel_id": "UC5m6X1tTHmnwO2bap9ADwLw",
+      "url": "https://www.youtube.com/watch?v=jalhxw6i7Wk",
+      "published_at": "2026-12-24T08:02:22Z",
+      "first_seen_at": "2026-12-25T00:14:49Z",
+      "views": 1657510,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "bubarin piknik padahal sungainya",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "百万播放候选，仍需验证AI"
     }
   ]
 }
