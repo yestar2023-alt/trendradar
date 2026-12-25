@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-25T00:14:53.176170+00:00",
-  "source_snapshot_at": "2026-12-25T00:14:49Z",
-  "snapshot_video_count": 2841,
-  "named_theme_count": 3,
+  "built_at": "2026-12-25T06:21:00.064405+00:00",
+  "source_snapshot_at": "2026-12-25T06:20:56Z",
+  "snapshot_video_count": 2875,
+  "named_theme_count": 2,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
   "themes": [
@@ -21,7 +21,7 @@
       "channel_count": 1,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 13817,
+      "max_observed_views": 18316,
       "first_observed_at": "2026-12-25T00:14:49Z",
       "examples": [
         {
@@ -32,8 +32,8 @@
           "channel_id": "UCV6rVpeDc16dZXJf15fUUCQ",
           "published_at": "2026-12-24T09:39:28Z",
           "first_seen_at": "2026-12-25T00:14:49Z",
-          "views": 13817,
-          "observed_growth_per_hour": null,
+          "views": 18316,
+          "observed_growth_per_hour": 737.3,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
         }
@@ -54,7 +54,7 @@
       "channel_count": 1,
       "claimed_ai_creations": 0,
       "independent_claimed_creator_count": 0,
-      "max_observed_views": 31102,
+      "max_observed_views": 51198,
       "first_observed_at": "2026-12-25T00:14:49Z",
       "examples": [
         {
@@ -65,41 +65,8 @@
           "channel_id": "UCCA_PhQOQsGXluAAfiK2iMA",
           "published_at": "2026-12-24T13:08:52Z",
           "first_seen_at": "2026-12-25T00:14:49Z",
-          "views": 31102,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        }
-      ]
-    },
-    {
-      "theme_id": "a2o_lite_neon",
-      "name": "A2O LITE NEON AI 双人舞蹈",
-      "status": "已有玩法/不算今日新词",
-      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
-      "concept": "替换NEON双人编舞原角色进行动作模仿",
-      "input": "两张获得授权的成年人照片或宠物照片",
-      "risk": "音乐、编舞、角色/艺人肖像与粉丝衍生作品授权",
-      "caution": "10月20日已有生成器教程；作者自标日期并非独立归档首发验证，不能称今天才出现",
-      "existing_before": "2026-10-20",
-      "previous_evidence_url": "https://www.summrs.com/blog/how-to-make-a2o-lite-neon-ai-dance-video",
-      "videos": 1,
-      "channel_count": 1,
-      "claimed_ai_creations": 0,
-      "independent_claimed_creator_count": 0,
-      "max_observed_views": 3769,
-      "first_observed_at": "2026-12-25T00:14:49Z",
-      "examples": [
-        {
-          "video_id": "axsIlYqSHFo",
-          "title": "リアルver！ ♪ NEON / A2O LITE ♪ 踊ってみました🧡💚　#NEON #柑乃まか #まかピ #ダンス #踊ってみた #バーチャルダンサー #AI",
-          "url": "https://www.youtube.com/watch?v=axsIlYqSHFo",
-          "channel": "柑乃まか",
-          "channel_id": "UCb6e3Vjek7PI5Cs98DQWx9w",
-          "published_at": "2026-12-24T03:00:24Z",
-          "first_seen_at": "2026-12-25T00:14:49Z",
-          "views": 3769,
-          "observed_growth_per_hour": null,
+          "views": 51198,
+          "observed_growth_per_hour": 3293.4,
           "ai_evidence": "AI制作未核实",
           "creative_claimed": false
         }
@@ -110,10 +77,28 @@
     {
       "title": "AYAH BUBARIN PIKNIK, PADAHAL SUNGAINYA CUMA SEMATA KAKI #animasi #shorts #psikologi",
       "url": "https://www.youtube.com/watch?v=jalhxw6i7Wk",
-      "views": 1657510,
+      "views": 2285930,
       "channel": "Rasya",
       "first_seen_at": "2026-12-25T00:14:49Z",
       "published_at": "2026-12-24T08:02:22Z",
+      "observed_growth_per_hour": 102986.8
+    },
+    {
+      "title": "🚂 Chipkali Express mein policewala tamatar par phisal gaya\\! 😂 \\#shorts \\#cartoonvideo \\#shortsfeed",
+      "url": "https://www.youtube.com/watch?v=Kv5LLDfRSA8",
+      "views": 2265587,
+      "channel": "Anil",
+      "first_seen_at": "2026-12-25T06:20:56Z",
+      "published_at": "2026-12-24T12:41:32Z",
+      "observed_growth_per_hour": null
+    },
+    {
+      "title": "Picking Up the Baby Octopus Turned Costly! 😭💔 #Shorts #Viral #AIAnimation #Emotional",
+      "url": "https://www.youtube.com/watch?v=ZlwyBln32Dk",
+      "views": 1128595,
+      "channel": "Monika art",
+      "first_seen_at": "2026-12-25T06:20:56Z",
+      "published_at": "2026-12-24T12:31:13Z",
       "observed_growth_per_hour": null
     }
   ]
