@@ -1,8 +1,8 @@
 # AI Shorts 新玩法归组与独立模仿证据（自动候选）
 
-- 数据时间（北京）：2026-12-25 23:43
+- 数据时间（北京）：2026-12-26 05:18
 - 本次由已有 YouTube Data API 视频快照分组；没有新增 API 查询
-- 保存的历史状态池：2841 条；仅使用最近24小时发布的视频归组为 0 个主题
+- 保存的历史状态池：2896 条；仅使用最近24小时发布的视频归组为 0 个主题
 - 有两个及以上独立账号文字自述AI的**候选主题**：0（不等于同一玩法的模仿已证实）
 - 经核实真正新关键词：**0（自动分类器不能确认新SEO词）**
 
@@ -17,7 +17,8 @@
 
 | 原视频 | 频道 | 播放量 | 观测增速/时 |
 |---|---|---:|---:|
-| — | — | — | — |
+| [Can I Survive This Insane Rooftop Run? 🏃🔥#crazygameplay #aianimation](https://www.youtube.com/watch?v=NzpNop1xDuc) | Naxora Gaming  | 2525119 | 待多次采样 |
+| [#ai #aivideo #aishorts #aianimation #funny #fyp #funny #foryou #page #snake #greensnak #babysnake](https://www.youtube.com/watch?v=hXZTrXK1uSE) | ℣ɪᴘ᭄ʀᴏꜱʜꫝɴᥫ᭡ 07 | 1304269 | 待多次采样 |
 
 ## 当天是否可以建站？
 
