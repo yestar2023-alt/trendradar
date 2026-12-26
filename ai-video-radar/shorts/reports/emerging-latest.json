@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T14:53:59.313105+00:00",
-  "source_snapshot_at": "2026-12-26T14:53:55Z",
-  "source_video_count": 2754,
-  "published_last_24h_with_channel": 213,
-  "shared_name_groups": 4,
+  "generated_at": "2026-12-26T20:07:36.964177+00:00",
+  "source_snapshot_at": "2026-12-26T20:07:32Z",
+  "source_video_count": 2774,
+  "published_last_24h_with_channel": 241,
+  "shared_name_groups": 7,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
@@ -26,8 +26,8 @@
           "url": "https://www.youtube.com/watch?v=bmRX2AmkN04",
           "published_at": "2026-12-26T00:00:37Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 18027,
-          "observed_growth_per_hour": null,
+          "views": 18073,
+          "observed_growth_per_hour": 8.8,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -38,8 +38,8 @@
           "url": "https://www.youtube.com/watch?v=KPxDsKe9cOs",
           "published_at": "2026-12-26T00:35:04Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 1416,
-          "observed_growth_per_hour": null,
+          "views": 1425,
+          "observed_growth_per_hour": 1.7,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -58,7 +58,57 @@
       ]
     },
     {
-      "anchor": "#christmas",
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 3,
+      "ai_claimed_channels": 2,
+      "video_count": 3,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.33,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "AI video the sheru bhai 🙂🦁#shorts #viral #ytshorts #youtubeshorts #ai",
+          "channel": "Vivek Sahani",
+          "channel_id": "UCvl5XGRkIvQ5LunCW2v0D4g",
+          "url": "https://www.youtube.com/watch?v=Vwc1IwyWf0k",
+          "published_at": "2026-12-26T03:06:21Z",
+          "first_seen_at": "2026-12-26T20:07:32Z",
+          "views": 2039,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Sheru bhai Aur sapwa Ka trend gaya ab Bajrangbali ka train hai Jay❤️❤️",
+          "channel": "sheru_bhai 🦁",
+          "channel_id": "UCNV8rMo_lNK_KfvbQUK-thw",
+          "url": "https://www.youtube.com/watch?v=t5PujX4qejU",
+          "published_at": "2026-12-25T23:15:02Z",
+          "first_seen_at": "2026-12-26T05:51:34Z",
+          "views": 42,
+          "observed_growth_per_hour": 2.2,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Sheru bhai ka song #ai # Sheru bhai ka video # trend video# milian #YouTubeShorts#FunnyReels",
+          "channel": "@body_ Toon_editor",
+          "channel_id": "UCFeuh8Vl3v2gs-4fY9v5WUA",
+          "url": "https://www.youtube.com/watch?v=GZGPipCX4Ao",
+          "published_at": "2026-12-26T04:15:04Z",
+          "first_seen_at": "2026-12-26T05:51:34Z",
+          "views": 4,
+          "observed_growth_per_hour": 0.1,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#motivation",
       "anchor_type": "tag",
       "unique_channels": 3,
       "ai_claimed_channels": 2,
@@ -70,17 +120,55 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "Which Countries Celebrate Christmas? 🎄🤯 World’s Christmas Map 🗺️",
-          "channel": "GeoGlobeTales",
-          "channel_id": "UCPKVNqfbunZCkbvjBgf6CdA",
-          "url": "https://www.youtube.com/watch?v=o3E4CwRpdHo",
-          "published_at": "2026-12-25T16:05:40Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 2190270,
+          "title": "You'll Never Be Ready",
+          "channel": "SetMindsetVisuals",
+          "channel_id": "UCuMsclwAQJB432ktsonY52w",
+          "url": "https://www.youtube.com/watch?v=wYdSwJl5uBs",
+          "published_at": "2026-12-25T21:13:47Z",
+          "first_seen_at": "2026-12-26T20:07:32Z",
+          "views": 3089786,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
+        {
+          "title": "Ai video #viral #trendingshorts #motivation #fyp",
+          "channel": "sahil kumar",
+          "channel_id": "UC9ttCdjONLvx_f04drk-NYw",
+          "url": "https://www.youtube.com/watch?v=_6Hu2Y5VqtU",
+          "published_at": "2026-12-26T11:14:44Z",
+          "first_seen_at": "2026-12-26T20:07:32Z",
+          "views": 1292,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "beautiful lines🌷💞# #ai #writtenbysayr #trending #love #viral #motivation #aivideo #sayri #love #yt",
+          "channel": "Ai content videos",
+          "channel_id": "UCnf2dUO7afUDjOrMNOLOVHA",
+          "url": "https://www.youtube.com/watch?v=3SK1NTRl1nU",
+          "published_at": "2026-12-26T00:24:44Z",
+          "first_seen_at": "2026-12-26T05:51:34Z",
+          "views": 8,
+          "observed_growth_per_hour": 0.4,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#christmas",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
         {
           "title": "AI Animation Vs Human Animation #christmas #santaclaus #animation #anime #shorts",
           "channel": "Buppy",
@@ -88,8 +176,8 @@
           "url": "https://www.youtube.com/watch?v=8RfV9ADGZpQ",
           "published_at": "2026-12-26T00:35:42Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 71279,
-          "observed_growth_per_hour": null,
+          "views": 99425,
+          "observed_growth_per_hour": 5384.8,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -100,7 +188,45 @@
           "url": "https://www.youtube.com/watch?v=gaHKucDEE2w",
           "published_at": "2026-12-25T23:00:16Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 6125,
+          "views": 8235,
+          "observed_growth_per_hour": 403.7,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#drawing",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "AI video for Artists 🎨..Ammi said apna drawing ..,..#shorts #aivideo #viral #trending #drawing #art",
+          "channel": "All Rounder Talent 🤗",
+          "channel_id": "UCsxKufjAct5-bNZ1HILjECg",
+          "url": "https://www.youtube.com/watch?v=mz8CGsIAk6c",
+          "published_at": "2026-12-26T13:42:19Z",
+          "first_seen_at": "2026-12-26T20:07:32Z",
+          "views": 2470,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "#ai #trendingshorts #trecter #drawing #driving #driver #viral #aivideo #aishorts #trend",
+          "channel": "ÅJAY sangiya 💞💯",
+          "channel_id": "UC0ZRqT1iYpp_19jXItyTpkA",
+          "url": "https://www.youtube.com/watch?v=Ag-nzsnMDsI",
+          "published_at": "2026-12-26T15:05:58Z",
+          "first_seen_at": "2026-12-26T20:07:32Z",
+          "views": 1498,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -126,8 +252,8 @@
           "url": "https://www.youtube.com/watch?v=Kk9W4HHMF-k",
           "published_at": "2026-12-26T05:07:44Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 2070,
-          "observed_growth_per_hour": null,
+          "views": 2599,
+          "observed_growth_per_hour": 101.2,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -138,8 +264,8 @@
           "url": "https://www.youtube.com/watch?v=ufnlGLOHp5U",
           "published_at": "2026-12-26T01:18:19Z",
           "first_seen_at": "2026-12-26T05:51:34Z",
-          "views": 1329,
-          "observed_growth_per_hour": 34.5,
+          "views": 1335,
+          "observed_growth_per_hour": 1.1,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -164,8 +290,8 @@
           "url": "https://www.youtube.com/watch?v=bmRX2AmkN04",
           "published_at": "2026-12-26T00:00:37Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 18027,
-          "observed_growth_per_hour": null,
+          "views": 18073,
+          "observed_growth_per_hour": 8.8,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -176,8 +302,8 @@
           "url": "https://www.youtube.com/watch?v=KPxDsKe9cOs",
           "published_at": "2026-12-26T00:35:04Z",
           "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 1416,
-          "observed_growth_per_hour": null,
+          "views": 1425,
+          "observed_growth_per_hour": 1.7,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -186,30 +312,14 @@
   ],
   "high_velocity_single_creator_watchlist": [
     {
-      "title": "Ben 10k Bio Vs Thragg #ben10 #Thragg #Anime #AI #aianimation",
-      "channel": "Renzity",
-      "channel_id": "UCa9e3G9lQQk2ytn8JArOEOw",
-      "url": "https://www.youtube.com/watch?v=w5ERDn6LYM8",
-      "published_at": "2026-12-25T15:57:31Z",
-      "first_seen_at": "2026-12-26T14:53:55Z",
-      "views": 575082,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "ben 10k bio thragg",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
       "title": "A Mother's Last Hope! 😱💔 #shorts #viral #aianimation #trending #clayanimation",
       "channel": "Monika art",
       "channel_id": "UChDf9XA60By2g1l2wsjH03A",
       "url": "https://www.youtube.com/watch?v=ye7-QmomUk8",
       "published_at": "2026-12-26T00:30:31Z",
       "first_seen_at": "2026-12-26T14:53:55Z",
-      "views": 567302,
-      "observed_growth_per_hour": null,
+      "views": 643371,
+      "observed_growth_per_hour": 14553.2,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "mother last hope",
@@ -224,8 +334,8 @@
       "url": "https://www.youtube.com/watch?v=a9_Zal9s_t0",
       "published_at": "2026-12-25T20:16:43Z",
       "first_seen_at": "2026-12-26T14:53:55Z",
-      "views": 213822,
-      "observed_growth_per_hour": null,
+      "views": 249845,
+      "observed_growth_per_hour": 6891.8,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
       "suggested_search_phrase_unverified": "hit him sleep then",
