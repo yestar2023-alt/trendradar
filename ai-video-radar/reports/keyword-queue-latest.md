@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-25**
+Report date: **2026-12-26**
 
-- URL rows reviewed: **125**
-- Distinct URL observations: **125**
-- Keyword candidates preserved (including earlier scans): **4934**
-- Keywords without verified Trends evidence: **4934**
+- URL rows reviewed: **75**
+- Distinct URL observations: **75**
+- Keyword candidates preserved (including earlier scans): **4986**
+- Keywords without verified Trends evidence: **4986**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,6 +13,9 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **sini dekat aku ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/sini-dekat-aku-ai-trend
+- **randy dance ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/randy-dance-ai-trend
+- **passport control ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/passport-control-ai-trend
 - **lalala pipipi ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/lalala-pipipi-ai-trend
 - **human printer ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/human-printer-ai-trend
 - **bad boys reggie scene ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/bad-boys-reggie-scene-ai-trend
@@ -30,6 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **dez and troy ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/dez-and-troy-ai-trend
 - **dancing chihuahua ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/dancing-chihuahua-ai-trend
 - **cat transition ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/cat-transition-ai-trend
-- **aprovecha que estoy soltero ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.media.io/ai/explore/zone/aprovecha-que-estoy-soltero-ai-trend
-- **analog horror ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/analog-horror-ai-trend
-- **show you off ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/show-you-off-ai-trend

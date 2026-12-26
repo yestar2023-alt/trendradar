@@ -1,11 +1,110 @@
 {
-  "checked_date": "2026-12-25",
-  "input_url_rows": 125,
-  "unique_urls_in_batch": 125,
-  "audited_url_rows": 125,
-  "unique_keywords_in_ledger": 4934,
-  "pending_trends": 4934,
+  "checked_date": "2026-12-26",
+  "input_url_rows": 75,
+  "unique_urls_in_batch": 75,
+  "audited_url_rows": 75,
+  "unique_keywords_in_ledger": 4986,
+  "pending_trends": 4986,
   "keywords": {
+    "sini dekat aku ai trend": {
+      "keyword": "sini dekat aku ai trend",
+      "first_observed_date": "2026-12-22",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/sini-dekat-aku-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-22",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://www.media.io/ai/explore/zone/sini-dekat-aku-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/sini-dekat-aku-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "randy dance ai trend": {
+      "keyword": "randy dance ai trend",
+      "first_observed_date": "2026-12-23",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/randy-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-23",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://www.media.io/ai/explore/zone/randy-dance-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/randy-dance-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "passport control ai trend": {
+      "keyword": "passport control ai trend",
+      "first_observed_date": "2026-12-22",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/passport-control-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-22",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://www.media.io/ai/explore/zone/passport-control-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/passport-control-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "lalala pipipi ai trend": {
       "keyword": "lalala pipipi ai trend",
       "first_observed_date": "2026-12-20",
@@ -1095,6 +1194,266 @@
         }
       ]
     },
+    "you will never glow up trend": {
+      "keyword": "you will never glow up trend",
+      "first_observed_date": "2026-12-24",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/you-will-never-glow-up-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-24",
+          "channel": "listing"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/you-will-never-glow-up-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "westminster thrust ensemble ai": {
+      "keyword": "westminster thrust ensemble ai",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/westminster-thrust-ensemble-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/westminster-thrust-ensemble-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "warm k trap ai trend": {
+      "keyword": "warm k trap ai trend",
+      "first_observed_date": "2026-12-24",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/warm-k-trap-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-24",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://www.media.io/ai/explore/zone/warm-k-trap-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "vishu editz": {
+      "keyword": "vishu editz",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/vishu-editz",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/vishu-editz",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "teri shoshon mein ai trend": {
+      "keyword": "teri shoshon mein ai trend",
+      "first_observed_date": "2026-12-07",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/teri-shoshon-mein-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-07",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://www.media.io/ai/explore/zone/teri-shoshon-mein-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pink shirt snow dance ai": {
+      "keyword": "pink shirt snow dance ai",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/pink-shirt-snow-dance-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/pink-shirt-snow-dance-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "lord shiva helicopter milk abhishek ai video": {
+      "keyword": "lord shiva helicopter milk abhishek ai video",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/lord-shiva-helicopter-milk-abhishek-ai-video",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/lord-shiva-helicopter-milk-abhishek-ai-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "kemusan dance ai": {
+      "keyword": "kemusan dance ai",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/kemusan-dance-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/kemusan-dance-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "drunk lion ai trend": {
+      "keyword": "drunk lion ai trend",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/drunk-lion-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/drunk-lion-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "closer running dance ai trend": {
+      "keyword": "closer running dance ai trend",
+      "first_observed_date": "2026-12-24",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/closer-running-dance-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-24",
+          "channel": "listing"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/closer-running-dance-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "well well well evil cat ai trend": {
       "keyword": "well well well evil cat ai trend",
       "first_observed_date": "2026-12-23",
@@ -1147,32 +1506,6 @@
         }
       ]
     },
-    "sini dekat aku ai trend": {
-      "keyword": "sini dekat aku ai trend",
-      "first_observed_date": "2026-12-22",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral",
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/sini-dekat-aku-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-22",
-          "channel": "sitemap"
-        },
-        {
-          "url": "https://www.media.io/ai/explore/zone/sini-dekat-aku-ai-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "shayari ai video generator": {
       "keyword": "shayari ai video generator",
       "first_observed_date": "2026-12-23",
@@ -1194,58 +1527,6 @@
         {
           "url": "https://dreamina.capcut.com/ai-video/shayari-ai-video-generator",
           "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "randy dance ai trend": {
-      "keyword": "randy dance ai trend",
-      "first_observed_date": "2026-12-23",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral",
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/randy-dance-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-23",
-          "channel": "sitemap"
-        },
-        {
-          "url": "https://www.media.io/ai/explore/zone/randy-dance-ai-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "passport control ai trend": {
-      "keyword": "passport control ai trend",
-      "first_observed_date": "2026-12-22",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral",
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/passport-control-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-22",
-          "channel": "sitemap"
-        },
-        {
-          "url": "https://www.media.io/ai/explore/zone/passport-control-ai-trend",
-          "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
         }
@@ -5567,10 +5848,181 @@
         }
       ]
     },
-    "you will never glow up trend": {
-      "keyword": "you will never glow up trend",
-      "first_observed_date": "2026-12-24",
-      "last_observed_date": "2026-12-25",
+    "youtube chapter generator": {
+      "keyword": "youtube chapter generator",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/youtube-chapter-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "listing"
+        }
+      ]
+    },
+    "vertical photo to widescreen video": {
+      "keyword": "vertical photo to widescreen video",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/vertical-photo-to-widescreen-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "ugc video generators reference style": {
+      "keyword": "ugc video generators reference style",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ugc-video-generators-reference-style",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "two speaker dubbing tools": {
+      "keyword": "two speaker dubbing tools",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/two-speaker-dubbing-tools",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "time lapse from two photos same view": {
+      "keyword": "time lapse from two photos same view",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/time-lapse-from-two-photos-same-view",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "text animation over moving footage": {
+      "keyword": "text animation over moving footage",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/text-animation-over-moving-footage",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "stream overlay tools animated start brb end screens": {
+      "keyword": "stream overlay tools animated start brb end screens",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/stream-overlay-tools-animated-start-brb-end-screens",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "stop motion product reveal": {
+      "keyword": "stop motion product reveal",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/stop-motion-product-reveal",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "spokesperson tools for prerecorded narration": {
+      "keyword": "spokesperson tools for prerecorded narration",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/spokesperson-tools-for-prerecorded-narration",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "snapchat recap 2026 ai": {
+      "keyword": "snapchat recap 2026 ai",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
       "review_status": "PENDING_TRENDS_VERIFICATION",
       "trends_status": "NOT_CHECKED",
       "serp_status": "NOT_CHECKED",
@@ -5579,10 +6031,998 @@
       ],
       "evidence": [
         {
-          "url": "https://www.media.io/ai/explore/zone/you-will-never-glow-up-trend",
+          "url": "https://www.media.io/ai/explore/zone/snapchat-recap-2026-ai",
           "source": "Media.io",
-          "first_observed_date": "2026-12-24",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "slow drip effect": {
+      "keyword": "slow drip effect",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/slow-drip-effect",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
           "channel": "listing"
+        }
+      ]
+    },
+    "single ladies dance": {
+      "keyword": "single ladies dance",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/single-ladies-dance",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "shero test ref2video html": {
+      "keyword": "shero test ref2video html",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai-tools/shero-test-ref2video.html",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "shero test html": {
+      "keyword": "shero test html",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai-tools/shero-test.html",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "seedance free eligibility by version": {
+      "keyword": "seedance free eligibility by version",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/seedance-free-eligibility-by-version",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "seedance 2 6 prompts html": {
+      "keyword": "seedance 2 6 prompts html",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai-prompts/seedance-2-6-prompts.html",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "rollin n controllin freestyle dance": {
+      "keyword": "rollin n controllin freestyle dance",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/rollin-n-controllin-freestyle-dance",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "remove object moving camera parallax": {
+      "keyword": "remove object moving camera parallax",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/remove-object-moving-camera-parallax",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "photo with lyrics": {
+      "keyword": "photo with lyrics",
+      "first_observed_date": "2026-11-21",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/explore/photo-with-lyrics",
+          "source": "CapCut Trending",
+          "first_observed_date": "2026-11-21",
+          "channel": "listing"
+        }
+      ]
+    },
+    "night scan effect": {
+      "keyword": "night scan effect",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/night-scan-effect",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "nerf championship fall 2026 league ai": {
+      "keyword": "nerf championship fall 2026 league ai",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/nerf-championship-fall-2026-league-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "my name is richard ai recorder trend": {
+      "keyword": "my name is richard ai recorder trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/my-name-is-richard-ai-recorder-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "music visualizer": {
+      "keyword": "music visualizer",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/music-visualizer",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "listing"
+        }
+      ]
+    },
+    "mp3 to music video preview": {
+      "keyword": "mp3 to music video preview",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/mp3-to-music-video-preview",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "movie trailer generators from story outline": {
+      "keyword": "movie trailer generators from story outline",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/movie-trailer-generators-from-story-outline",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "motion graphics three step explainer": {
+      "keyword": "motion graphics three step explainer",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/motion-graphics-three-step-explainer",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "localization tools for different dialogue lengths": {
+      "keyword": "localization tools for different dialogue lengths",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/localization-tools-for-different-dialogue-lengths",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "incursion upside down world effect": {
+      "keyword": "incursion upside down world effect",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/incursion-upside-down-world-effect",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "hi people i have good news ai trend": {
+      "keyword": "hi people i have good news ai trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/hi-people-i-have-good-news-ai-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "hero turn ai video": {
+      "keyword": "hero turn ai video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/hero-turn-ai-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "google flow ai video generator free": {
+      "keyword": "google flow ai video generator free",
+      "first_observed_date": "2026-11-13",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/google-flow-ai-video-generator-free",
+          "source": "Dreamina",
+          "first_observed_date": "2026-11-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "google ai eye animation trend": {
+      "keyword": "google ai eye animation trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/google-ai-eye-animation-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "freelance lifestyle reel": {
+      "keyword": "freelance lifestyle reel",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/freelance-lifestyle-reel",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "free video delivery rights and watermarks": {
+      "keyword": "free video delivery rights and watermarks",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-video-delivery-rights-and-watermarks",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "feed the cat ai video": {
+      "keyword": "feed the cat ai video",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/feed-the-cat-ai-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "facebook ad generators for video openings": {
+      "keyword": "facebook ad generators for video openings",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/facebook-ad-generators-for-video-openings",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "eye zoom transition": {
+      "keyword": "eye zoom transition",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/eye-zoom-transition",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "entering 2027 meme ai video": {
+      "keyword": "entering 2027 meme ai video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/entering-2027-meme-ai-video",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "dig in the light ai baby dance trend": {
+      "keyword": "dig in the light ai baby dance trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/dig-in-the-light-ai-baby-dance-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "creator point ai prompt": {
+      "keyword": "creator point ai prompt",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/creator-point-ai-prompt",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "christmas tree ornament cutout filter": {
+      "keyword": "christmas tree ornament cutout filter",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/christmas-tree-ornament-cutout-filter",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "car photo sequence for social video": {
+      "keyword": "car photo sequence for social video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/car-photo-sequence-for-social-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "car cumbia ai video": {
+      "keyword": "car cumbia ai video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/car-cumbia-ai-video",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "body replacement tools by camera motion": {
+      "keyword": "body replacement tools by camera motion",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/body-replacement-tools-by-camera-motion",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "beach walk slow motion": {
+      "keyword": "beach walk slow motion",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/beach-walk-slow-motion",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animation generator hold and reaction": {
+      "keyword": "animation generator hold and reaction",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animation-generator-hold-and-reaction",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animated cartoon tools family pet photo sequences": {
+      "keyword": "animated cartoon tools family pet photo sequences",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animated-cartoon-tools-family-pet-photo-sequences",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animate pet photo silent story": {
+      "keyword": "animate pet photo silent story",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animate-pet-photo-silent-story",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animate one comic panel action shot": {
+      "keyword": "animate one comic panel action shot",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animate-one-comic-panel-action-shot",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animate a photo on one music beat": {
+      "keyword": "animate a photo on one music beat",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animate-a-photo-on-one-music-beat",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video models conflicting references": {
+      "keyword": "ai video models conflicting references",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-models-conflicting-references",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video generators by delivery readiness": {
+      "keyword": "ai video generators by delivery readiness",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-generators-by-delivery-readiness",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-25",
+          "channel": "listing"
+        }
+      ]
+    },
+    "ai movie generators for missing reverse shots": {
+      "keyword": "ai movie generators for missing reverse shots",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-movie-generators-for-missing-reverse-shots",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai lip sync tools for dialogue revisions": {
+      "keyword": "ai lip sync tools for dialogue revisions",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-lip-sync-tools-for-dialogue-revisions",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai beach video": {
+      "keyword": "ai beach video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-beach-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "aakash ai tech": {
+      "keyword": "aakash ai tech",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/aakash-ai-tech",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "aae ho kaa ho beach walk trend": {
+      "keyword": "aae ho kaa ho beach walk trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/aae-ho-kaa-ho-beach-walk-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "3d scene generator": {
+      "keyword": "3d scene generator",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/3d-scene-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "listing"
+        }
+      ]
+    },
+    "2026 vs 2027 handshake trend": {
+      "keyword": "2026 vs 2027 handshake trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/2026-vs-2027-handshake-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "2026 tiktok sticker recap trend": {
+      "keyword": "2026 tiktok sticker recap trend",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/2026-tiktok-sticker-recap-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "2026 the end vn template alternative": {
+      "keyword": "2026 the end vn template alternative",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/2026-the-end-vn-template-alternative",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "2026 season comes to an end ai video": {
+      "keyword": "2026 season comes to an end ai video",
+      "first_observed_date": "2026-12-26",
+      "last_observed_date": "2026-12-26",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/2026-season-comes-to-an-end-ai-video",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-26",
+          "channel": "sitemap"
         }
       ]
     },
@@ -5600,25 +7040,6 @@
         {
           "url": "https://www.makeviral.ai/templates/what-animal-do-i-look-like-ai",
           "source": "MakeViral",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "westminster thrust ensemble ai": {
-      "keyword": "westminster thrust ensemble ai",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/westminster-thrust-ensemble-ai",
-          "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
         }
@@ -5662,25 +7083,6 @@
         }
       ]
     },
-    "vishu editz": {
-      "keyword": "vishu editz",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/vishu-editz",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "villain aura trend": {
       "keyword": "villain aura trend",
       "first_observed_date": "2026-12-25",
@@ -5697,25 +7099,6 @@
           "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "vertical photo to widescreen video": {
-      "keyword": "vertical photo to widescreen video",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/vertical-photo-to-widescreen-video",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
         }
       ]
     },
@@ -5776,25 +7159,6 @@
         }
       ]
     },
-    "stream overlay tools animated start brb end screens": {
-      "keyword": "stream overlay tools animated start brb end screens",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/stream-overlay-tools-animated-start-brb-end-screens",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
-        }
-      ]
-    },
     "step into 2027 ai video": {
       "keyword": "step into 2027 ai video",
       "first_observed_date": "2026-12-25",
@@ -5828,25 +7192,6 @@
         {
           "url": "https://www.capcut.com/explore/snapchat-template",
           "source": "CapCut Trending",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
-        }
-      ]
-    },
-    "slow drip effect": {
-      "keyword": "slow drip effect",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/slow-drip-effect",
-          "source": "Dreamina",
           "first_observed_date": "2026-12-25",
           "channel": "listing"
         }
@@ -5887,25 +7232,6 @@
           "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "seedance free eligibility by version": {
-      "keyword": "seedance free eligibility by version",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/seedance-free-eligibility-by-version",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
         }
       ]
     },
@@ -5982,25 +7308,6 @@
           "source": "Dreamina",
           "first_observed_date": "2026-12-24",
           "channel": "listing"
-        }
-      ]
-    },
-    "pink shirt snow dance ai": {
-      "keyword": "pink shirt snow dance ai",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/pink-shirt-snow-dance-ai",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
         }
       ]
     },
@@ -6232,25 +7539,6 @@
         }
       ]
     },
-    "mp3 to music video preview": {
-      "keyword": "mp3 to music video preview",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/mp3-to-music-video-preview",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
-        }
-      ]
-    },
     "motion transfer": {
       "keyword": "motion transfer",
       "first_observed_date": "2026-11-13",
@@ -6327,25 +7615,6 @@
         }
       ]
     },
-    "lord shiva helicopter milk abhishek ai video": {
-      "keyword": "lord shiva helicopter milk abhishek ai video",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/lord-shiva-helicopter-milk-abhishek-ai-video",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "lokan do do yaar banaye capcut template": {
       "keyword": "lokan do do yaar banaye capcut template",
       "first_observed_date": "2026-12-25",
@@ -6398,25 +7667,6 @@
         {
           "url": "https://www.makeviral.ai/templates/kitten-gift-bag-rose-ai-trend",
           "source": "MakeViral",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "kemusan dance ai": {
-      "keyword": "kemusan dance ai",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/kemusan-dance-ai",
-          "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
         }
@@ -6669,25 +7919,6 @@
         }
       ]
     },
-    "free video delivery rights and watermarks": {
-      "keyword": "free video delivery rights and watermarks",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/free-video-delivery-rights-and-watermarks",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
-        }
-      ]
-    },
     "first day as an assassin ai trend": {
       "keyword": "first day as an assassin ai trend",
       "first_observed_date": "2026-12-25",
@@ -6723,25 +7954,6 @@
           "source": "MakeViral",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "feed the cat ai video": {
-      "keyword": "feed the cat ai video",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/feed-the-cat-ai-video",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
         }
       ]
     },
@@ -6840,25 +8052,6 @@
         }
       ]
     },
-    "drunk lion ai trend": {
-      "keyword": "drunk lion ai trend",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/drunk-lion-ai-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "doggy doggy ai trend": {
       "keyword": "doggy doggy ai trend",
       "first_observed_date": "2026-12-25",
@@ -6913,25 +8106,6 @@
           "source": "Media.io",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "closer running dance ai trend": {
-      "keyword": "closer running dance ai trend",
-      "first_observed_date": "2026-12-24",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/closer-running-dance-ai-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-24",
-          "channel": "listing"
         }
       ]
     },
@@ -7141,25 +8315,6 @@
           "source": "MakeViral",
           "first_observed_date": "2026-12-25",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "ai video generators by delivery readiness": {
-      "keyword": "ai video generators by delivery readiness",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/ai-video-generators-by-delivery-readiness",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-25",
-          "channel": "listing"
         }
       ]
     },
@@ -7746,25 +8901,6 @@
       "evidence": [
         {
           "url": "https://www.makeviral.ai/templates/what-makes-you-beautiful-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-24",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "warm k trap ai trend": {
-      "keyword": "warm k trap ai trend",
-      "first_observed_date": "2026-12-24",
-      "last_observed_date": "2026-12-24",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/warm-k-trap-ai-trend",
           "source": "MakeViral",
           "first_observed_date": "2026-12-24",
           "channel": "sitemap"
@@ -10408,25 +11544,6 @@
           "url": "https://www.makeviral.ai/templates/haveli-dance-ai-trend",
           "source": "MakeViral",
           "first_observed_date": "2026-12-22",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "google flow ai video generator free": {
-      "keyword": "google flow ai video generator free",
-      "first_observed_date": "2026-11-13",
-      "last_observed_date": "2026-12-22",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/google-flow-ai-video-generator-free",
-          "source": "Dreamina",
-          "first_observed_date": "2026-11-13",
           "channel": "sitemap"
         }
       ]
@@ -75886,25 +77003,6 @@
         }
       ]
     },
-    "photo with lyrics": {
-      "keyword": "photo with lyrics",
-      "first_observed_date": "2026-11-21",
-      "last_observed_date": "2026-12-18",
-      "review_status": "PENDING_NAME_REVIEW",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "CapCut Trending"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.capcut.com/explore/photo-with-lyrics",
-          "source": "CapCut Trending",
-          "first_observed_date": "2026-11-21",
-          "channel": "listing"
-        }
-      ]
-    },
     "no roots dance ai trend": {
       "keyword": "no roots dance ai trend",
       "first_observed_date": "2026-12-18",
@@ -80252,25 +81350,6 @@
           "url": "https://www.media.io/ai/explore/zone/123-78-dance-ai-trend",
           "source": "Media.io",
           "first_observed_date": "2026-12-08",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "teri shoshon mein ai trend": {
-      "keyword": "teri shoshon mein ai trend",
-      "first_observed_date": "2026-12-07",
-      "last_observed_date": "2026-12-07",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/teri-shoshon-mein-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-07",
           "channel": "sitemap"
         }
       ]
