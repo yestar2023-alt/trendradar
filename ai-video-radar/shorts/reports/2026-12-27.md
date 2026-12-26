@@ -1,16 +1,16 @@
 # 最近24小时 AI 短视频：百万爆款候选（未核验画面）
 
-- 北京时间：2026-12-27 04:07
-- 视频发布时间窗口：2026-12-26 04:07 — 2026-12-27 04:07（北京时间）
+- 北京时间：2026-12-27 07:39
+- 视频发布时间窗口：2026-12-26 07:39 — 2026-12-27 07:39（北京时间）
 - 本轮搜索成功率：3/3；失败：0
 - 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：49条
 - 其中只靠作者合成内容声明（标题/标签无AI词）检出的百万候选：0条
-- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：229
-- 全部候选中单条观看量≥1,000,000的视频：57（含非AI/未验证AI内容）
+- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：222
+- 全部候选中单条观看量≥1,000,000的视频：65（含非AI/未验证AI内容）
 - **百万爆款 AI/合成媒体候选：0**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
-- **其他百万播放待核验视频：57**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
+- **其他百万播放待核验视频：65**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
 - **早期观察，非爆款：2**（单条≥100,000但未满百万）
-- 历史快照后首次观察到的原视频：135
+- 历史快照后首次观察到的原视频：64
 - 搜索方式：关键词轮换+先前视频重新采样；不依赖九站模板监控
 
 > **严格定义**：爆款门槛是最近24小时内发布的单条视频，当前累计≥100万次观看。
@@ -27,70 +27,70 @@
 |---|---|---|---:|---:|---|
 | — | — | — | — | — | 本轮无合格百万AI候选，禁止用低播放视频凑数 |
 
-## 其他百万播放视频（57条；AI身份未确认，单独供人工查看）
+## 其他百万播放视频（65条；AI身份未确认，单独供人工查看）
 
 > 这张表可能包含普通非AI爆款，不等于确认由AI生成、可复刻或有SEO机会。API未返回合成声明不是创作者明确否认AI。
 > 与上方已具AI文字/作者声明的百万候选互斥；只列本轮刷新真实观看数据、近24小时发布的短视频。最多前50条；全量见latest.csv。
 
 | 原视频（可点击） | 频道 | 官方发布（北京） | 采样播放量 | 合成媒体声明 | 发现来源 |
 |---|---|---|---:|---|---|
-| [Grandma Dive In village canal/ Hot Summer Night 🔥 #short #ghibili #shortvideo](https://www.youtube.com/watch?v=tjk4J6Jp_gQ) | Usama Sisverse | 2026-12-26 13:03 | 28,428,309 | API未返回 | broad_no_keyword:TR |
-| [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://www.youtube.com/watch?v=PRpQCBNKwZ0) | RealCartoonGPT | 2026-12-26 07:17 | 26,908,510 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Pemuda Ini Mencekik Pohon Jambunya Pakai Kawat, Tetangganya Panik](https://www.youtube.com/watch?v=YybYzK5aGZs) | Noel Menjawab | 2026-12-26 05:00 | 11,726,282 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Kenapa Sambal Mak Ijah Gratis? 🌶️ Bang Oji vs Mak Ijah](https://www.youtube.com/watch?v=d4XWl7j19v0) | upikirin | 2026-12-26 06:41 | 10,927,167 | API未返回 | broad_no_keyword:TR |
-| [Api dan Es 🔥 ❄️](https://www.youtube.com/watch?v=xEVilV7J1Zs) | KB Datang Main | 2026-12-26 12:00 | 8,577,767 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Wife Makes Husband Breakfast](https://www.youtube.com/watch?v=bmQVS1RZPTY) | Wagyu Sauce | 2026-12-26 06:39 | 7,051,932 | API未返回 | broad_no_keyword:ES |
-| [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://www.youtube.com/watch?v=7xflJplL4No) | Brawl Stars | 2026-12-26 15:59 | 6,380,042 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [DONT Do this to your new PC..](https://www.youtube.com/watch?v=sBjBZcFvfE4) | CarterPCs | 2026-12-26 09:37 | 5,444,298 | API未返回 | broad_no_keyword:PH |
-| [Why These Men Can't Go Outside For a Month](https://www.youtube.com/watch?v=DQr2hAThkjk) | Ricks Clips | 2026-12-26 15:09 | 4,483,822 | API未返回 | broad_no_keyword:ES |
-| [Bronny SHUT DOWN LeBron TWICE😭](https://www.youtube.com/watch?v=0IW3lOu7bOQ) | House of Highlights | 2026-12-26 08:49 | 4,481,178 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Which Santa Is REAL?! JJ Checks All 6 🎅😱](https://www.youtube.com/watch?v=mNgUuIciugw) | iamfurky | 2026-12-26 10:00 | 4,250,758 | API未返回 | broad_no_keyword:TR |
-| [ALL I WANT FOR CHRISTMAS IS… ​⁠@YoMariah @YoAlyssaaaa](https://www.youtube.com/watch?v=WaAaOvt7ITY) | yoangelolo | 2026-12-26 09:51 | 4,237,367 | API未返回 | broad_no_keyword:ES |
-| [NÃO SE MACHUQUE 😭](https://www.youtube.com/watch?v=ruaI3Uv8zS0) | Custki | 2026-12-26 08:31 | 4,009,264 | API未返回 | broad_no_keyword:TR |
-| [TODOS NACEN CON MEDIO CORAZÓN… MENOS YO!!!](https://www.youtube.com/watch?v=zV9CvkO79Qw) | SoyGelo | 2026-12-26 05:30 | 3,713,088 | API未返回 | broad_no_keyword:ES |
-| [Escondi uma PISCINA embaixo do campo de futebol?! ⚽🏊](https://www.youtube.com/watch?v=rNOsPhxPxw4) | MegaBrain | 2026-12-26 05:00 | 3,661,957 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Detrás de cámaras de cómo me colgué de la ventana🔥😱👊🏼](https://www.youtube.com/watch?v=n9N-ZP_NmNA) | Mariano Razo | 2026-12-26 07:15 | 3,611,517 | API未返回 | broad_no_keyword:PH, broad_no_keyword:TR |
-| [పొలంలో గొయ్యి తవ్వాడు… ఊరంతా నవ్వింది! 💧 Farm Pond Story in Telugu / 3D](https://www.youtube.com/watch?v=IAoGBr7kQD8) | ఒక్క కథ / Okka Katha | 2026-12-26 11:30 | 3,521,853 | API未返回 | broad_no_keyword:TR |
-| [Exposing Louisayy’s LEGS..?](https://www.youtube.com/watch?v=7WHwre1tqLE) | Josh Kreuger | 2026-12-26 04:24 | 3,370,451 | API未返回 | broad_no_keyword:ES |
-| [Who Stole the Dragon's Fire? 🐉 / Pixel Art #Shorts](https://www.youtube.com/watch?v=7HGJCimPM_0) | Pixel Deskmates | 2026-12-26 09:00 | 3,274,160 | API未返回 | broad_no_keyword:TR |
-| [El Burrito Sabanero: el detalle que casi nadie escucha](https://www.youtube.com/watch?v=oxNQRYy1INE) | JUAN MINOTA CURIOSO | 2026-12-26 09:52 | 3,209,161 | API未返回 | broad_no_keyword:TR |
-| [Taşacak Bu Deniz 45. Bölüm Fragmanı @trt1](https://www.youtube.com/watch?v=vO-Q9zAOEE4) | Taşacak Bu Deniz | 2026-12-26 04:38 | 3,155,203 | API未返回 | broad_no_keyword:ES, broad_no_keyword:PH, broad_no_keyword:TR |
-| [You'll Never Be Ready](https://www.youtube.com/watch?v=wYdSwJl5uBs) | SetMindsetVisuals | 2026-12-26 05:13 | 3,089,786 | API未返回 | broad_no_keyword:TR |
-| [Diketawain Tetangga karena Menabur Garam ke Pohon Kelapa](https://www.youtube.com/watch?v=6z9IfdWMRcs) | Noel Menjawab | 2026-12-26 10:00 | 2,989,938 | API未返回 | broad_no_keyword:TR |
-| [Manjula goes to shop at #Pothys](https://www.youtube.com/watch?v=mfQjagaL8fs) | Maya S Krishnan | 2026-12-26 12:49 | 2,976,236 | API未返回 | broad_no_keyword:TR |
-| [Sobrevive Una Noche En IKEA 😧](https://www.youtube.com/watch?v=LUvGcA6MdTI) | Dan | 2026-12-26 16:15 | 2,853,364 | API未返回 | broad_no_keyword:ES |
-| [✨ Así es como las chicas INTELIGENTES cuidan su pelo 😳💖](https://www.youtube.com/watch?v=KkHvMCdHcFM) | Alondra Tejeda | 2026-12-26 06:05 | 2,755,642 | API未返回 | broad_no_keyword:TR |
-| [Comment “BUG” if you want it! 😍🎄](https://www.youtube.com/watch?v=5GLSXTEaQLY) | MyCalm | 2026-12-26 05:03 | 2,735,685 | API未返回 | broad_no_keyword:TR |
-| [방송국의 텃세를 제대로 뒤집어버린 설현 #드라마 #넷플릭스 #천천히강렬하게](https://www.youtube.com/watch?v=ar5SF0xvAHY) | 무비젤리 | 2026-12-26 05:23 | 2,663,747 | API未返回 | broad_no_keyword:TR |
-| [Nilaiku 40 Dimarahi, Nilaiku 100 Dituduh Nyontek 😭](https://www.youtube.com/watch?v=E-boKaBIETI) | Refaditziy | 2026-12-26 09:59 | 2,646,441 | API未返回 | broad_no_keyword:TR |
-| [Tag a hockey fan🧶🥰#hockey #yarn #crochet](https://www.youtube.com/watch?v=rrdgi0YKZm0) | Stitch&Pause | 2026-12-26 13:34 | 2,563,274 | API未返回 | broad_no_keyword:TR |
-| [قوم طفّ النور! 🥶](https://www.youtube.com/watch?v=Ox1S5sGxaJs) | حقائق | 2026-12-26 04:51 | 2,472,914 | API未返回 | broad_no_keyword:TR |
-| [2 Kereta Berhadapan di 1 Rel, Siapa yang Ngalah? 🚆 #Shorts](https://www.youtube.com/watch?v=l72Re44_DlY) | Calon President | 2026-12-26 11:45 | 2,407,980 | API未返回 | broad_no_keyword:TR |
-| [¡Nunca quedes atrapado entre dos camiones! 🚛 🚗 🚛 #shorts](https://www.youtube.com/watch?v=XHsyXhrcXNE) | Andrés Andel | 2026-12-26 07:00 | 2,373,996 | API未返回 | broad_no_keyword:ES |
-| [The Stamp That Only Prints Upside Down / Pixel Art #Shorts](https://www.youtube.com/watch?v=uxbKr4WU9CA) | Wonky Bits | 2026-12-26 04:45 | 2,243,507 | API未返回 | broad_no_keyword:TR |
-| [Motor Baru Dicegat, Kok Motor Butut Bapaknya Boleh Lewat?](https://www.youtube.com/watch?v=px0hzzO2Upw) | Pantesan | 2026-12-26 08:00 | 2,235,816 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [Snow La Dress change 🥶❄️😭 #tamil #trending](https://www.youtube.com/watch?v=CxKzK6fCqrw) | SENTI BEE | 2026-12-26 19:30 | 2,191,687 | API未返回 | broad_no_keyword:TR |
-| [The Minecraft Player That Never Fought... but 😢😳](https://www.youtube.com/watch?v=CAca0AmevyQ) | mttx | 2026-12-26 05:30 | 2,100,195 | API未返回 | broad_no_keyword:TR |
-| [Kaca Mobil Macet Saat Hujan? Jangan Cuma Tekan Tombolnya, Tutup Juga Pintunya!! #faktaunik](https://www.youtube.com/watch?v=RHlqZBEYzzQ) | InfoEkspress | 2026-12-26 08:41 | 2,076,841 | API未返回 | broad_no_keyword:TR |
-| [🍉 Fresh Fruit Harvest And Serving In The Langar #harvest #community #tradition](https://www.youtube.com/watch?v=pYVg4jpRpoE) | guru waheguru ji  | 2026-12-26 10:04 | 2,076,597 | API未返回 | broad_no_keyword:TR |
-| [Bố bị NGỖNG ĐUỔI!](https://www.youtube.com/watch?v=GGmj_yBYOPc) | Gia Đình Sonic | 2026-12-26 08:00 | 2,026,391 | API未返回 | broad_no_keyword:TR |
-| [Laras Senyum ke Semua Orang. Kecuali Aku](https://www.youtube.com/watch?v=q6E9fq9i2B0) | Kota Kotak | 2026-12-26 06:15 | 2,025,419 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
-| [SHOE TOWN 🦶](https://www.youtube.com/watch?v=r7O-KnEsZXo) | Incident Live | 2026-12-26 04:13 | 1,946,778 | API未返回 | broad_no_keyword:TR |
-| [पटरी बिल्कुल ख़ाली थी, फिर भी स्टेशन मास्टर ने एक्सप्रेस ट्रेन क्यों रोक दी? 🚦 #sobasicalli](https://www.youtube.com/watch?v=Xb5X47uSzgg) | So Basicalli | 2026-12-26 12:30 | 1,893,129 | API未返回 | broad_no_keyword:TR |
-| [Pandu Master's Grand Entry / Aata / Mega Launch / Sat & Sun 9 PM / Zee Telugu](https://www.youtube.com/watch?v=5kiJAMefark) | Zee Cinemalu | 2026-12-26 15:21 | 1,747,134 | API未返回 | broad_no_keyword:TR |
-| [How to drain the ocean (you'll need a bigger drill) #ocean #titanic #deepsea #geography #3danimation](https://www.youtube.com/watch?v=IrAz5wSrOyY) | Sceneario | 2026-12-26 05:26 | 1,692,500 | API未返回 | broad_no_keyword:TR |
-| [🍉 From Harvest to Langar: A Gift of Fresh Fruit #community #service #harvest #meditation #langar](https://www.youtube.com/watch?v=TragnS-MeyE) | Amritsar Blessings  | 2026-12-26 16:31 | 1,688,101 | API未返回 | broad_no_keyword:TR |
-| [എന്നാലും അത് എന്താരിക്കും 😂 #shorts #shortvideo #youtubeshorts](https://www.youtube.com/watch?v=4blQAw4Hq9w) | Bharath_135_ | 2026-12-26 19:30 | 1,676,123 | API未返回 | broad_no_keyword:TR |
-| [FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts](https://www.youtube.com/watch?v=h0nWNmuGa-k) | Jasmin and James | 2026-12-26 16:40 | 1,627,412 | API未返回 | broad_no_keyword:TR |
-| [Plastic Obsess Maa 🤣🤣 / #ShortsBreak #ComedyVideos](https://www.youtube.com/watch?v=eVrQw8E2T7k) | Shorts Break | 2026-12-26 11:32 | 1,572,739 | API未返回 | broad_no_keyword:TR |
-| [Dua Ikan Ini Pas di Lekuk Kolam, Kenapa Papan Terakhirnya Tidak Muat? #tekateki #faktaunik](https://www.youtube.com/watch?v=JOHil_wtoBs) | InfoEkspress | 2026-12-26 15:44 | 1,518,126 | API未返回 | broad_no_keyword:TR |
+| [Grandma Dive In village canal/ Hot Summer Night 🔥 #short #ghibili #shortvideo](https://www.youtube.com/watch?v=tjk4J6Jp_gQ) | Usama Sisverse | 2026-12-26 13:03 | 29,737,436 | API未返回 | broad_no_keyword:TR |
+| [Api dan Es 🔥 ❄️](https://www.youtube.com/watch?v=xEVilV7J1Zs) | KB Datang Main | 2026-12-26 12:00 | 8,774,835 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
+| [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://www.youtube.com/watch?v=7xflJplL4No) | Brawl Stars | 2026-12-26 15:59 | 7,250,976 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
+| [DONT Do this to your new PC..](https://www.youtube.com/watch?v=sBjBZcFvfE4) | CarterPCs | 2026-12-26 09:37 | 6,142,127 | API未返回 | broad_no_keyword:PH |
+| [Which Santa Is REAL?! JJ Checks All 6 🎅😱](https://www.youtube.com/watch?v=mNgUuIciugw) | iamfurky | 2026-12-26 10:00 | 5,895,761 | API未返回 | broad_no_keyword:TR |
+| [How Bomb defusing Suit Works? (3D) by Professor of How](https://www.youtube.com/watch?v=UNBbwkeKPM4) | Professor Of How | 2026-12-26 12:46 | 5,693,476 | API未返回 | broad_no_keyword:TR |
+| [My new favorite part in Gnarly 😭 #katseye](https://www.youtube.com/watch?v=fG5L3aBy0-c) | Everything Eyekons | 2026-12-26 08:01 | 5,297,765 | API未返回 | broad_no_keyword:TR |
+| [ALL I WANT FOR CHRISTMAS IS… ​⁠@YoMariah @YoAlyssaaaa](https://www.youtube.com/watch?v=WaAaOvt7ITY) | yoangelolo | 2026-12-26 09:51 | 5,166,789 | API未返回 | broad_no_keyword:ES |
+| [Why These Men Can't Go Outside For a Month](https://www.youtube.com/watch?v=DQr2hAThkjk) | Ricks Clips | 2026-12-26 15:09 | 4,987,427 | API未返回 | broad_no_keyword:ES |
+| [Bronny SHUT DOWN LeBron TWICE😭](https://www.youtube.com/watch?v=0IW3lOu7bOQ) | House of Highlights | 2026-12-26 08:49 | 4,942,474 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
+| [El Burrito Sabanero: el detalle que casi nadie escucha](https://www.youtube.com/watch?v=oxNQRYy1INE) | JUAN MINOTA CURIOSO | 2026-12-26 09:52 | 4,888,041 | API未返回 | broad_no_keyword:TR |
+| [2,000 vs 40,000. He Fought Them With Scarecrows.](https://www.youtube.com/watch?v=oJmlFufLHgY) | VITANVERSE | 2026-12-26 14:15 | 4,608,696 | API未返回 | broad_no_keyword:TR |
+| [NÃO SE MACHUQUE 😭](https://www.youtube.com/watch?v=ruaI3Uv8zS0) | Custki | 2026-12-26 08:31 | 4,592,106 | API未返回 | broad_no_keyword:TR |
+| [How to Grow a Bridge](https://www.youtube.com/watch?v=t9yiL-Y5eRI) | Mandar Tayade | 2026-12-26 13:09 | 3,657,474 | API未返回 | broad_no_keyword:TR |
+| [పొలంలో గొయ్యి తవ్వాడు… ఊరంతా నవ్వింది! 💧 Farm Pond Story in Telugu / 3D](https://www.youtube.com/watch?v=IAoGBr7kQD8) | ఒక్క కథ / Okka Katha | 2026-12-26 11:30 | 3,592,882 | API未返回 | broad_no_keyword:TR |
+| [Jangan Matikan Lampu! Raksasa Itu Datang Saat Kota Gelap 😱](https://www.youtube.com/watch?v=GN60I9lwzg0) | DiKotaIniOfficial | 2026-12-26 12:00 | 3,367,911 | API未返回 | broad_no_keyword:TR |
+| [Who Stole the Dragon's Fire? 🐉 / Pixel Art #Shorts](https://www.youtube.com/watch?v=7HGJCimPM_0) | Pixel Deskmates | 2026-12-26 09:00 | 3,314,804 | API未返回 | broad_no_keyword:TR |
+| [পর্ব ১/৩ হাত পুড়লো, তবু লাল শাড়িটা ছাড়লো না, কী লুকোনো আছে ওর ভাঁজে? 🔥 #banglagolpo #animation](https://www.youtube.com/watch?v=hmAsjqHQ2lw) | Golper Bhuri | 2026-12-26 11:30 | 3,246,657 | API未返回 | broad_no_keyword:TR |
+| [Sobrevive Una Noche En IKEA 😧](https://www.youtube.com/watch?v=LUvGcA6MdTI) | Dan | 2026-12-26 16:15 | 3,240,174 | API未返回 | broad_no_keyword:ES |
+| [Manjula goes to shop at #Pothys](https://www.youtube.com/watch?v=mfQjagaL8fs) | Maya S Krishnan | 2026-12-26 12:49 | 3,145,049 | API未返回 | broad_no_keyword:TR |
+| [✨ La próxima vez que estés COLOREANDO, haz esto 😳💖](https://www.youtube.com/watch?v=6uwAuR12CYY) | Alondra Tejeda | 2026-12-26 08:12 | 3,144,382 | API未返回 | broad_no_keyword:TR |
+| [Diketawain Tetangga karena Menabur Garam ke Pohon Kelapa](https://www.youtube.com/watch?v=6z9IfdWMRcs) | Noel Menjawab | 2026-12-26 10:00 | 3,092,053 | API未返回 | broad_no_keyword:TR |
+| [I fixed his cut #barber #haircut #animation t](https://www.youtube.com/watch?v=ZsqbrW67Vr0) | Nicklas Gundersen | 2026-12-26 16:22 | 3,038,573 | API未返回 | broad_no_keyword:TR |
+| [Akrep çöl tilkisini ve 55°C sıcağı nasıl alt ediyor? 🦂](https://www.youtube.com/watch?v=mlwggear9m8) | kavro | 2026-12-26 16:58 | 2,882,064 | API未返回 | broad_no_keyword:TR |
+| [Merry Christmas from our squad to yours!](https://www.youtube.com/watch?v=qswJpwdzA54) | Ong Squad | 2026-12-26 07:52 | 2,774,063 | API未返回 | broad_no_keyword:TR |
+| [CADA MIL AÑOS VUELVE EL HOMBRE MÁS FUERTE… Y YO NO TENGO PODERES!!!](https://www.youtube.com/watch?v=DZucBZWhNC8) | SoyGelo | 2026-12-26 23:00 | 2,707,797 | API未返回 | broad_no_keyword:TR |
+| [Nilaiku 40 Dimarahi, Nilaiku 100 Dituduh Nyontek 😭](https://www.youtube.com/watch?v=E-boKaBIETI) | Refaditziy | 2026-12-26 09:59 | 2,674,308 | API未返回 | broad_no_keyword:TR |
+| [Tag a hockey fan🧶🥰#hockey #yarn #crochet](https://www.youtube.com/watch?v=rrdgi0YKZm0) | Stitch&Pause | 2026-12-26 13:34 | 2,586,576 | API未返回 | broad_no_keyword:TR |
+| [Desember, D-nya Apa?](https://www.youtube.com/watch?v=Pl3hyDC0A6Y) | Kampung Bubub | 2026-12-26 13:01 | 2,573,816 | API未返回 | broad_no_keyword:TR |
+| [Behind the scenes is HERE!🤣#funny #dance #behindthescenes](https://www.youtube.com/watch?v=FJS3hTCPUto) | TripleY222 & Tarran D | 2026-12-26 08:07 | 2,566,801 | API未返回 | broad_no_keyword:TR |
+| [2 Kereta Berhadapan di 1 Rel, Siapa yang Ngalah? 🚆 #Shorts](https://www.youtube.com/watch?v=l72Re44_DlY) | Calon President | 2026-12-26 11:45 | 2,493,915 | API未返回 | broad_no_keyword:TR |
+| [10년 만에 우연히 버스에서 만난 동숙이누나 #천천히강렬하게](https://www.youtube.com/watch?v=qCf5slGA7ho) | 멜로컷 | 2026-12-26 09:00 | 2,489,450 | API未返回 | broad_no_keyword:TR |
+| [Bu Apartmanda Kaçıncı Kata Çıkarsan O Yaşta Olursun](https://www.youtube.com/watch?v=VBN1uSclnd4) | Mesut Roblox | 2026-12-26 20:00 | 2,460,155 | API未返回 | broad_no_keyword:TR |
+| [Snow La Dress change 🥶❄️😭 #tamil #trending](https://www.youtube.com/watch?v=CxKzK6fCqrw) | SENTI BEE | 2026-12-26 19:30 | 2,328,535 | API未返回 | broad_no_keyword:TR |
+| [Motor Baru Dicegat, Kok Motor Butut Bapaknya Boleh Lewat?](https://www.youtube.com/watch?v=px0hzzO2Upw) | Pantesan | 2026-12-26 08:00 | 2,291,281 | API未返回 | broad_no_keyword:ES, broad_no_keyword:TR |
+| [Зачем Серёга построил целую крепость в автобусе? 😂 #автобус #крепость #самоделки #инженерия #бункер](https://www.youtube.com/watch?v=dSloO6UuEA4) | Записки Серёги  | 2026-12-26 12:00 | 2,258,580 | API未返回 | broad_no_keyword:TR |
+| [Best goalkeeper training⚽️🧤](https://www.youtube.com/watch?v=EBqZVskx8-8) | OzanB Goalkeeper  | 2026-12-26 20:50 | 2,252,638 | API未返回 | broad_no_keyword:TR |
+| [Bố DỊ ỨNG CHUỐI!](https://www.youtube.com/watch?v=L7TKb1H1zIM) | Gia Đình Sonic | 2026-12-26 08:16 | 2,174,120 | API未返回 | broad_no_keyword:TR |
+| [Necesitas cinco minutos de paz en casa y encuentras el lugar perfecto](https://www.youtube.com/watch?v=tMA_0raS7vI) | Vladi & Marta | 2026-12-26 08:30 | 2,173,232 | API未返回 | broad_no_keyword:TR |
+| [🍉 Fresh Fruit Harvest And Serving In The Langar #harvest #community #tradition](https://www.youtube.com/watch?v=pYVg4jpRpoE) | guru waheguru ji  | 2026-12-26 10:04 | 2,137,223 | API未返回 | broad_no_keyword:TR |
+| [한국 할아버지때매 찐감동먹은 스피드](https://www.youtube.com/watch?v=AZOxYZGYn5I) | 아이돌 | 2026-12-26 13:45 | 2,091,490 | API未返回 | broad_no_keyword:TR |
+| [Kaca Mobil Macet Saat Hujan? Jangan Cuma Tekan Tombolnya, Tutup Juga Pintunya!! #faktaunik](https://www.youtube.com/watch?v=RHlqZBEYzzQ) | InfoEkspress | 2026-12-26 08:41 | 2,086,705 | API未返回 | broad_no_keyword:TR |
+| [Bố bị NGỖNG ĐUỔI!](https://www.youtube.com/watch?v=GGmj_yBYOPc) | Gia Đình Sonic | 2026-12-26 08:00 | 2,027,303 | API未返回 | broad_no_keyword:TR |
+| [Dar-e-Nijaat Last Episode 43 / Teaser / Sheheryar Munawar / Dur-e-Fishan / ARY Digital](https://www.youtube.com/watch?v=MAZTpQ2ys4U) | ARY Digital HD | 2026-12-27 00:10 | 1,993,553 | API未返回 | broad_no_keyword:TR |
+| [Esto solo iba a ser un estacionamiento](https://www.youtube.com/watch?v=KEToUAU5cHQ) | Construido | 2026-12-26 18:14 | 1,986,217 | API未返回 | broad_no_keyword:TR |
+| [✨ La próxima vez que abras tu ESTUCHE en clase, haz esto 😳💖](https://www.youtube.com/watch?v=iosFxKe55gs) | Alondra Tejeda | 2026-12-27 02:07 | 1,958,143 | API未返回 | broad_no_keyword:TR |
+| [पटरी बिल्कुल ख़ाली थी, फिर भी स्टेशन मास्टर ने एक्सप्रेस ट्रेन क्यों रोक दी? 🚦 #sobasicalli](https://www.youtube.com/watch?v=Xb5X47uSzgg) | So Basicalli | 2026-12-26 12:30 | 1,912,213 | API未返回 | broad_no_keyword:TR |
+| [MITAD DEL MUNDO TIENE SUPERPODERES Y MITAD NO!!!](https://www.youtube.com/watch?v=A9hOdNIIuSs) | SoyGelo | 2026-12-27 02:00 | 1,906,753 | API未返回 | broad_no_keyword:TR |
+| [Every christmas with you #RobloxAnimation #shorts #short #memes #roblox](https://www.youtube.com/watch?v=Sl_cLSjuDn4) | Hawks RBX | 2026-12-26 22:00 | 1,879,041 | API未返回 | broad_no_keyword:TR |
+| [Platypus Moms Wall Themselves In With Their Eggs 🧱🥚](https://www.youtube.com/watch?v=Bh0_q4TYt4k) | Critter Homes | 2026-12-26 08:47 | 1,876,613 | API未返回 | broad_no_keyword:TR |
 
 ## 早期潜力观察（10万–99.9万；明确不是爆款，最多5条）
 
 | 原视频链接 | 官方发布时间（北京） | 累计播放量 | 真实观测增速/小时 |
 |---|---|---:|---:|
-| [A Mother's Last Hope! 😱💔 #shorts #viral #aianimation #trending #clayanimation](https://www.youtube.com/watch?v=ye7-QmomUk8) | 2026-12-26 08:30 | 643,371 | 14,553.2 |
-| [She hit him in her sleep… then he did THIS? 😭😂 #ai #movie #aianimation #romcom](https://www.youtube.com/watch?v=a9_Zal9s_t0) | 2026-12-26 04:16 | 249,845 | 6,891.8 |
+| [A Mother's Last Hope! 😱💔 #shorts #viral #aianimation #trending #clayanimation](https://www.youtube.com/watch?v=ye7-QmomUk8) | 2026-12-26 08:30 | 665,555 | 11,209.7 |
+| [AI Animation Vs Human Animation #christmas #santaclaus #animation #anime #shorts](https://www.youtube.com/watch?v=8RfV9ADGZpQ) | 2026-12-26 08:35 | 166,823 | 10,900.6 |
 
 ## 搜索覆盖和失败项
 

@@ -1,10 +1,44 @@
 {
-  "built_at": "2026-12-26T20:07:36.830092+00:00",
-  "source_snapshot_at": "2026-12-26T20:07:32Z",
-  "snapshot_video_count": 2774,
-  "named_theme_count": 0,
+  "built_at": "2026-12-26T23:39:52.723003+00:00",
+  "source_snapshot_at": "2026-12-26T23:39:49Z",
+  "snapshot_video_count": 2791,
+  "named_theme_count": 1,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [],
+  "themes": [
+    {
+      "theme_id": "gangnam_trio",
+      "name": "Gangnam Style AI Dance / 三人轮流跳舞",
+      "status": "已有玩法/不算今日新词",
+      "verdict": "排除今日新增词；只做历史/现有竞品跟踪",
+      "concept": "三人轮流跟随舞蹈动作",
+      "input": "一至三张成年人授权照片",
+      "risk": "歌曲音乐版权与原舞蹈素材授权",
+      "caution": "商业生成器已经存在；不能把同歌的不同舞蹈自动合并为单一模板",
+      "existing_before": "2026-10-12",
+      "previous_evidence_url": "https://www.makeviral.ai/templates/gangnam-style-ai-dance",
+      "videos": 1,
+      "channel_count": 1,
+      "claimed_ai_creations": 0,
+      "independent_claimed_creator_count": 0,
+      "max_observed_views": 1505927,
+      "first_observed_at": "2026-12-26T23:39:49Z",
+      "examples": [
+        {
+          "video_id": "2hsVbdvZppY",
+          "title": "GANGNAM STYLE",
+          "url": "https://www.youtube.com/watch?v=2hsVbdvZppY",
+          "channel": "IShowSpeed",
+          "channel_id": "UCWsDFcIhY2DBi3GB5uykGXA",
+          "published_at": "2026-12-26T13:42:13Z",
+          "first_seen_at": "2026-12-26T23:39:49Z",
+          "views": 1505927,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未核实",
+          "creative_claimed": false
+        }
+      ]
+    }
+  ],
   "unmatched_creative_candidates": []
 }
