@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T23:39:52.825287+00:00",
-  "source_snapshot_at": "2026-12-26T23:39:49Z",
-  "source_video_count": 2791,
-  "published_last_24h_with_channel": 246,
-  "shared_name_groups": 7,
+  "generated_at": "2026-12-27T05:43:14.748266+00:00",
+  "source_snapshot_at": "2026-12-27T05:43:10Z",
+  "source_video_count": 2809,
+  "published_last_24h_with_channel": 252,
+  "shared_name_groups": 3,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
       "anchor": "#motivation",
       "anchor_type": "tag",
-      "unique_channels": 4,
-      "ai_claimed_channels": 4,
-      "video_count": 4,
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 3,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.25,
+      "near_duplicate_caption_fraction": 0.33,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
@@ -27,19 +27,7 @@
           "published_at": "2026-12-26T11:14:44Z",
           "first_seen_at": "2026-12-26T20:07:32Z",
           "views": 1293,
-          "observed_growth_per_hour": 0.3,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "beautiful lines🌷💞# #ai #writtenbysayr #trending #love #viral #motivation #aivideo #sayri #love #yt",
-          "channel": "Ai content videos",
-          "channel_id": "UCnf2dUO7afUDjOrMNOLOVHA",
-          "url": "https://www.youtube.com/watch?v=3SK1NTRl1nU",
-          "published_at": "2026-12-26T00:24:44Z",
-          "first_seen_at": "2026-12-26T05:51:34Z",
-          "views": 8,
-          "observed_growth_per_hour": 0.4,
+          "observed_growth_per_hour": 0.0,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -64,94 +52,6 @@
           "first_seen_at": "2026-12-26T23:39:49Z",
           "views": 4,
           "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#wildlife",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.67,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "AI animation cat video 😺 #cat #pets #3danimation #wildlife #funny #animallife #shorts",
-          "channel": "TOONOVA",
-          "channel_id": "UCHYd-jniIHSS1M08-C-htwg",
-          "url": "https://www.youtube.com/watch?v=bmRX2AmkN04",
-          "published_at": "2026-12-26T00:00:37Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 18096,
-          "observed_growth_per_hour": 6.5,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Ai animation cat video #cat #pets #3danimation #wildlife #funny #animallife",
-          "channel": "ix_amrit _ff",
-          "channel_id": "UCI1MUikyqbJT7lis4bdMthA",
-          "url": "https://www.youtube.com/watch?v=KPxDsKe9cOs",
-          "published_at": "2026-12-26T00:35:04Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 1436,
-          "observed_growth_per_hour": 3.1,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Ai video trend #wildlife #naturephotography #aishorts #music #aivideo #foxes #uae",
-          "channel": "Fun-Factory",
-          "channel_id": "UCQ5n590APtZzvY07yIuaxPw",
-          "url": "https://www.youtube.com/watch?v=LMP9vBrnO08",
-          "published_at": "2026-12-26T15:53:59Z",
-          "first_seen_at": "2026-12-26T23:39:49Z",
-          "views": 6,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "sheru bhai",
-      "anchor_type": "phrase",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "AI video the sheru bhai 🙂🦁#shorts #viral #ytshorts #youtubeshorts #ai",
-          "channel": "Vivek Sahani",
-          "channel_id": "UCvl5XGRkIvQ5LunCW2v0D4g",
-          "url": "https://www.youtube.com/watch?v=Vwc1IwyWf0k",
-          "published_at": "2026-12-26T03:06:21Z",
-          "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 2039,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Sheru bhai ka song #ai # Sheru bhai ka video # trend video# milian #YouTubeShorts#FunnyReels",
-          "channel": "@body_ Toon_editor",
-          "channel_id": "UCFeuh8Vl3v2gs-4fY9v5WUA",
-          "url": "https://www.youtube.com/watch?v=GZGPipCX4Ao",
-          "published_at": "2026-12-26T04:15:04Z",
-          "first_seen_at": "2026-12-26T05:51:34Z",
-          "views": 4,
-          "observed_growth_per_hour": 0.1,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -214,8 +114,8 @@
           "url": "https://www.youtube.com/watch?v=mz8CGsIAk6c",
           "published_at": "2026-12-26T13:42:19Z",
           "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 2470,
-          "observed_growth_per_hour": 0.0,
+          "views": 2533,
+          "observed_growth_per_hour": 10.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -226,84 +126,8 @@
           "url": "https://www.youtube.com/watch?v=Ag-nzsnMDsI",
           "published_at": "2026-12-26T15:05:58Z",
           "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 1588,
-          "observed_growth_per_hour": 25.4,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#tranding",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "😂😂 #ai #aivideo #shorts #shortvideo #catvideos #trandingshorts #explore",
-          "channel": "JT STORY BOX! 🎬",
-          "channel_id": "UC8H4PCf-rNMWOupQlhe0ycw",
-          "url": "https://www.youtube.com/watch?v=Kk9W4HHMF-k",
-          "published_at": "2026-12-26T05:07:44Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 2728,
-          "observed_growth_per_hour": 36.5,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "trend balapan really ai #automobile #carry10 #aivideo #aivideo #trendai #tranding #aishorts #viral",
-          "channel": "acep ary saputra",
-          "channel_id": "UCV0iL_nw2L7zm4vHMw5mrUw",
-          "url": "https://www.youtube.com/watch?v=ufnlGLOHp5U",
-          "published_at": "2026-12-26T01:18:19Z",
-          "first_seen_at": "2026-12-26T05:51:34Z",
-          "views": 1336,
-          "observed_growth_per_hour": 0.3,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#animallife",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "possible_reuploads",
-      "near_duplicate_caption_fraction": 1.0,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 12,
-      "examples": [
-        {
-          "title": "AI animation cat video 😺 #cat #pets #3danimation #wildlife #funny #animallife #shorts",
-          "channel": "TOONOVA",
-          "channel_id": "UCHYd-jniIHSS1M08-C-htwg",
-          "url": "https://www.youtube.com/watch?v=bmRX2AmkN04",
-          "published_at": "2026-12-26T00:00:37Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 18096,
-          "observed_growth_per_hour": 6.5,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Ai animation cat video #cat #pets #3danimation #wildlife #funny #animallife",
-          "channel": "ix_amrit _ff",
-          "channel_id": "UCI1MUikyqbJT7lis4bdMthA",
-          "url": "https://www.youtube.com/watch?v=KPxDsKe9cOs",
-          "published_at": "2026-12-26T00:35:04Z",
-          "first_seen_at": "2026-12-26T14:53:55Z",
-          "views": 1436,
-          "observed_growth_per_hour": 3.1,
+          "views": 2057,
+          "observed_growth_per_hour": 77.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -312,17 +136,51 @@
   ],
   "high_velocity_single_creator_watchlist": [
     {
-      "title": "A Mother's Last Hope! 😱💔 #shorts #viral #aianimation #trending #clayanimation",
-      "channel": "Monika art",
-      "channel_id": "UChDf9XA60By2g1l2wsjH03A",
-      "url": "https://www.youtube.com/watch?v=ye7-QmomUk8",
-      "published_at": "2026-12-26T00:30:31Z",
-      "first_seen_at": "2026-12-26T14:53:55Z",
-      "views": 665555,
-      "observed_growth_per_hour": 6270.1,
+      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
+      "channel": "SKATING KING 12",
+      "channel_id": "UCHPm52rARTaVNJnWNhRn83Q",
+      "url": "https://www.youtube.com/watch?v=e2GsBEyxd10",
+      "published_at": "2026-12-26T15:07:39Z",
+      "first_seen_at": "2026-12-27T05:43:10Z",
+      "views": 385992,
+      "observed_growth_per_hour": null,
       "ai_evidence": "作者文字自述AI",
       "actions": [],
-      "suggested_search_phrase_unverified": "mother last hope",
+      "suggested_search_phrase_unverified": "rabbit stole carrot",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "Her Mysterious Transformation Shocked Everyone! 😱❤️ | AI Animated Story",
+      "channel": "Editor_Zen_01",
+      "channel_id": "UCEHFyzEqIXEFTnu40E8-89Q",
+      "url": "https://www.youtube.com/watch?v=UUHHTr4I_Xg",
+      "published_at": "2026-12-26T10:34:03Z",
+      "first_seen_at": "2026-12-27T05:43:10Z",
+      "views": 288097,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [
+        "transform"
+      ],
+      "suggested_search_phrase_unverified": "mysterious shocked everyone",
+      "confidence": "单作者、作者自述AI；需核验画面和模仿",
+      "historically_known_named_format": false,
+      "view_tier": "10万级早期观察，不是爆款"
+    },
+    {
+      "title": "GUILE vs DEE JAY | Fan-Made Animation",
+      "channel": "Heydin",
+      "channel_id": "UCnW7ICcDmkZ0MGAso0c8k-g",
+      "url": "https://www.youtube.com/watch?v=o-GiVwy5Q5Q",
+      "published_at": "2026-12-26T12:11:05Z",
+      "first_seen_at": "2026-12-27T05:43:10Z",
+      "views": 211788,
+      "observed_growth_per_hour": null,
+      "ai_evidence": "作者文字自述AI",
+      "actions": [],
+      "suggested_search_phrase_unverified": "guile dee jay",
       "confidence": "单作者、作者自述AI；需核验画面和模仿",
       "historically_known_named_format": false,
       "view_tier": "10万级早期观察，不是爆款"
