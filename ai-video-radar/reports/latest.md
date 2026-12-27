@@ -1,61 +1,61 @@
-# AI 视频新增词日报 | 2026-12-26（北京时间）
+# AI 视频新增词日报 | 2026-12-27（北京时间）
 
 - 本次完成检查：16 个频道；失败/不可用：4 个频道
-- **有历史快照比对的新 URL：75 条（当日累计，非真实网页发布日期）**
-- **本轮扫描额外发现：75 条 URL**
+- **有历史快照比对的新 URL：41 条（当日累计，非真实网页发布日期）**
+- **本轮扫描额外发现：41 条 URL**
 - **需核实的新关键词候选（跨站均衡核验）：30 个**
-- **本次核验详情页：30 条，覆盖 3 个有候选的来源**（每日归档池 75 条；不限于本次新发现）
-- **本轮原始URL全量明细存档：75 条**（如非零，可查看 `reports/2026-12-26-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
+- **本次核验详情页：30 条，覆盖 2 个有候选的来源**（每日归档池 41 条；不限于本次新发现）
+- **本轮原始URL全量明细存档：41 条**（如非零，可查看 `reports/2026-12-27-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
 
 ## 候选新词（基于 URL 差集，热度尚未核实）
 
 | 首次发现 | 候选规范词 | 网站 | 新出现的链接 | 检测类型 |
 |---|---|---|---|---|
-| 2026-12-18 | photo with lyrics create stunning lyric photos easily | CapCut Trending | [页面1](https://www.capcut.com/explore/photo-with-lyrics) | 模板列表首次出现 |
-| 2026-12-26 | 2026 season comes to an end ai video create a cinematic year recap | Media.io | [页面1](https://www.media.io/ai/explore/zone/2026-season-comes-to-an-end-ai-video) | 进入 Sitemap |
-| 2026-12-26 | 2026 the end vn alternative for year end reels | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/2026-the-end-vn-template-alternative) | 进入 Sitemap |
-| 2026-12-26 | car cumbia ai video team shirts cumbia trend | Media.io | [页面1](https://www.media.io/ai/explore/zone/car-cumbia-ai-video) | 进入 Sitemap |
-| 2026-12-26 | closer running dance ai trend from two photos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/closer-running-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | dig in the light ai baby dance trend | Media.io | [页面1](https://www.media.io/ai/explore/zone/dig-in-the-light-ai-baby-dance-trend) | 进入 Sitemap |
-| 2026-12-26 | drunk lion ai trend create a funny night road clip | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/drunk-lion-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | entering 2027 meme ai video | Media.io | [页面1](https://www.media.io/ai/explore/zone/entering-2027-meme-ai-video) | 进入 Sitemap |
-| 2026-12-26 | kemusan dance ai subject 3 footwork from a photo | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/kemusan-dance-ai) | 进入 Sitemap |
-| 2026-12-26 | hi people i have good news dance ai video | Media.io | [页面1](https://www.media.io/ai/explore/zone/hi-people-i-have-good-news-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | night scan effect for ai point cloud videos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/night-scan-effect) | 进入 Sitemap |
-| 2026-12-26 | teri shoshon mein ai trend car transition video | Media.io | [页面1](https://www.media.io/ai/explore/zone/teri-shoshon-mein-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | passport control ai trend make an airport skit | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/passport-control-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | warm by k trap ai trend henry danger edit | Media.io | [页面1](https://www.media.io/ai/explore/zone/warm-k-trap-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | pink shirt snow dance ai make a winter dance video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/pink-shirt-snow-dance-ai) | 进入 Sitemap |
-| 2026-12-26 | 2026 tiktok sticker recap trend capcut | Media.io | [页面1](https://www.media.io/ai/explore/zone/2026-tiktok-sticker-recap-trend) | 进入 Sitemap |
-| 2026-12-26 | randy dance ai trend from a full body photo | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/randy-dance-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | 2026 vs 2027 handshake ai video | Media.io | [页面1](https://www.media.io/ai/explore/zone/2026-vs-2027-handshake-trend) | 进入 Sitemap |
-| 2026-12-26 | rollin n controllin freestyle dance ai baby edits | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/rollin-n-controllin-freestyle-dance) | 进入 Sitemap |
-| 2026-12-26 | aae ho kaa ho beach walk ai video | Media.io | [页面1](https://www.media.io/ai/explore/zone/aae-ho-kaa-ho-beach-walk-trend) | 进入 Sitemap |
-| 2026-12-26 | is seedance free to use version eligibility daily credits and per second rates | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/seedance-free-eligibility-by-version) | 进入 Sitemap |
-| 2026-12-26 | aakash ai tech video prompt trend | Media.io | [页面1](https://www.media.io/ai/explore/zone/aakash-ai-tech) | 进入 Sitemap |
-| 2026-12-26 | single ladies dance ai video from a group photo | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/single-ladies-dance) | 进入 Sitemap |
-| 2026-12-26 | christmas tree ornament cutout filter trend | Media.io | [页面1](https://www.media.io/ai/explore/zone/christmas-tree-ornament-cutout-filter) | 进入 Sitemap |
-| 2026-12-26 | sini dekat aku ai couple and pet reaction videos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/sini-dekat-aku-ai-trend) | 进入 Sitemap |
-| 2026-12-26 | google ai eye animation trend crush filter | Media.io | [页面1](https://www.media.io/ai/explore/zone/google-ai-eye-animation-trend) | 进入 Sitemap |
-| 2026-12-26 | slow drip effect for macro liquid videos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/slow-drip-effect) | 进入 Sitemap |
-| 2026-12-26 | incursion upside down world effect capcut | Media.io | [页面1](https://www.media.io/ai/explore/zone/incursion-upside-down-world-effect) | 进入 Sitemap |
-| 2026-12-26 | you will never glow up trend with two photos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/you-will-never-glow-up-trend) | 进入 Sitemap |
-| 2026-12-26 | my name is richard ai recorder trend pet | Media.io | [页面1](https://www.media.io/ai/explore/zone/my-name-is-richard-ai-recorder-trend) | 进入 Sitemap |
+| 2026-12-27 | 2027 lake transition trend jump on 2026 until it sinks | MakeViral | [页面1](https://www.makeviral.ai/templates/2027-lake-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | ai cê me liga trend atendo ou não atendo video ideas | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-ce-me-liga-trend) | 进入 Sitemap |
+| 2026-12-27 | 2027 motorcycle ai trend ride off as 2026 explodes | MakeViral | [页面1](https://www.makeviral.ai/templates/2027-motorcycle-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | hollow purple gojo filter red and blue energy effect | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/hollow-purple-gojo-filter) | 进入 Sitemap |
+| 2026-12-27 | ai cê me liga ai trend atendo ou não atendo video | MakeViral | [页面1](https://www.makeviral.ai/templates/ai-ce-me-liga-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | new year same me ai trend make the 2027 sofa meme | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/new-year-same-me-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | ai fashion show front row trend video from 1 photo | MakeViral | [页面1](https://www.makeviral.ai/templates/ai-fashion-show-front-row-trend) | 进入 Sitemap |
+| 2026-12-27 | peak 2027 ai trend turn your photo into a summit climb | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/peak-2027-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | are you real estate agents ai trend you and a friend | MakeViral | [页面1](https://www.makeviral.ai/templates/are-you-real-estate-agents-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | viral video trends december 2026 what to film this week | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/viral-video-trends-december-2026) | 进入 Sitemap |
+| 2026-12-27 | beat it dance battle ai trend your photo on stage | MakeViral | [页面1](https://www.makeviral.ai/templates/beat-it-dance-battle-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | 3d scene that builds full worlds in seconds | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/3d-scene-generator) | 进入 Sitemap |
+| 2026-12-27 | bir şey söyleyeceğiz de korktuk ai trend door video | MakeViral | [页面1](https://www.makeviral.ai/templates/bir-sey-soyleyecegiz-de-korktuk-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | youtube chapter to create timestamps in seconds | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/youtube-chapter-generator) | 进入 Sitemap |
+| 2026-12-27 | chika dance ai trend you or your pet does the moves | MakeViral | [页面1](https://www.makeviral.ai/templates/chika-dance-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | 6 and 7 new year ai video a goodbye to 2026 | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/6-and-7-new-year-ai-video) | 进入 Sitemap |
+| 2026-12-27 | gorilla dance ai trend dance with a gorilla from a photo | MakeViral | [页面1](https://www.makeviral.ai/templates/dance-with-a-gorilla-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | chiwawa cat transition fisheye dance and paw tap prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/chiwawa-cat-transition) | 进入 Sitemap |
+| 2026-12-27 | desi wedding couple ai trend nepali wedding night video | MakeViral | [页面1](https://www.makeviral.ai/templates/desi-wedding-couple-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | fireworks concert transition from lakeside to live show | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/fireworks-concert-transition) | 进入 Sitemap |
+| 2026-12-27 | dila teer bija ai trend stand between two friends | MakeViral | [页面1](https://www.makeviral.ai/templates/dila-teer-bija-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | miss prompt 2027 ai video 3 new year prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/miss-prompt-2027) | 进入 Sitemap |
+| 2026-12-27 | doomsday incursion ai trend two earths in the sky | MakeViral | [页面1](https://www.makeviral.ai/templates/doomsday-incursion-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | music visualizer maker to turn tracks into video loops | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/music-visualizer) | 进入 Sitemap |
+| 2026-12-27 | gocek mini soccer ai trend dribble video from one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/gocek-mini-soccer-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | peak brainrot unicorn ai video make the rainbow ride | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/peak-brainrot-unicorn) | 进入 Sitemap |
+| 2026-12-27 | grapes in mouth ai trend make the 47 grapes meme | MakeViral | [页面1](https://www.makeviral.ai/templates/grapes-in-mouth-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | shahrukh khan pose video prompt arms open in slow motion | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/shahrukh-khan-pose-video-prompt) | 进入 Sitemap |
+| 2026-12-27 | i dont like how i look in this photo ai trend | MakeViral | [页面1](https://www.makeviral.ai/templates/i-dont-like-how-i-look-in-this-photo-ai-trend) | 进入 Sitemap |
+| 2026-12-27 | step into 2027 ai video fire walk and fireworks prompts | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/step-into-2027-ai-video) | 进入 Sitemap |
 
 > 注意：这里的“新增”是自上次**成功快照**以来新增的 URL，不等于网页在当天发布；发现词 ≠ 已确认爆火。
 
 ## 可点开的核查入口（供运营核实趋势和竞品）
 
-- **photo with lyrics create stunning lyric photos easily**： [TikTok](https://www.tiktok.com/search?q=photo+with+lyrics+create+stunning+lyric+photos+easily) · [YouTube](https://www.youtube.com/results?search_query=photo+with+lyrics+create+stunning+lyric+photos+easily) · [Google](https://www.google.com/search?q=photo+with+lyrics+create+stunning+lyric+photos+easily) · [Google Trends](https://trends.google.com/trends/explore?q=photo+with+lyrics+create+stunning+lyric+photos+easily)
-- **2026 season comes to an end ai video create a cinematic year recap**： [TikTok](https://www.tiktok.com/search?q=2026+season+comes+to+an+end+ai+video+create+a+cinematic+year+recap) · [YouTube](https://www.youtube.com/results?search_query=2026+season+comes+to+an+end+ai+video+create+a+cinematic+year+recap) · [Google](https://www.google.com/search?q=2026+season+comes+to+an+end+ai+video+create+a+cinematic+year+recap) · [Google Trends](https://trends.google.com/trends/explore?q=2026+season+comes+to+an+end+ai+video+create+a+cinematic+year+recap)
-- **2026 the end vn alternative for year end reels**： [TikTok](https://www.tiktok.com/search?q=2026+the+end+vn+alternative+for+year+end+reels) · [YouTube](https://www.youtube.com/results?search_query=2026+the+end+vn+alternative+for+year+end+reels) · [Google](https://www.google.com/search?q=2026+the+end+vn+alternative+for+year+end+reels) · [Google Trends](https://trends.google.com/trends/explore?q=2026+the+end+vn+alternative+for+year+end+reels)
-- **car cumbia ai video team shirts cumbia trend**： [TikTok](https://www.tiktok.com/search?q=car+cumbia+ai+video+team+shirts+cumbia+trend) · [YouTube](https://www.youtube.com/results?search_query=car+cumbia+ai+video+team+shirts+cumbia+trend) · [Google](https://www.google.com/search?q=car+cumbia+ai+video+team+shirts+cumbia+trend) · [Google Trends](https://trends.google.com/trends/explore?q=car+cumbia+ai+video+team+shirts+cumbia+trend)
-- **closer running dance ai trend from two photos**： [TikTok](https://www.tiktok.com/search?q=closer+running+dance+ai+trend+from+two+photos) · [YouTube](https://www.youtube.com/results?search_query=closer+running+dance+ai+trend+from+two+photos) · [Google](https://www.google.com/search?q=closer+running+dance+ai+trend+from+two+photos) · [Google Trends](https://trends.google.com/trends/explore?q=closer+running+dance+ai+trend+from+two+photos)
-- **dig in the light ai baby dance trend**： [TikTok](https://www.tiktok.com/search?q=dig+in+the+light+ai+baby+dance+trend) · [YouTube](https://www.youtube.com/results?search_query=dig+in+the+light+ai+baby+dance+trend) · [Google](https://www.google.com/search?q=dig+in+the+light+ai+baby+dance+trend) · [Google Trends](https://trends.google.com/trends/explore?q=dig+in+the+light+ai+baby+dance+trend)
-- **drunk lion ai trend create a funny night road clip**： [TikTok](https://www.tiktok.com/search?q=drunk+lion+ai+trend+create+a+funny+night+road+clip) · [YouTube](https://www.youtube.com/results?search_query=drunk+lion+ai+trend+create+a+funny+night+road+clip) · [Google](https://www.google.com/search?q=drunk+lion+ai+trend+create+a+funny+night+road+clip) · [Google Trends](https://trends.google.com/trends/explore?q=drunk+lion+ai+trend+create+a+funny+night+road+clip)
-- **entering 2027 meme ai video**： [TikTok](https://www.tiktok.com/search?q=entering+2027+meme+ai+video) · [YouTube](https://www.youtube.com/results?search_query=entering+2027+meme+ai+video) · [Google](https://www.google.com/search?q=entering+2027+meme+ai+video) · [Google Trends](https://trends.google.com/trends/explore?q=entering+2027+meme+ai+video)
-- **kemusan dance ai subject 3 footwork from a photo**： [TikTok](https://www.tiktok.com/search?q=kemusan+dance+ai+subject+3+footwork+from+a+photo) · [YouTube](https://www.youtube.com/results?search_query=kemusan+dance+ai+subject+3+footwork+from+a+photo) · [Google](https://www.google.com/search?q=kemusan+dance+ai+subject+3+footwork+from+a+photo) · [Google Trends](https://trends.google.com/trends/explore?q=kemusan+dance+ai+subject+3+footwork+from+a+photo)
-- **hi people i have good news dance ai video**： [TikTok](https://www.tiktok.com/search?q=hi+people+i+have+good+news+dance+ai+video) · [YouTube](https://www.youtube.com/results?search_query=hi+people+i+have+good+news+dance+ai+video) · [Google](https://www.google.com/search?q=hi+people+i+have+good+news+dance+ai+video) · [Google Trends](https://trends.google.com/trends/explore?q=hi+people+i+have+good+news+dance+ai+video)
+- **2027 lake transition trend jump on 2026 until it sinks**： [TikTok](https://www.tiktok.com/search?q=2027+lake+transition+trend+jump+on+2026+until+it+sinks) · [YouTube](https://www.youtube.com/results?search_query=2027+lake+transition+trend+jump+on+2026+until+it+sinks) · [Google](https://www.google.com/search?q=2027+lake+transition+trend+jump+on+2026+until+it+sinks) · [Google Trends](https://trends.google.com/trends/explore?q=2027+lake+transition+trend+jump+on+2026+until+it+sinks)
+- **ai cê me liga trend atendo ou não atendo video ideas**： [TikTok](https://www.tiktok.com/search?q=ai+c%C3%AA+me+liga+trend+atendo+ou+n%C3%A3o+atendo+video+ideas) · [YouTube](https://www.youtube.com/results?search_query=ai+c%C3%AA+me+liga+trend+atendo+ou+n%C3%A3o+atendo+video+ideas) · [Google](https://www.google.com/search?q=ai+c%C3%AA+me+liga+trend+atendo+ou+n%C3%A3o+atendo+video+ideas) · [Google Trends](https://trends.google.com/trends/explore?q=ai+c%C3%AA+me+liga+trend+atendo+ou+n%C3%A3o+atendo+video+ideas)
+- **2027 motorcycle ai trend ride off as 2026 explodes**： [TikTok](https://www.tiktok.com/search?q=2027+motorcycle+ai+trend+ride+off+as+2026+explodes) · [YouTube](https://www.youtube.com/results?search_query=2027+motorcycle+ai+trend+ride+off+as+2026+explodes) · [Google](https://www.google.com/search?q=2027+motorcycle+ai+trend+ride+off+as+2026+explodes) · [Google Trends](https://trends.google.com/trends/explore?q=2027+motorcycle+ai+trend+ride+off+as+2026+explodes)
+- **hollow purple gojo filter red and blue energy effect**： [TikTok](https://www.tiktok.com/search?q=hollow+purple+gojo+filter+red+and+blue+energy+effect) · [YouTube](https://www.youtube.com/results?search_query=hollow+purple+gojo+filter+red+and+blue+energy+effect) · [Google](https://www.google.com/search?q=hollow+purple+gojo+filter+red+and+blue+energy+effect) · [Google Trends](https://trends.google.com/trends/explore?q=hollow+purple+gojo+filter+red+and+blue+energy+effect)
+- **ai cê me liga ai trend atendo ou não atendo video**： [TikTok](https://www.tiktok.com/search?q=ai+c%C3%AA+me+liga+ai+trend+atendo+ou+n%C3%A3o+atendo+video) · [YouTube](https://www.youtube.com/results?search_query=ai+c%C3%AA+me+liga+ai+trend+atendo+ou+n%C3%A3o+atendo+video) · [Google](https://www.google.com/search?q=ai+c%C3%AA+me+liga+ai+trend+atendo+ou+n%C3%A3o+atendo+video) · [Google Trends](https://trends.google.com/trends/explore?q=ai+c%C3%AA+me+liga+ai+trend+atendo+ou+n%C3%A3o+atendo+video)
+- **new year same me ai trend make the 2027 sofa meme**： [TikTok](https://www.tiktok.com/search?q=new+year+same+me+ai+trend+make+the+2027+sofa+meme) · [YouTube](https://www.youtube.com/results?search_query=new+year+same+me+ai+trend+make+the+2027+sofa+meme) · [Google](https://www.google.com/search?q=new+year+same+me+ai+trend+make+the+2027+sofa+meme) · [Google Trends](https://trends.google.com/trends/explore?q=new+year+same+me+ai+trend+make+the+2027+sofa+meme)
+- **ai fashion show front row trend video from 1 photo**： [TikTok](https://www.tiktok.com/search?q=ai+fashion+show+front+row+trend+video+from+1+photo) · [YouTube](https://www.youtube.com/results?search_query=ai+fashion+show+front+row+trend+video+from+1+photo) · [Google](https://www.google.com/search?q=ai+fashion+show+front+row+trend+video+from+1+photo) · [Google Trends](https://trends.google.com/trends/explore?q=ai+fashion+show+front+row+trend+video+from+1+photo)
+- **peak 2027 ai trend turn your photo into a summit climb**： [TikTok](https://www.tiktok.com/search?q=peak+2027+ai+trend+turn+your+photo+into+a+summit+climb) · [YouTube](https://www.youtube.com/results?search_query=peak+2027+ai+trend+turn+your+photo+into+a+summit+climb) · [Google](https://www.google.com/search?q=peak+2027+ai+trend+turn+your+photo+into+a+summit+climb) · [Google Trends](https://trends.google.com/trends/explore?q=peak+2027+ai+trend+turn+your+photo+into+a+summit+climb)
+- **are you real estate agents ai trend you and a friend**： [TikTok](https://www.tiktok.com/search?q=are+you+real+estate+agents+ai+trend+you+and+a+friend) · [YouTube](https://www.youtube.com/results?search_query=are+you+real+estate+agents+ai+trend+you+and+a+friend) · [Google](https://www.google.com/search?q=are+you+real+estate+agents+ai+trend+you+and+a+friend) · [Google Trends](https://trends.google.com/trends/explore?q=are+you+real+estate+agents+ai+trend+you+and+a+friend)
+- **viral video trends december 2026 what to film this week**： [TikTok](https://www.tiktok.com/search?q=viral+video+trends+december+2026+what+to+film+this+week) · [YouTube](https://www.youtube.com/results?search_query=viral+video+trends+december+2026+what+to+film+this+week) · [Google](https://www.google.com/search?q=viral+video+trends+december+2026+what+to+film+this+week) · [Google Trends](https://trends.google.com/trends/explore?q=viral+video+trends+december+2026+what+to+film+this+week)
 
 本期不输出未经验证的搜索量、视频播放数，也不为了凑足 Top 3 推荐旧词。
 
@@ -68,6 +68,27 @@
 
 | 候选词 | 月量 | 日量 | Intitle | KD | 所需外链 | KGR | EKGR | KDROI(%) | 数据推算说明 | 市场 | 数据来源/日期 | 状态 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|
+| ai cê me liga trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 2027 motorcycle ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai cê me liga ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| new year same me ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai fashion show front row trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| peak 2027 ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| are you real estate agents ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| beat it dance battle ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| bir şey söyleyeceğiz de korktuk ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| chika dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 6 and 7 new year ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| gorilla dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| desi wedding couple ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| dila teer bija ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| miss prompt 2027 ai video 3 new year prompts | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| doomsday incursion ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| gocek mini soccer ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| peak brainrot unicorn ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| grapes in mouth ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| i dont like how i look in this photo ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| step into 2027 ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | 2026 season comes to an end ai video create a cinematic year recap | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | car cumbia ai video team shirts cumbia trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | closer running dance ai trend from two photos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
@@ -87,27 +108,6 @@
 | aae ho kaa ho beach walk ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | aakash ai tech video prompt trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | single ladies dance ai video from a group photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| sini dekat aku ai couple and pet reaction videos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| google ai eye animation trend crush filter | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| my name is richard ai recorder trend pet | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| boo dance ai | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 2027 is coming buddy ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 6 and 7 new year ai video goodbye 2026 hello 2027 | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| isekai ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| ai car driving off cliff meme create pov prank videos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| group dance generator ai | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| archive fashion pose ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| banquet dance ai create a wedding dance video from photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| firecracker car ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| buff santa bathtub ai trend muscle santa ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| first day as an assassin ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| cat guardian anime ai create anime pet guardian videos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| german flow dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| closer running ai dance trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| goku saves everyone ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| déjame sobre los labios ai trend ai stadium singer video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| ooh tres leches meme ai make a split face reaction | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 3d cartoon dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 
 可通过 \`data/keyword_metrics.csv\` 导入真实数据。全自动付费取数需单独启用，未启用时不编造数字。
 
@@ -120,11 +120,11 @@
 | CapCut Trending | not a sitemap-based feed | 70 links from 1/1 listings |
 | Viggle Meme | 12 relevant URLs in sitemap | 3 links from 1/1 listings |
 | Higgsfield Viral | 184 relevant URLs in sitemap | 29 links from 2/2 listings |
-| MakeViral | 1097 relevant URLs in sitemap | 1069 links from 2/2 listings |
+| MakeViral | 1122 relevant URLs in sitemap | 1094 links from 2/2 listings |
 | Zooop | 405 relevant URLs in sitemap | 98 links from 2/2 listings |
 | PixVerse | 0 relevant URLs in sitemap | no server-rendered template links (possibly JS/login) |
 | Media.io | 3480 relevant URLs in sitemap | 174 links from 3/3 listings |
-| Dreamina | 3586 relevant URLs in sitemap | 30 links from 2/2 listings |
+| Dreamina | 3601 relevant URLs in sitemap | 30 links from 2/2 listings |
 
 逐站采集详情及基线/不可用状态见 [health-latest.csv](health-latest.csv)。频道不可用不等于 0 新增。
 

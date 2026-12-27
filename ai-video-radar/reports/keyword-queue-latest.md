@@ -1,11 +1,11 @@
 # AI Video complete URL and keyword inventory
 
-Report date: **2026-12-26**
+Report date: **2026-12-27**
 
-- URL rows reviewed: **75**
-- Distinct URL observations: **75**
-- Keyword candidates preserved (including earlier scans): **4986**
-- Keywords without verified Trends evidence: **4986**
+- URL rows reviewed: **41**
+- Distinct URL observations: **41**
+- Keyword candidates preserved (including earlier scans): **5017**
+- Keywords without verified Trends evidence: **5017**
 
 The short daily Top 30 display is not the full candidate universe.
 Full URL coverage: url-audit-latest.csv. Full keyword coverage: keyword-queue-latest.csv.
@@ -13,6 +13,7 @@ No Google Trends, SERP, or original website publication dates were inferred.
 
 ## High priority for next verification (display only)
 
+- **new year same me ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/new-year-same-me-ai-trend
 - **sini dekat aku ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/sini-dekat-aku-ai-trend
 - **randy dance ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/randy-dance-ai-trend
 - **passport control ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/passport-control-ai-trend
@@ -32,4 +33,3 @@ No Google Trends, SERP, or original website publication dates were inferred.
 - **gd anthem ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/gd-anthem-ai-trend
 - **dez and troy ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/dez-and-troy-ai-trend
 - **dancing chihuahua ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/dancing-chihuahua-ai-trend
-- **cat transition ai trend** — 3 sources · PENDING_TRENDS_VERIFICATION · https://www.makeviral.ai/templates/cat-transition-ai-trend
