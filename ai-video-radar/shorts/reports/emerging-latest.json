@@ -1,62 +1,12 @@
 {
-  "generated_at": "2026-12-27T05:43:14.748266+00:00",
-  "source_snapshot_at": "2026-12-27T05:43:10Z",
-  "source_video_count": 2809,
-  "published_last_24h_with_channel": 252,
-  "shared_name_groups": 3,
+  "generated_at": "2026-12-27T15:20:23.773321+00:00",
+  "source_snapshot_at": "2026-12-27T15:20:20Z",
+  "source_video_count": 2750,
+  "published_last_24h_with_channel": 199,
+  "shared_name_groups": 2,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
-    {
-      "anchor": "#motivation",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
-      "previously_observed_older_video": true,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "Ai video #viral #trendingshorts #motivation #fyp",
-          "channel": "sahil kumar",
-          "channel_id": "UC9ttCdjONLvx_f04drk-NYw",
-          "url": "https://www.youtube.com/watch?v=_6Hu2Y5VqtU",
-          "published_at": "2026-12-26T11:14:44Z",
-          "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 1293,
-          "observed_growth_per_hour": 0.0,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Paise kamao💸 # #aivideo #motivation #motivationalvideo #trend",
-          "channel": "Ai Vines ",
-          "channel_id": "UCmVawXBtwL4mb8IGw0r874g",
-          "url": "https://www.youtube.com/watch?v=bpsz7lT4B2M",
-          "published_at": "2026-12-26T17:35:51Z",
-          "first_seen_at": "2026-12-26T23:39:49Z",
-          "views": 5,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "❤️❤️❤️❤️ #trend #motivational #automobile #motivation #subscribe #aivideo #comedy #selfimprovement❤️",
-          "channel": "Ajeet Kumar",
-          "channel_id": "UCf3Whds-fVySnGtaocWS3ww",
-          "url": "https://www.youtube.com/watch?v=yLPKvMt3ac8",
-          "published_at": "2026-12-26T16:39:30Z",
-          "first_seen_at": "2026-12-26T23:39:49Z",
-          "views": 4,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
     {
       "anchor": "#popular",
       "anchor_type": "tag",
@@ -96,7 +46,7 @@
       ]
     },
     {
-      "anchor": "#drawing",
+      "anchor": "#motivation",
       "anchor_type": "tag",
       "unique_channels": 2,
       "ai_claimed_channels": 2,
@@ -108,82 +58,31 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "AI video for Artists 🎨..Ammi said apna drawing ..,..#shorts #aivideo #viral #trending #drawing #art",
-          "channel": "All Rounder Talent 🤗",
-          "channel_id": "UCsxKufjAct5-bNZ1HILjECg",
-          "url": "https://www.youtube.com/watch?v=mz8CGsIAk6c",
-          "published_at": "2026-12-26T13:42:19Z",
-          "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 2533,
-          "observed_growth_per_hour": 10.4,
+          "title": "Paise kamao💸 # #aivideo #motivation #motivationalvideo #trend",
+          "channel": "Ai Vines ",
+          "channel_id": "UCmVawXBtwL4mb8IGw0r874g",
+          "url": "https://www.youtube.com/watch?v=bpsz7lT4B2M",
+          "published_at": "2026-12-26T17:35:51Z",
+          "first_seen_at": "2026-12-26T23:39:49Z",
+          "views": 5,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "#ai #trendingshorts #trecter #drawing #driving #driver #viral #aivideo #aishorts #trend",
-          "channel": "ÅJAY sangiya 💞💯",
-          "channel_id": "UC0ZRqT1iYpp_19jXItyTpkA",
-          "url": "https://www.youtube.com/watch?v=Ag-nzsnMDsI",
-          "published_at": "2026-12-26T15:05:58Z",
-          "first_seen_at": "2026-12-26T20:07:32Z",
-          "views": 2057,
-          "observed_growth_per_hour": 77.4,
+          "title": "❤️❤️❤️❤️ #trend #motivational #automobile #motivation #subscribe #aivideo #comedy #selfimprovement❤️",
+          "channel": "Ajeet Kumar",
+          "channel_id": "UCf3Whds-fVySnGtaocWS3ww",
+          "url": "https://www.youtube.com/watch?v=yLPKvMt3ac8",
+          "published_at": "2026-12-26T16:39:30Z",
+          "first_seen_at": "2026-12-26T23:39:49Z",
+          "views": 4,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "Rabbit Stole His Carrot! 😱🥕 #Shorts #ViralShorts #AIAnimation",
-      "channel": "SKATING KING 12",
-      "channel_id": "UCHPm52rARTaVNJnWNhRn83Q",
-      "url": "https://www.youtube.com/watch?v=e2GsBEyxd10",
-      "published_at": "2026-12-26T15:07:39Z",
-      "first_seen_at": "2026-12-27T05:43:10Z",
-      "views": 385992,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "rabbit stole carrot",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Her Mysterious Transformation Shocked Everyone! 😱❤️ | AI Animated Story",
-      "channel": "Editor_Zen_01",
-      "channel_id": "UCEHFyzEqIXEFTnu40E8-89Q",
-      "url": "https://www.youtube.com/watch?v=UUHHTr4I_Xg",
-      "published_at": "2026-12-26T10:34:03Z",
-      "first_seen_at": "2026-12-27T05:43:10Z",
-      "views": 288097,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [
-        "transform"
-      ],
-      "suggested_search_phrase_unverified": "mysterious shocked everyone",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "GUILE vs DEE JAY | Fan-Made Animation",
-      "channel": "Heydin",
-      "channel_id": "UCnW7ICcDmkZ0MGAso0c8k-g",
-      "url": "https://www.youtube.com/watch?v=o-GiVwy5Q5Q",
-      "published_at": "2026-12-26T12:11:05Z",
-      "first_seen_at": "2026-12-27T05:43:10Z",
-      "views": 211788,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "guile dee jay",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
