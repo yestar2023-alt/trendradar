@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-27 23:20
-- 数据库视频：2750；24小时内且有频道ID的非教程候选：199
-- 自动发现跨账号同名/同词线索：2
+- 最新成功快照（北京）：2026-12-28 04:39
+- 数据库视频：2802；24小时内且有频道ID的非教程候选：239
+- 自动发现跨账号同名/同词线索：1
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,33 +13,28 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. #popular
+### 1. #chicken
 
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Fruit Fun Tv | [Dono ke Bich Pyar ho gaya ❤️ #aivideo #aifruits #funny #trend #trending #popular #youtubeshorts](https://www.youtube.com/watch?v=6nREBjYglnM) | 2026-12-27 00:48 | 2026-12-27 07:39 | 11 | 待多次采样 | 作者文字自述AI |
-| BUS KING | [sapwa ai video #viral #trending #trend #popular #explore #explore #sapwa #ai #aivideo](https://www.youtube.com/watch?v=dwFetTvLtOk) | 2026-12-26 23:38 | 2026-12-27 04:07 | 0 | 0.0 | 作者文字自述AI |
-
-### 2. #motivation
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Ai Vines  | [Paise kamao💸 # #aivideo #motivation #motivationalvideo #trend](https://www.youtube.com/watch?v=bpsz7lT4B2M) | 2026-12-27 01:35 | 2026-12-27 07:39 | 5 | 待多次采样 | 作者文字自述AI |
-| Ajeet Kumar | [❤️❤️❤️❤️ #trend #motivational #automobile #motivation #subscribe #aivideo #comedy #selfimprovement❤️](https://www.youtube.com/watch?v=yLPKvMt3ac8) | 2026-12-27 00:39 | 2026-12-27 07:39 | 4 | 待多次采样 | 作者文字自述AI |
+| An Average Mallu MoM | [ആർത്തി #aishorts #couplecomedy #aivideo #food #offer #biriyani #mandhi #chicken #funny #trend #fyp](https://www.youtube.com/watch?v=nQIRpfX60xc) | 2026-12-27 21:35 | 2026-12-27 23:20 | 4767 | 556.2 | 作者文字自述AI |
+| Ayesha Khaliq | [🐣 Watch A Cockatiel Chick Hatch In Real Time#ai #aivideo #birds #cat #chicken #artist #shorts](https://www.youtube.com/watch?v=Nq3w9TQDydI) | 2026-12-27 12:47 | 2026-12-28 04:39 | 1364 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
+| Dreamy Whimsy | [Meree chhote se ye sapne!! 🥹🎀 #cute #little #family #love #aianimation #trending #sukoon #ytshorts](https://www.youtube.com/watch?v=LxNHWEhJHTQ) | 10万级早期观察，不是爆款 | 2026-12-27 08:51 | 2026-12-28 04:39 | 433938 | 待二次采样 |
+| Crezy AI | [🌕 Baby Nandi Tries To Eat The Moon #youtubeshorts #shortsfeed #shortvideo #shorts #short #ai](https://www.youtube.com/watch?v=e0isY6bQ1G0) | 10万级早期观察，不是爆款 | 2026-12-27 09:14 | 2026-12-28 04:39 | 328448 | 待二次采样 |
+| Golu | [Tiny Cute Cats With Big Personalities! #shorts #viral #petlover](https://www.youtube.com/watch?v=PldAcuuHCyU) | 10万级早期观察，不是爆款 | 2026-12-27 10:27 | 2026-12-28 04:39 | 253044 | 待二次采样 |
+| Cozy Desi Life | [🐟🌊 A Beautiful Village River View / Fish Swimming & Train Passing 🚂🌿 #Shorts #Ghibli #aianimation](https://www.youtube.com/watch?v=URlihKLNa9w) | 10万级早期观察，不是爆款 | 2026-12-27 15:48 | 2026-12-28 04:39 | 211663 | 待二次采样 |
+| PlayExperiment | [Can I Survive This Insane Rooftop Run? 🏃🔥#crazygameplay #aianimation](https://www.youtube.com/watch?v=kdIHOCcXB2M) | 10万级早期观察，不是爆款 | 2026-12-27 08:28 | 2026-12-28 04:39 | 196464 | 待二次采样 |
+| Monika art | [The Children's Plates Are Empty 🕊️💔 #shorts #aianimation #viral #trending](https://www.youtube.com/watch?v=-nT_w9rrWkM) | 10万级早期观察，不是爆款 | 2026-12-27 08:30 | 2026-12-28 04:39 | 170709 | 待二次采样 |
+| FRAGBOY GAME | [Oson pul lekin? #uzbekistan #uzbek #uzb #aianimation #uzbekiston](https://www.youtube.com/watch?v=QSORc0Fv86A) | 10万级早期观察，不是爆款 | 2026-12-27 14:53 | 2026-12-28 04:39 | 112348 | 待二次采样 |
 
 ## 人工核验清单
 
