@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-28 04:39
-- 数据库视频：2802；24小时内且有频道ID的非教程候选：239
-- 自动发现跨账号同名/同词线索：1
+- 最新成功快照（北京）：2026-12-28 14:28
+- 数据库视频：2788；24小时内且有频道ID的非教程候选：215
+- 自动发现跨账号同名/同词线索：5
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,28 +13,70 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. #chicken
+### 1. sapua ka
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：3；其中AI文字自述频道：3；视频：3
+- 相同动作词：无；主文案复用比例：67%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
+| BLACK HAWK_ 10k | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend](https://www.youtube.com/watch?v=wR5868L-kEs) | 2026-12-28 09:48 | 2026-12-28 14:28 | 2 | 待多次采样 | 作者文字自述AI |
+| Ammu  | [sapua ka Dosti ka pyar 🥺 #sapua#aivideo#viral#trend](https://www.youtube.com/watch?v=r5e7PwX7aOU) | 2026-12-27 18:06 | 2026-12-27 23:20 | 1 | 待多次采样 | 作者文字自述AI |
+
+### 2. #freefire
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：3；其中AI文字自述频道：2；视频：3
+- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| RAVEXA FLIMS | [Sheru bhai ye kaha fass gye 🔥 #sheru #bhai #ai #video #and #freefire #viral #trending #shorts](https://www.youtube.com/watch?v=NnbAbF4BiqI) | 2026-12-28 09:01 | 2026-12-28 14:28 | 5 | 待多次采样 | AI制作未验证 |
+| @blody_bhai95 | [😱my AI video look 💌 #trending #trendingshorts #viral #viralvideo #blogger #freefire #freefireindia](https://www.youtube.com/watch?v=l-VeGyKIxaA) | 2026-12-27 20:00 | 2026-12-27 23:20 | 3 | 待多次采样 | 作者文字自述AI |
+| M14X !Zz Gaming  | [Maxim and kelly love's story.. #freefire #ai#aivideo](https://www.youtube.com/watch?v=iN50wHPoBbU) | 2026-12-28 10:35 | 2026-12-28 14:28 | 0 | 待多次采样 | 作者文字自述AI |
+
+### 3. #bollywood
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：3
+- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| DreamTune Ai | [Ye Raatein Ye Mausam Nadi Ka Kinara / Old Bollywood Song / #ai #song #bollywood](https://www.youtube.com/watch?v=d81ceb7i5uA) | 2026-12-27 19:57 | 2026-12-27 23:20 | 3012 | 154.2 | 作者文字自述AI |
+| DreamTune Ai | [Pal Pal Dil Ke Paas / Old Bollywood Song / #song #bollywood #ai #trending](https://www.youtube.com/watch?v=ygnwGk1nb3I) | 2026-12-28 12:22 | 2026-12-28 14:28 | 412 | 待多次采样 | 作者文字自述AI |
+| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
+
+### 4. #motivation
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
 - 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| An Average Mallu MoM | [ആർത്തി #aishorts #couplecomedy #aivideo #food #offer #biriyani #mandhi #chicken #funny #trend #fyp](https://www.youtube.com/watch?v=nQIRpfX60xc) | 2026-12-27 21:35 | 2026-12-27 23:20 | 4767 | 556.2 | 作者文字自述AI |
-| Ayesha Khaliq | [🐣 Watch A Cockatiel Chick Hatch In Real Time#ai #aivideo #birds #cat #chicken #artist #shorts](https://www.youtube.com/watch?v=Nq3w9TQDydI) | 2026-12-27 12:47 | 2026-12-28 04:39 | 1364 | 待多次采样 | 作者文字自述AI |
+| Creators Ai video | [Ai video cat and snake fight # #youtubeshorts # #mostpopular # virel shorts # #motivation 🦍✅📌](https://www.youtube.com/watch?v=ta62u7zHTqE) | 2026-12-27 18:40 | 2026-12-28 04:39 | 2965 | 98.8 | 作者文字自述AI |
+| R D STUDIO RAVIRAJ | [Jay Bheem video #trending #shorts #viral #vlog #ai #aivideo #new #motivation #ambedkar #video #yt](https://www.youtube.com/watch?v=ZpwrkYSJmf4) | 2026-12-28 12:12 | 2026-12-28 14:28 | 66 | 待多次采样 | 作者文字自述AI |
+
+### 5. sapua ka dost ka
+
+- 初判：多账号粘贴近似相同标题——疑似批量转发，未证实独立创作；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：100%；人工复核优先级分：12/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
+| BLACK HAWK_ 10k | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend](https://www.youtube.com/watch?v=wR5868L-kEs) | 2026-12-28 09:48 | 2026-12-28 14:28 | 2 | 待多次采样 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Dreamy Whimsy | [Meree chhote se ye sapne!! 🥹🎀 #cute #little #family #love #aianimation #trending #sukoon #ytshorts](https://www.youtube.com/watch?v=LxNHWEhJHTQ) | 10万级早期观察，不是爆款 | 2026-12-27 08:51 | 2026-12-28 04:39 | 433938 | 待二次采样 |
-| Crezy AI | [🌕 Baby Nandi Tries To Eat The Moon #youtubeshorts #shortsfeed #shortvideo #shorts #short #ai](https://www.youtube.com/watch?v=e0isY6bQ1G0) | 10万级早期观察，不是爆款 | 2026-12-27 09:14 | 2026-12-28 04:39 | 328448 | 待二次采样 |
-| Golu | [Tiny Cute Cats With Big Personalities! #shorts #viral #petlover](https://www.youtube.com/watch?v=PldAcuuHCyU) | 10万级早期观察，不是爆款 | 2026-12-27 10:27 | 2026-12-28 04:39 | 253044 | 待二次采样 |
-| Cozy Desi Life | [🐟🌊 A Beautiful Village River View / Fish Swimming & Train Passing 🚂🌿 #Shorts #Ghibli #aianimation](https://www.youtube.com/watch?v=URlihKLNa9w) | 10万级早期观察，不是爆款 | 2026-12-27 15:48 | 2026-12-28 04:39 | 211663 | 待二次采样 |
-| PlayExperiment | [Can I Survive This Insane Rooftop Run? 🏃🔥#crazygameplay #aianimation](https://www.youtube.com/watch?v=kdIHOCcXB2M) | 10万级早期观察，不是爆款 | 2026-12-27 08:28 | 2026-12-28 04:39 | 196464 | 待二次采样 |
-| Monika art | [The Children's Plates Are Empty 🕊️💔 #shorts #aianimation #viral #trending](https://www.youtube.com/watch?v=-nT_w9rrWkM) | 10万级早期观察，不是爆款 | 2026-12-27 08:30 | 2026-12-28 04:39 | 170709 | 待二次采样 |
-| FRAGBOY GAME | [Oson pul lekin? #uzbekistan #uzbek #uzb #aianimation #uzbekiston](https://www.youtube.com/watch?v=QSORc0Fv86A) | 10万级早期观察，不是爆款 | 2026-12-27 14:53 | 2026-12-28 04:39 | 112348 | 待二次采样 |
+| Cozy Desi Life | [🐟🌊 A Beautiful Village River View / Fish Swimming & Train Passing 🚂🌿 #Shorts #Ghibli #aianimation](https://www.youtube.com/watch?v=URlihKLNa9w) | 10万级早期观察，不是爆款 | 2026-12-27 15:48 | 2026-12-28 04:39 | 310528 | 10,068.0 |
+| FRAGBOY GAME | [Oson pul lekin? #uzbekistan #uzbek #uzb #aianimation #uzbekiston](https://www.youtube.com/watch?v=QSORc0Fv86A) | 10万级早期观察，不是爆款 | 2026-12-27 14:53 | 2026-12-28 04:39 | 119381 | 716.2 |
 
 ## 人工核验清单
 
