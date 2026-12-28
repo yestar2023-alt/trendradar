@@ -1,7 +1,7 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-28 14:28
-- 数据库视频：2788；24小时内且有频道ID的非教程候选：215
+- 最新成功快照（北京）：2026-12-29 02:59
+- 数据库视频：2711；24小时内且有频道ID的非教程候选：203
 - 自动发现跨账号同名/同词线索：5
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
@@ -13,43 +13,33 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. sapua ka
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
-- 独立频道：3；其中AI文字自述频道：3；视频：3
-- 相同动作词：无；主文案复用比例：67%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
-| BLACK HAWK_ 10k | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend](https://www.youtube.com/watch?v=wR5868L-kEs) | 2026-12-28 09:48 | 2026-12-28 14:28 | 2 | 待多次采样 | 作者文字自述AI |
-| Ammu  | [sapua ka Dosti ka pyar 🥺 #sapua#aivideo#viral#trend](https://www.youtube.com/watch?v=r5e7PwX7aOU) | 2026-12-27 18:06 | 2026-12-27 23:20 | 1 | 待多次采样 | 作者文字自述AI |
-
-### 2. #freefire
+### 1. all characters
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：3；其中AI文字自述频道：2；视频：3
-- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+- 独立频道：5；其中AI文字自述频道：3；视频：5
+- 相同动作词：无；主文案复用比例：20%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| RAVEXA FLIMS | [Sheru bhai ye kaha fass gye 🔥 #sheru #bhai #ai #video #and #freefire #viral #trending #shorts](https://www.youtube.com/watch?v=NnbAbF4BiqI) | 2026-12-28 09:01 | 2026-12-28 14:28 | 5 | 待多次采样 | AI制作未验证 |
-| @blody_bhai95 | [😱my AI video look 💌 #trending #trendingshorts #viral #viralvideo #blogger #freefire #freefireindia](https://www.youtube.com/watch?v=l-VeGyKIxaA) | 2026-12-27 20:00 | 2026-12-27 23:20 | 3 | 待多次采样 | 作者文字自述AI |
-| M14X !Zz Gaming  | [Maxim and kelly love's story.. #freefire #ai#aivideo](https://www.youtube.com/watch?v=iN50wHPoBbU) | 2026-12-28 10:35 | 2026-12-28 14:28 | 0 | 待多次采样 | 作者文字自述AI |
+| Chotu FF 93 | [Masha and the Bear All Characters Cute Baby Look 👶🍼 / AI Look /](https://www.youtube.com/watch?v=2lx8Zq3CTew) | 2026-12-28 14:56 | 2026-12-29 02:59 | 86149 | 待多次采样 | AI制作未验证 |
+| Official Uma_5c | [🥺 Masha & the Bear All Cartoon Characters Ki Bhikhari Life 😭 // Amazing Bhikhari Transformation 🤯🔥](https://www.youtube.com/watch?v=L7vewE-07Yg) | 2026-12-28 11:06 | 2026-12-29 02:59 | 11197 | 待多次采样 | AI制作未验证 |
+| RauSoni2.0 | [Rudra Cartoon All Characters with SHERU BHAI 🦁 / Epic AI Crossover Transformation](https://www.youtube.com/watch?v=Bk5rMJGY3m4) | 2026-12-28 18:30 | 2026-12-29 02:59 | 3837 | 待多次采样 | 作者文字自述AI |
+| HT CARTOON  | [😱 Mr Bean All Cartoon Characters in RealLife / Real Child Look / AI Generated Transformation 🔥](https://www.youtube.com/watch?v=o3eaS6YHo3k) | 2026-12-28 18:17 | 2026-12-29 02:59 | 2270 | 待多次采样 | 作者文字自述AI |
 
-### 3. #bollywood
+### 2. sheru bhai
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：3
-- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+- 独立频道：6；其中AI文字自述频道：2；视频：8
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| DreamTune Ai | [Ye Raatein Ye Mausam Nadi Ka Kinara / Old Bollywood Song / #ai #song #bollywood](https://www.youtube.com/watch?v=d81ceb7i5uA) | 2026-12-27 19:57 | 2026-12-27 23:20 | 3012 | 154.2 | 作者文字自述AI |
-| DreamTune Ai | [Pal Pal Dil Ke Paas / Old Bollywood Song / #song #bollywood #ai #trending](https://www.youtube.com/watch?v=ygnwGk1nb3I) | 2026-12-28 12:22 | 2026-12-28 14:28 | 412 | 待多次采样 | 作者文字自述AI |
-| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
+| Mimi's world | [Main Bani TIGRESS 🐯 Sheru bhai ki Gf /AI Character transformation/ #ytshorts](https://www.youtube.com/watch?v=DCfyasPysug) | 2026-12-28 11:30 | 2026-12-29 02:59 | 3974 | 待多次采样 | AI制作未验证 |
+| RauSoni2.0 | [Rudra Cartoon All Characters with SHERU BHAI 🦁 / Epic AI Crossover Transformation](https://www.youtube.com/watch?v=Bk5rMJGY3m4) | 2026-12-28 18:30 | 2026-12-29 02:59 | 3837 | 待多次采样 | 作者文字自述AI |
+| @karan_5K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=45LKYgRr0xo) | 2026-12-28 08:35 | 2026-12-29 02:59 | 2471 | 待多次采样 | AI制作未验证 |
+| @karan_5K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=rnkYUnNz84A) | 2026-12-28 08:36 | 2026-12-29 02:59 | 2000 | 待多次采样 | AI制作未验证 |
 
-### 4. #motivation
+### 3. characters ka
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
 - 独立频道：2；其中AI文字自述频道：2；视频：2
@@ -57,8 +47,19 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Creators Ai video | [Ai video cat and snake fight # #youtubeshorts # #mostpopular # virel shorts # #motivation 🦍✅📌](https://www.youtube.com/watch?v=ta62u7zHTqE) | 2026-12-27 18:40 | 2026-12-28 04:39 | 2965 | 98.8 | 作者文字自述AI |
-| R D STUDIO RAVIRAJ | [Jay Bheem video #trending #shorts #viral #vlog #ai #aivideo #new #motivation #ambedkar #video #yt](https://www.youtube.com/watch?v=ZpwrkYSJmf4) | 2026-12-28 12:12 | 2026-12-28 14:28 | 66 | 待多次采样 | 作者文字自述AI |
+| ToonZorix19 | [🥰Maasha And The Bear All Cartun Characters Ka Baby Life / Ai Transformation ](https://www.youtube.com/watch?v=gJcImA2AT9Y) | 2026-12-28 10:36 | 2026-12-29 02:59 | 101215 | 待多次采样 | 作者文字自述AI |
+| Knowledge With Sakib  | [Shiva aur reva ka wedding look 😁 // Shiva cartoon characters ka wedding version // Ai transformation](https://www.youtube.com/watch?v=Kin3V8pBlu8) | 2026-12-28 14:19 | 2026-12-29 02:59 | 1037 | 待多次采样 | 作者文字自述AI |
+
+### 4. #bollywood
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| DreamTune Ai | [Pal Pal Dil Ke Paas / Old Bollywood Song / #song #bollywood #ai #trending](https://www.youtube.com/watch?v=ygnwGk1nb3I) | 2026-12-28 12:22 | 2026-12-28 14:28 | 1134 | 57.7 | 作者文字自述AI |
+| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 12 | 0.6 | 作者文字自述AI |
 
 ### 5. sapua ka dost ka
 
@@ -68,15 +69,14 @@
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 5 | 待多次采样 | 作者文字自述AI |
-| BLACK HAWK_ 10k | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend](https://www.youtube.com/watch?v=wR5868L-kEs) | 2026-12-28 09:48 | 2026-12-28 14:28 | 2 | 待多次采样 | 作者文字自述AI |
+| NS..... CHANNEL | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend #bollywood #comedy #funny #marvel #love](https://www.youtube.com/watch?v=6mDLz58FjAg) | 2026-12-28 09:32 | 2026-12-28 14:28 | 12 | 0.6 | 作者文字自述AI |
+| BLACK HAWK_ 10k | [Sapua ka dost ka pyar 🥺 . . . #sapua #viral#aivideo#trend](https://www.youtube.com/watch?v=wR5868L-kEs) | 2026-12-28 09:48 | 2026-12-28 14:28 | 2 | 0.0 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| Cozy Desi Life | [🐟🌊 A Beautiful Village River View / Fish Swimming & Train Passing 🚂🌿 #Shorts #Ghibli #aianimation](https://www.youtube.com/watch?v=URlihKLNa9w) | 10万级早期观察，不是爆款 | 2026-12-27 15:48 | 2026-12-28 04:39 | 310528 | 10,068.0 |
-| FRAGBOY GAME | [Oson pul lekin? #uzbekistan #uzbek #uzb #aianimation #uzbekiston](https://www.youtube.com/watch?v=QSORc0Fv86A) | 10万级早期观察，不是爆款 | 2026-12-27 14:53 | 2026-12-28 04:39 | 119381 | 716.2 |
+| ToonZorix19 | [🥰Maasha And The Bear All Cartun Characters Ka Baby Life / Ai Transformation ](https://www.youtube.com/watch?v=gJcImA2AT9Y) | 10万级早期观察，不是爆款 | 2026-12-28 10:36 | 2026-12-29 02:59 | 101215 | 待二次采样 |
 
 ## 人工核验清单
 
