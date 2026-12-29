@@ -1,16 +1,16 @@
 # 最近24小时 AI 短视频：百万爆款候选（未核验画面）
 
-- 北京时间：2026-12-29 10:57
-- 视频发布时间窗口：2026-12-28 10:57 — 2026-12-29 10:57（北京时间）
+- 北京时间：2026-12-29 20:31
+- 视频发布时间窗口：2026-12-28 20:31 — 2026-12-29 20:31（北京时间）
 - 本轮搜索成功率：3/3；失败：0
-- 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：50条
+- 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：49条
 - 其中只靠作者合成内容声明（标题/标签无AI词）检出的百万候选：0条
-- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：236
-- 全部候选中单条观看量≥1,000,000的视频：62（含非AI/未验证AI内容）
+- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：192
+- 全部候选中单条观看量≥1,000,000的视频：54（含非AI/未验证AI内容）
 - **百万爆款 AI/合成媒体候选：0**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
-- **其他百万播放待核验视频：62**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
-- **早期观察，非爆款：5**（单条≥100,000但未满百万）
-- 历史快照后首次观察到的原视频：139
+- **其他百万播放待核验视频：54**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
+- **早期观察，非爆款：2**（单条≥100,000但未满百万）
+- 历史快照后首次观察到的原视频：147
 - 搜索方式：关键词轮换+先前视频重新采样；不依赖九站模板监控
 
 > **严格定义**：爆款门槛是最近24小时内发布的单条视频，当前累计≥100万次观看。
@@ -27,81 +27,78 @@
 |---|---|---|---:|---:|---|
 | — | — | — | — | — | 本轮无合格百万AI候选，禁止用低播放视频凑数 |
 
-## 其他百万播放视频（62条；AI身份未确认，单独供人工查看）
+## 其他百万播放视频（54条；AI身份未确认，单独供人工查看）
 
 > 这张表可能包含普通非AI爆款，不等于确认由AI生成、可复刻或有SEO机会。API未返回合成声明不是创作者明确否认AI。
 > 与上方已具AI文字/作者声明的百万候选互斥；只列本轮刷新真实观看数据、近24小时发布的短视频。最多前50条；全量见latest.csv。
 
 | 原视频（可点击） | 频道 | 官方发布（北京） | 采样播放量 | 合成媒体声明 | 发现来源 |
 |---|---|---|---:|---|---|
-| [मेरा कलर फुल पॉपकॉर्न नहीं बने🍿🥵 #shorts #viralvideo #youtubeshorts #food](https://www.youtube.com/watch?v=KAgnCP2ggE0) | Kajal Soni | 2026-12-28 12:39 | 22,819,016 | API未返回 | broad_no_keyword:US |
-| [zero gravity water result](https://www.youtube.com/watch?v=3aYqmM670tI) | 김프로KIMPRO | 2026-12-28 20:34 | 20,334,372 | API未返回 | broad_no_keyword:FR |
-| [He cheated on his height. He wasn't the only one 📏😂 #funny #baby](https://www.youtube.com/watch?v=J0rDGo8YT0Q) | Old Guy Energy | 2026-12-28 16:38 | 13,984,669 | API未返回 | broad_no_keyword:US |
-| [THAT FRESH BIKER PHASE #shorts #friends #bike #funny #comedy #fun #explore #biker #relatable #new](https://www.youtube.com/watch?v=_L6W_rr57x4) | Baccha Mat Bolna | 2026-12-28 16:12 | 12,795,380 | API未返回 | broad_no_keyword:FR |
-| [Маленький Keys потерял Маму Keys](https://www.youtube.com/watch?v=JlgX5vhTUuA) | Anatoxich | 2026-12-28 17:07 | 11,378,092 | API未返回 | broad_no_keyword:US |
-| [Ghar Par Bottle Se Projector Bana Liya! 😱📽️ / DIY Mobile Projector #shorts](https://www.youtube.com/watch?v=4sTLYwmAnzc) | unrealfilmsforyou | 2026-12-28 12:23 | 10,560,976 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [Ikannya sudah besar](https://www.youtube.com/watch?v=PWwX6Ze4cwM) | IniJayaq | 2026-12-28 11:25 | 9,718,724 | API未返回 | broad_no_keyword:FR |
-| [TALI MONSTER🚡               #roblox #rblx #shorts #shortvideo #robloxshorts #robloxstory #inthistown](https://www.youtube.com/watch?v=X6Lcgfa31tk) | VernicBlox | 2026-12-28 11:00 | 6,480,926 | API未返回 | broad_no_keyword:US |
-| [완벽한 나눠먹기 🤣](https://www.youtube.com/watch?v=oQMR7MJY_5Y) | 김프로KIMPRO | 2026-12-28 20:20 | 6,311,473 | API未返回 | broad_no_keyword:FR |
-| [Double decker bus kaise banti hai? 🚌 #bus](https://www.youtube.com/watch?v=UqvVb4eJLZI) | Nut Bolt School | 2026-12-28 18:59 | 6,147,987 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [Can you make this rug fit with just one cut? #math #puzzle](https://www.youtube.com/watch?v=2-gwyKgTeng) | illumind | 2026-12-28 15:00 | 6,054,775 | API未返回 | broad_no_keyword:US |
-| [WADUH BOBY KETAHUAN AMBIL DURIAN ORANG? / NURRAYNI25](https://www.youtube.com/watch?v=HtJJneNJm6s) | nurrayni25 | 2026-12-28 14:00 | 5,536,822 | API未返回 | broad_no_keyword:US |
-| [إصبعك في خشمك؟ شوف وش يسوي ظفرك](https://www.youtube.com/watch?v=NkK4Hr4JDVI) | جوّا / JUWWA | 2026-12-29 00:14 | 5,443,265 | API未返回 | broad_no_keyword:US |
-| [আমার বিয়ে আর আমি খাবো না 😉 #shorts @ripaanddiparaw](https://www.youtube.com/watch?v=YIC_V-B2CQs) | Ripa and Dipa | 2026-12-28 14:09 | 4,944,858 | API未返回 | broad_no_keyword:US |
-| [The Ugly Twin 🍞](https://www.youtube.com/watch?v=EG5Lg1H8YrI) | Kerbooza | 2026-12-28 12:00 | 4,911,750 | API未返回 | broad_no_keyword:US |
-| [A Rich Man Cut Our Tree While I Was Still In It 💀](https://www.youtube.com/watch?v=0aKiEBnLA8Q) | Sonic Rants | 2026-12-28 11:57 | 4,854,558 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [Is 3D Terraria AI slop??](https://www.youtube.com/watch?v=GirGtN8oMis) | CarterPCs | 2026-12-28 14:40 | 4,107,690 | API未返回 | broad_no_keyword:FR |
-| [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts](https://www.youtube.com/watch?v=HQLoloC9WYc) | Double Trouble Squad | 2026-12-28 16:00 | 4,011,905 | API未返回 | broad_no_keyword:FR |
-| [Mummy Ko Current Laga Hai: Kheenchoge? #shorts](https://www.youtube.com/watch?v=2G_znTXK5ac) | Kaagaz Lab | 2026-12-28 12:30 | 4,005,333 | API未返回 | broad_no_keyword:US |
-| [3D Printed Biggboss Trophy For Scout OP  #bgmi #pubgmobile](https://www.youtube.com/watch?v=fokWlGiyM-0) | ThunderTwins | 2026-12-28 13:00 | 3,971,934 | API未返回 | broad_no_keyword:US |
-| [Bikin Kosan Mini Bawah Tangga #shorts #3danimation #viral](https://www.youtube.com/watch?v=YZ-rfhitWlc) | Misterhill | 2026-12-28 15:03 | 3,675,219 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [வாட்டர் பாட்டிலை வச்சு Projector செய்யலாமா? 📽️/ Homemade Projector #3danimation #interesting  #tamil](https://www.youtube.com/watch?v=gvPOrwhj6_0) | Stories Unveiled | 2026-12-28 11:47 | 3,628,702 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [Kids This Era Actually Existed😳#90s #era #tasty #relatable #fun #nostalgia #legend #yt #explore](https://www.youtube.com/watch?v=_jnHmPQQlTQ) | Bhavesh1811 | 2026-12-28 11:45 | 3,506,717 | API未返回 | broad_no_keyword:US |
-| [ular ini tertipu sarang palsu #shorts](https://www.youtube.com/watch?v=na7f6QaUjQY) | Fakta Awal | 2026-12-28 11:30 | 3,357,237 | API未返回 | broad_no_keyword:US |
-| [He Cut a Hole in His Own Parachute… Then Jumped 🪂✂️](https://www.youtube.com/watch?v=h9Q6W5eyvpA) | Sticky dude  | 2026-12-28 14:14 | 3,293,121 | API未返回 | broad_no_keyword:US |
-| [Baby ke liye mummy ne ye kya kr dia😮..#minivlog #dailyshorts #shorts #family #village](https://www.youtube.com/watch?v=88BkCR6ntuw) | Rao Dipesh | 2026-12-28 12:50 | 3,247,058 | API未返回 | broad_no_keyword:US |
-| [Hanif Udah Lihat Pantai, Pesawatnya Naik Lagi](https://www.youtube.com/watch?v=lHAo9n1DLn8) | Pantesan | 2026-12-28 13:00 | 3,195,709 | API未返回 | broad_no_keyword:FR |
-| [Rumah makan berdiri di atas lumpur, KOK NGGAK AMBLES?](https://www.youtube.com/watch?v=bsQW-UXgTlc) | Cahaya Asia | 2026-12-28 17:03 | 3,010,168 | API未返回 | broad_no_keyword:US |
-| [¡El verdadero soberano de Tulsa! ☠️🔥 #movie](https://www.youtube.com/watch?v=_4pHpCx-j2c) | limovie | 2026-12-28 11:27 | 2,867,210 | API未返回 | broad_no_keyword:US |
-| [Di kota ini, Semua Orang Punya Aura!](https://www.youtube.com/watch?v=V4vvbMle188) | Hey Darma | 2026-12-28 13:20 | 2,836,297 | API未返回 | broad_no_keyword:US |
-| [He Fell Off a Ship in the Middle of the Pacific, and Nobody Saw Him Go](https://www.youtube.com/watch?v=H6u375Xpmpk) | Mildly Elsewhere | 2026-12-28 11:22 | 2,716,893 | API未返回 | broad_no_keyword:US |
-| [اخترتُ المعلّم الذي لم يختره أحد منذ ٣٠٠ سنة! 🐺](https://www.youtube.com/watch?v=NNtPRvEYz_I) | عوالم صغار | 2026-12-28 17:00 | 2,709,706 | API未返回 | broad_no_keyword:US |
-| [जो लिया है देना तो पड़ेगा ही  #nazarbattu #moralstoryinhindi  #youtubeshorts](https://www.youtube.com/watch?v=KaImHiGAN_U) | Nazarbattu भारत | 2026-12-28 11:34 | 2,706,487 | API未返回 | broad_no_keyword:US |
-| [Semua Yang Kamu Teriakin Pas Marah Jadi Kenyataan](https://www.youtube.com/watch?v=dPBctfolCHM) | BrixyNate Indonesia | 2026-12-28 11:00 | 2,684,575 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [Wait for the End 😛 #couple #love #couplegoals #tanshi](https://www.youtube.com/watch?v=b_zpxXNPZ2Q) | Tanshi Vlogs | 2026-12-28 20:30 | 2,645,761 | API未返回 | broad_no_keyword:FR |
-| [Satu Gang Buang Sampah ke Selokan, Pria Ini Justru Melepas Ikan Koi...](https://www.youtube.com/watch?v=qyNcoMS2OlY) | Katanya | 2026-12-28 13:00 | 2,549,805 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [IMEH BIKIN AKU KAGET🤣 /NURRAYNI25](https://www.youtube.com/watch?v=a3yCM6nCFow) | nurrayni25 | 2026-12-28 17:21 | 2,520,030 | API未返回 | broad_no_keyword:FR |
-| [Diam-Diam Ibu Nambah Tiap Malam, Mejanya Tembus ke Rumah Sahabatku](https://www.youtube.com/watch?v=hZ2nkdPwZIw) | Kota Kotak | 2026-12-28 12:00 | 2,497,626 | API未返回 | broad_no_keyword:US |
-| [Kenapa Telur Pecah Pas Direbus? 🥚](https://www.youtube.com/watch?v=3gqwTWEfPVM) | Pulang Ngulik | 2026-12-28 18:30 | 2,456,357 | API未返回 | broad_no_keyword:US |
-| [patrick rabbit 9](https://www.youtube.com/watch?v=BEhBbxeOPIY) | DRЫNDA | 2026-12-28 21:00 | 2,405,318 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
-| [I broke the AirPod curse…](https://www.youtube.com/watch?v=fPpevjPDkmU) | CarterPCs | 2026-12-28 13:38 | 2,395,348 | API未返回 | broad_no_keyword:US |
-| [한 명만 고른다고? ㅋㅋ #KBS연예대상ㅣKBS 261226 방송](https://www.youtube.com/watch?v=jJImxL3sXnQ) | KBS 한국방송 | 2026-12-28 17:23 | 2,251,139 | API未返回 | broad_no_keyword:US |
-| [Payung aku jadi sebesar gedung karena mbah suryo](https://www.youtube.com/watch?v=rsJavPpa9SA) | Panigoritma | 2026-12-28 12:00 | 2,231,144 | API未返回 | broad_no_keyword:US |
-| [Kalau Negara Ngaku-Ngaku, Hidungnya Memanjang](https://www.youtube.com/watch?v=quD03oaOMnE) | TITIK X | 2026-12-28 17:11 | 2,194,650 | API未返回 | broad_no_keyword:US |
-| [1, 2, 3 or 4?](https://www.youtube.com/watch?v=CNVaYHi41g0) | Double Trouble Squad | 2026-12-28 21:30 | 2,184,087 | API未返回 | broad_no_keyword:FR |
-| [Uzak Şehir 79. Bölüm 3. Tanıtım / "Ölsem De Bırakmam Seni!"](https://www.youtube.com/watch?v=gXvuAsyo-mE) | Uzak Şehir | 2026-12-28 15:00 | 2,130,355 | API未返回 | broad_no_keyword:FR |
-| [미치도록 웃긴 촌놈 개그 1탄](https://www.youtube.com/watch?v=Ay0A2GenVC4) | 말또안돼 | 2026-12-28 11:00 | 2,123,410 | API未返回 | broad_no_keyword:US |
-| [Kamu Jadi Jagung, Terus Dimakan!](https://www.youtube.com/watch?v=a6-nOK218wc) | Jadi Apa Ya | 2026-12-28 11:38 | 2,115,808 | API未返回 | broad_no_keyword:US |
-| [Gimana Kalo 1 Jakarta Dipasangin Payung Raksasa?!](https://www.youtube.com/watch?v=USCFlwwe7TU) | MINDWORKS | 2026-12-28 12:00 | 2,107,184 | API未返回 | broad_no_keyword:FR |
-| [Can You Build Your Own Power Plant at Home? ⚡ #Shorts](https://www.youtube.com/watch?v=R9csCXe-WDQ) | Simplified By KT | 2026-12-28 18:17 | 2,009,019 | API未返回 | broad_no_keyword:US |
+| [zero gravity water result](https://www.youtube.com/watch?v=3aYqmM670tI) | 김프로KIMPRO | 2026-12-28 20:34 | 25,495,235 | API未返回 | broad_no_keyword:FR |
+| [إصبعك في خشمك؟ شوف وش يسوي ظفرك](https://www.youtube.com/watch?v=NkK4Hr4JDVI) | جوّا / JUWWA | 2026-12-29 00:14 | 5,829,885 | API未返回 | broad_no_keyword:US |
+| [Mi mamá no confía en mi 💔😭](https://www.youtube.com/watch?v=ZVAMVeyzGVA) | Patricio Razo | 2026-12-29 04:18 | 5,056,347 | API未返回 | broad_no_keyword:MX |
+| [Siempre Me Caigo Encima De Mi Crush, Pero Él Nunca Se Cae](https://www.youtube.com/watch?v=SlJb8tiS7pI) | Mia Esp | 2026-12-29 00:00 | 4,646,124 | API未返回 | broad_no_keyword:MX |
+| [Su MOCHILA Se Atoró... Y El Camión ARRANCÓ 😱](https://www.youtube.com/watch?v=xAy2RrNZaJ8) | Baam | 2026-12-28 23:00 | 4,612,846 | API未返回 | broad_no_keyword:MX |
+| [Grok Finally Snapped 😨👊 #usa](https://www.youtube.com/watch?v=MmBmLTso02s) | cenotshi | 2026-12-29 04:00 | 4,592,213 | API未返回 | broad_no_keyword:US |
+| [Cada Vez Que Digo Estoy Aburrida A Mi Papá Se Le Cae Un Pelo](https://www.youtube.com/watch?v=nLz6OXDUbkk) | Mia Esp | 2026-12-29 03:00 | 3,421,818 | API未返回 | broad_no_keyword:MX |
+| [PARE DE COMER 😭](https://www.youtube.com/watch?v=1IcXuBGBYNE) | Custki | 2026-12-29 05:46 | 3,359,478 | API未返回 | broad_no_keyword:MX |
+| [patrick rabbit 9](https://www.youtube.com/watch?v=BEhBbxeOPIY) | DRЫNDA | 2026-12-28 21:00 | 3,213,087 | API未返回 | broad_no_keyword:FR, broad_no_keyword:US |
+| [Mi PERRO es el ÚNICO que sabe CACHAR la CHANCLA de mi MAMÁ 🩴🐶](https://www.youtube.com/watch?v=B8HHlxgunO8) | Barro Relatos | 2026-12-29 01:00 | 3,033,885 | API未返回 | broad_no_keyword:MX |
+| [Solo faltan ellos😭🥺#humor #fypシ #comedia #storytime #parati #shorts#clips#funny#foryou#entertainment](https://www.youtube.com/watch?v=98CxB-daOyc) | Diosdado Juarez Fans | 2026-12-29 00:00 | 2,825,702 | API未返回 | broad_no_keyword:MX |
+| [Compré todos los libros de colorear 😱](https://www.youtube.com/watch?v=bb7nEOpxHm8) | Isa y Nati | 2026-12-29 07:15 | 2,823,499 | API未返回 | broad_no_keyword:MX |
+| [Fruti melones](https://www.youtube.com/watch?v=-u6avSrIkKM) | Jun Papi | 2026-12-29 00:00 | 2,811,275 | API未返回 | broad_no_keyword:MX |
+| [Nos Metimos A Una PIJAMADA De Niñas Sin Permiso 😨](https://www.youtube.com/watch?v=nxQbdRJtpxs) | Jorge Floresss | 2026-12-29 00:00 | 2,657,432 | API未返回 | broad_no_keyword:MX |
+| [Los Espejos Son Portales Y Algo Salió Con Mi Cara](https://www.youtube.com/watch?v=5cQbdsKZoys) | FrabyESP | 2026-12-29 03:00 | 2,647,811 | API未返回 | broad_no_keyword:MX |
+| [Te tocó tener el CABELLO LACIO 🎀](https://www.youtube.com/watch?v=Qe2fSKqdfNM) | La Acta de Vida | 2026-12-29 02:13 | 2,615,729 | API未返回 | broad_no_keyword:MX |
+| [essa empresa se deu MUITO MAL](https://www.youtube.com/watch?v=KNIsQz1zhtQ) | Giuliana Mafra | 2026-12-28 23:00 | 2,564,925 | API未返回 | broad_no_keyword:MX |
+| [✨ Haz ESTO en tu CUADERNO antes de entregar tu tarea 📝💖](https://www.youtube.com/watch?v=xZs2VVuY65M) | Alondra Tejeda | 2026-12-29 05:14 | 2,451,052 | API未返回 | broad_no_keyword:MX |
+| [Ese tubo en la granja de conejos no es un drenaje](https://www.youtube.com/watch?v=J7PkF_PIG1c) | Stupy Doo | 2026-12-29 04:00 | 2,419,822 | API未返回 | broad_no_keyword:MX |
+| [1, 2, 3 or 4?](https://www.youtube.com/watch?v=CNVaYHi41g0) | Double Trouble Squad | 2026-12-28 21:30 | 2,378,048 | API未返回 | broad_no_keyword:FR |
+| [Se PRENDIÓ La Escuela... Y Seguimos En EXAMEN 😱](https://www.youtube.com/watch?v=KyrESbIPdec) | Baam | 2026-12-29 01:00 | 2,367,786 | API未返回 | broad_no_keyword:MX |
+| [EL CHICO DETRAS DE MI PARED](https://www.youtube.com/watch?v=-5uTj2Ar5fg) | Zel | 2026-12-29 05:44 | 2,316,814 | API未返回 | broad_no_keyword:MX |
+| [A MOCHILA Dela Prendeu... E O Ônibus SAIU 😱](https://www.youtube.com/watch?v=JCBoeqr4z5Q) | BaamcitoBR | 2026-12-28 23:00 | 2,299,867 | API未返回 | broad_no_keyword:MX |
+| [Salió ROBLOX 2... Y Un YOUTUBER Se Coló 😡](https://www.youtube.com/watch?v=luXpNbnMYe4) | Baam | 2026-12-29 03:00 | 2,248,861 | API未返回 | broad_no_keyword:MX |
+| [Aquí Te Pagan Por Mentir Y Le Mentí A Mi Mamá](https://www.youtube.com/watch?v=QiW_7IOYOkg) | FrabyESP | 2026-12-29 00:00 | 2,200,391 | API未返回 | broad_no_keyword:MX |
+| [Taşacak Bu Deniz 45. Bölüm 2. Fragmanı @trt1](https://www.youtube.com/watch?v=bKwSbRB7d1Q) | Taşacak Bu Deniz | 2026-12-29 02:53 | 2,106,558 | API未返回 | broad_no_keyword:MX, broad_no_keyword:US |
+| [Cuando Mi Crush Dice El Piso Es Lava Se Vuelve Lava De Verdad](https://www.youtube.com/watch?v=t4H8k41ll5Q) | FrabyESP | 2026-12-29 01:00 | 2,085,371 | API未返回 | broad_no_keyword:MX |
+| [U.S. F-35 jets strike four warehouses in Cuba; Rubio, Democrats react / FOX 10 Phoenix](https://www.youtube.com/watch?v=WiBDiXV2lwU) | FOX 10 Phoenix | 2026-12-29 10:00 | 2,032,307 | API未返回 | broad_no_keyword:MX |
+| [Mi Crush Cree Que Soy Francés Pero Vivo Enfrente De Su Casa](https://www.youtube.com/watch?v=Zkbp2eKQ75A) | FrabyESP | 2026-12-29 02:00 | 1,994,279 | API未返回 | broad_no_keyword:MX |
+| [MI MEJOR AMIGO DE ROBLOX](https://www.youtube.com/watch?v=S7P6eSY0aY8) | Zel | 2026-12-29 01:43 | 1,989,017 | API未返回 | broad_no_keyword:MX |
+| [DE LA QUE ME SALVÉ 🥲🤣 #humor #comedia #risas #parejas #parejasdivertidas](https://www.youtube.com/watch?v=HSSjmuHO3gQ) | FranyerJesus | 2026-12-28 23:25 | 1,952,030 | API未返回 | broad_no_keyword:US |
+| [CREO que nati quiere un Squishy 😂](https://www.youtube.com/watch?v=f6D1loSkT_0) | Isa y Nati | 2026-12-29 03:14 | 1,895,635 | API未返回 | broad_no_keyword:MX |
+| [Se Atoró La MOCHILA De Mi Hermana En El Autobús 🚌](https://www.youtube.com/watch?v=n1baY8ukSDw) | Jorge Floresss | 2026-12-29 06:00 | 1,877,826 | API未返回 | broad_no_keyword:MX |
+| [Te tocó tener LETRA BONITA ✍️](https://www.youtube.com/watch?v=uyb90KIxAxI) | La Acta de Vida | 2026-12-29 08:20 | 1,855,325 | API未返回 | broad_no_keyword:MX |
+| [Aposté mi PATO por una IA / • Liza Baez •](https://www.youtube.com/watch?v=umMpAsAA0RQ) | Liza Baez | 2026-12-29 06:01 | 1,750,056 | API未返回 | broad_no_keyword:MX |
+| [✨ La próxima vez que no puedas ver a tu MEJOR AMIGA, hagan esto 😳💖](https://www.youtube.com/watch?v=Wt5iBlT78EI) | Alondra Tejeda | 2026-12-29 04:08 | 1,740,895 | API未返回 | broad_no_keyword:MX |
+| [Minha Crush Se Apaixonou Por Um Cavalo E Eu Era O Traseiro](https://www.youtube.com/watch?v=fo04w8CZNwc) | FrabyBR | 2026-12-28 23:00 | 1,736,227 | API未返回 | broad_no_keyword:MX |
+| [REVEALING MY CHRISTMAS DRESS! (insane)](https://www.youtube.com/watch?v=gLVua5rG7Zk) | Sophie Silva | 2026-12-29 10:53 | 1,688,450 | API未返回 | broad_no_keyword:MX |
+| [He Thought Stars Were Holes In The Sky 😳](https://www.youtube.com/watch?v=ZU1PSK-m4Gs) | Zack D. Films | 2026-12-28 21:30 | 1,673,102 | API未返回 | broad_no_keyword:MX |
+| [THAT FRESH BIKER PHASE (PART 2) #shorts #bike #bikelover #friends #funny #comedy #fun #explore](https://www.youtube.com/watch?v=zOaq3m7rZ_g) | Baccha Mat Bolna | 2026-12-29 14:22 | 1,523,351 | API未返回 | broad_no_keyword:MX |
+| [Cada vez que te la cortas, la entierras más](https://www.youtube.com/watch?v=PmSR76Bj5EM) | 1Cell1Life | 2026-12-28 23:00 | 1,517,960 | API未返回 | broad_no_keyword:MX |
+| [Me maquillé con chocolate😳🍫](https://www.youtube.com/watch?v=walV3jCkzTo) | Fer Jalil | 2026-12-29 05:12 | 1,487,366 | API未返回 | broad_no_keyword:MX |
+| [Altı Üstü İstanbul 28. Bölüm Fragman / "Hesaplaşacağız şimdi seninle!" @atvturkiye](https://www.youtube.com/watch?v=CozfLEkpcQI) | Altı Üstü İstanbul | 2026-12-29 05:13 | 1,419,991 | API未返回 | broad_no_keyword:MX |
+| [Eu Sempre Caio Em Cima Do Meu Crush, Mas Ele Nunca Cai](https://www.youtube.com/watch?v=fflHvy5w5aI) | Mia Br | 2026-12-29 00:00 | 1,339,574 | API未返回 | broad_no_keyword:MX |
+| [Quando Minha Crush Diz O Chão É Lava Ele Vira Lava De Verdade](https://www.youtube.com/watch?v=KK_JBkoXbU0) | FrabyBR | 2026-12-29 04:00 | 1,317,053 | API未返回 | broad_no_keyword:MX |
+| [VIVIMOS EN UN LIBRO PARA COLOREAR… Y EL QUE PINTA SE SALE DE LA RAYA!!!](https://www.youtube.com/watch?v=90of_gvHoC8) | SoyGelo | 2026-12-29 09:00 | 1,272,798 | API未返回 | broad_no_keyword:MX |
+| [Hice 5 niveles de trickshot imposible.](https://www.youtube.com/watch?v=s1H8hiU3nig) | GONZOK | 2026-12-29 06:18 | 1,268,606 | API未返回 | broad_no_keyword:MX |
+| [No vivimos en un barco… SOMOS el barco 😳](https://www.youtube.com/watch?v=u4yJ2GOTYfo) | Toci | 2026-12-28 22:15 | 1,256,860 | API未返回 | broad_no_keyword:MX |
+| [Quiso HUMILLAR A Mi Papá Y Le Dió Una Lección 💪🏻](https://www.youtube.com/watch?v=qYqT-piNrVY) | Jorge Floresss | 2026-12-29 09:00 | 1,206,953 | API未返回 | broad_no_keyword:MX |
+| [✨ La próxima vez que empiece a LLOVER, haz esto 😳💖](https://www.youtube.com/watch?v=f1jClzIUL5g) | Alondra Tejeda | 2026-12-29 02:14 | 1,162,500 | API未返回 | broad_no_keyword:MX |
 
 ## 早期潜力观察（10万–99.9万；明确不是爆款，最多5条）
 
 | 原视频链接 | 官方发布时间（北京） | 累计播放量 | 真实观测增速/小时 |
 |---|---|---:|---:|
-| [AI Gave Messi Different Beards 🧔⚽](https://www.youtube.com/watch?v=VWlK4v_7LfA) | 2026-12-28 19:15 | 256,337 | 待第二次采样 |
-| [Building a Cozy Secret Cabin Inside a Giant Hollow Tree #ai #shorts](https://www.youtube.com/watch?v=bHe85erHDAs) | 2026-12-28 16:19 | 254,509 | 待第二次采样 |
-| [เต้นเพลง Romeo Love 88 ชุดนี้ต่อจากงานปัจฉิมนิเทศครับ #aidance #เพลงฮิต](https://www.youtube.com/watch?v=dCpImqGmx5Y) | 2026-12-28 13:21 | 193,601 | 待第二次采样 |
-| [POV: You Got an AI Generated Christmas Gift 🎄](https://www.youtube.com/watch?v=--gXAK6RvzA) | 2026-12-29 06:00 | 148,713 | 待第二次采样 |
-| [Hey! Fotograf! Wach auf! Mach schnell! #shorts](https://www.youtube.com/watch?v=kxVKFYR2Uv4) | 2026-12-28 19:00 | 101,712 | 待第二次采样 |
+| [POV: You Got an AI Generated Christmas Gift 🎄](https://www.youtube.com/watch?v=--gXAK6RvzA) | 2026-12-29 06:00 | 564,464 | 43,463.3 |
+| [Wild Animals Went CRAZY! 😂🐘 / Funniest AI Animal Adventure](https://www.youtube.com/watch?v=A-4qB_WTWqw) | 2026-12-28 20:33 | 486,344 | 42,372.9 |
 
 ## 搜索覆盖和失败项
 
 | 本轮查询 | 排序 | 状态 | 返回视频条数 |
 |---|---|---|---:|
-| AI generated shorts | viewCount | success | 50 |
-| AI dance | viewCount | success | 50 |
-| broad_no_keyword:US | viewCount | success | 50 |
+| AI video trend | date | success | 50 |
+| video IA viral | viewCount | success | 50 |
+| broad_no_keyword:MX | viewCount | success | 50 |
 
 ## 进一步SEO判断
 
