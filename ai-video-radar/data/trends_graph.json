@@ -102391,12 +102391,14 @@
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-23",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-29T04:59:04+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "party like a rockstar dance ai": {
       "keyword": "party like a rockstar dance ai",
@@ -102514,12 +102516,14 @@
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-23",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-29T04:59:04+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "kangna tera ni ai video prompt": {
       "keyword": "kangna tera ni ai video prompt",
@@ -103249,12 +103253,14 @@
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-24",
-      "status": "QUEUED",
-      "last_checked_at": null,
+      "status": "CHECKED",
+      "last_checked_at": "2026-12-29T04:59:04+00:00",
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "geo": "US",
+      "timeframe": "now 7-d"
     },
     "christmas sweetheart ai": {
       "keyword": "christmas sweetheart ai",
@@ -105391,7 +105397,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "hungry cat 5am ai trend": {
       "keyword": "hungry cat 5am ai trend",
@@ -105403,7 +105410,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "how to make tai ting ting dance ai video": {
       "keyword": "how to make tai ting ting dance ai video",
@@ -105451,7 +105459,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "cat boss fight ai trend": {
       "keyword": "cat boss fight ai trend",
@@ -105463,7 +105472,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "ballet tutu ai trend": {
       "keyword": "ballet tutu ai trend",
@@ -105475,7 +105485,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "adios 2026 ai trend": {
       "keyword": "adios 2026 ai trend",
@@ -105487,7 +105498,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "7597853429133757749": {
       "keyword": "7597853429133757749",
@@ -105499,7 +105511,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "2026 season comes to an end ai trend": {
       "keyword": "2026 season comes to an end ai trend",
@@ -105511,7 +105524,8 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "2026 rearview mirror ai trend": {
       "keyword": "2026 rearview mirror ai trend",
@@ -105523,13 +105537,267 @@
       "next_check_at": null,
       "rising": [],
       "top": [],
-      "interest_over_time": []
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
     },
     "2026 me vs 2027 me ai trend": {
       "keyword": "2026 me vs 2027 me ai trend",
       "depth": 0,
       "parents": [],
       "first_observed_at": "2026-12-28",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": [],
+      "quality_gate": "SKIPPED_NOISE"
+    },
+    "when i get a photo of my boyfriend trend": {
+      "keyword": "when i get a photo of my boyfriend trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "the real dumb shady ai video": {
+      "keyword": "the real dumb shady ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "talking ben christmas ai meme": {
+      "keyword": "talking ben christmas ai meme",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "razz suman template": {
+      "keyword": "razz suman template",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "new year 2027 ai video guide": {
+      "keyword": "new year 2027 ai video guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "luxury outfit transition": {
+      "keyword": "luxury outfit transition",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "lil tony boogers money trend": {
+      "keyword": "lil tony boogers money trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "jingle bell transition": {
+      "keyword": "jingle bell transition",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to swap faces in a photo": {
+      "keyword": "how to swap faces in a photo",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "how to make hit the quan ai video": {
+      "keyword": "how to make hit the quan ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hit the woah ai video guide": {
+      "keyword": "hit the woah ai video guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "hit the woah": {
+      "keyword": "hit the woah",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "goodbye 2026 hello 2027": {
+      "keyword": "goodbye 2026 hello 2027",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "face zoom runway trend": {
+      "keyword": "face zoom runway trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "face swap": {
+      "keyword": "face swap",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "dwarka sea pose ai video": {
+      "keyword": "dwarka sea pose ai video",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "don moretti ai dance": {
+      "keyword": "don moretti ai dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "coat throw transition": {
+      "keyword": "coat throw transition",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "billie jean dance ai video guide": {
+      "keyword": "billie jean dance ai video guide",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "billie jean dance": {
+      "keyword": "billie jean dance",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
+      "status": "QUEUED",
+      "last_checked_at": null,
+      "next_check_at": null,
+      "rising": [],
+      "top": [],
+      "interest_over_time": []
+    },
+    "2026 screaming at 2027 self trend": {
+      "keyword": "2026 screaming at 2027 self trend",
+      "depth": 0,
+      "parents": [],
+      "first_observed_at": "2026-12-29",
       "status": "QUEUED",
       "last_checked_at": null,
       "next_check_at": null,
@@ -111541,13 +111809,13 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-28T03:24:03+00:00",
-    "new_seeds": 14,
+    "checked_at": "2026-12-29T04:59:04+00:00",
+    "new_seeds": 21,
     "attempted": 3,
     "success": 3,
     "new_terms": 0,
     "rate_limited": false,
-    "queued": 5296,
+    "queued": 5314,
     "mode": "LIVE_HTTP"
   }
 }
