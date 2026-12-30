@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-30 14:23
-- 数据库视频：2663；24小时内且有频道ID的非教程候选：221
-- 自动发现跨账号同名/同词线索：1
+- 最新成功快照（北京）：2026-12-31 00:04
+- 数据库视频：2653；24小时内且有频道ID的非教程候选：226
+- 自动发现跨账号同名/同词线索：4
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,25 +13,59 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. #emotional
+### 1. all characters
 
 - 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：3；其中AI文字自述频道：3；视频：3
-- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
+- 独立频道：4；其中AI文字自述频道：4；视频：4
+- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
 
 | 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
 |---|---|---|---|---:|---:|---|
-| Viral islam0569 | [Allah kee madad I AI generated video #shorts #islamic #ai #emotional #trending #funny #yt #viral](https://www.youtube.com/watch?v=ugfPfr6MQ-s) | 2026-12-30 09:00 | 2026-12-30 14:23 | 14292 | 待多次采样 | 作者文字自述AI |
-| Xyron. | [New video part 2 #music #memes #remix #funny #song #shorts #trend #trand #wopTc #aivideo #emotional](https://www.youtube.com/watch?v=mIg0oZz1eE4) | 2026-12-30 09:30 | 2026-12-30 14:23 | 11052 | 待多次采样 | 作者文字自述AI |
-| Rafar Rafar | [Allah kee madad #shorts #prayer #islamic #ytshorts #emotional #entertainment #ai #aivideo #trend](https://www.youtube.com/watch?v=QXw9FjOb2QA) | 2026-12-29 17:11 | 2026-12-29 20:31 | 950 | 14.7 | 作者文字自述AI |
+| Toon Reality | [🦚 Chiku Bunty & All Cartoon Characters Krishna Avatar 😍🙏 / AI Transformation #Shorts #cartoon](https://www.youtube.com/watch?v=GvSKmHwfgHA) | 2026-12-30 14:30 | 2026-12-31 00:04 | 6892 | 待多次采样 | 作者文字自述AI |
+| HEMANT TOONS | [😱 Shiva All Characters in Real Life / 4K AI Transformation / Wedding Life Part 2 💍❤️](https://www.youtube.com/watch?v=jFO4vR1V2Y4) | 2026-12-30 11:30 | 2026-12-31 00:04 | 2526 | 待多次采样 | 作者文字自述AI |
+| Anil Toons | [🧜‍♀️ Doraemon All Characters in Jalpari Version 😍💙 / AI Transformation / Anil Toons](https://www.youtube.com/watch?v=4bT4byuxvIQ) | 2026-12-30 08:32 | 2026-12-31 00:04 | 1002 | 待多次采样 | 作者文字自述AI |
+| Past Present Life  | [Hunny Bunny Cartoon With Sheru Bhai 🦁/ Hunny Bunny All Characters In Luxury Look / AI Transformation](https://www.youtube.com/watch?v=jX7SS4CyfW8) | 2026-12-30 14:07 | 2026-12-31 00:04 | 817 | 待多次采样 | 作者文字自述AI |
+
+### 2. sheru bhai
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：4；其中AI文字自述频道：3；视频：4
+- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| harveer cartoon | [🔥 Shiva Cartoon With Sheru Bhai / Sheru Bhai Life AI Transformation 🔥 cartoon versus real life](https://www.youtube.com/watch?v=3ouNrpl7CfA) | 2026-12-30 12:30 | 2026-12-31 00:04 | 2587 | 待多次采样 | 作者文字自述AI |
+| @karan_2K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=4Xy3EGmcp-A) | 2026-12-30 09:24 | 2026-12-31 00:04 | 2248 | 待多次采样 | AI制作未验证 |
+| HT CARTOON  | [😱Harjit With Sheru Bhai / AI Transformation / Sheru Bhai & Mowgli 🐺🔥](https://www.youtube.com/watch?v=oQv1ucm_NyY) | 2026-12-30 12:57 | 2026-12-31 00:04 | 1501 | 待多次采样 | 作者文字自述AI |
+| Past Present Life  | [Hunny Bunny Cartoon With Sheru Bhai 🦁/ Hunny Bunny All Characters In Luxury Look / AI Transformation](https://www.youtube.com/watch?v=jX7SS4CyfW8) | 2026-12-30 14:07 | 2026-12-31 00:04 | 817 | 待多次采样 | 作者文字自述AI |
+
+### 3. #fashionweek
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：未观察到（不等于新）
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Dr.Aakanksha tiwari | [#AITrend #AIVideo #FashionWeek #YouTubeShorts #AITransformation #MainCharacterEnergy #FashionShorts](https://www.youtube.com/watch?v=OPEFpkMmvVA) | 2026-12-30 05:30 | 2026-12-31 00:04 | 1384 | 待多次采样 | 作者文字自述AI |
+| UK.ANIMATED  | [Trend week,trend day #aifashionshow #fashionweek #aivideo #shorts](https://www.youtube.com/watch?v=TR8y4CAivDY) | 2026-12-30 08:48 | 2026-12-30 14:23 | 4 | 待多次采样 | 作者文字自述AI |
+
+### 4. #emotional
+
+- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
+- 独立频道：2；其中AI文字自述频道：2；视频：2
+- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
+
+| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
+|---|---|---|---|---:|---:|---|
+| Viral islam0569 | [Allah kee madad I AI generated video #shorts #islamic #ai #emotional #trending #funny #yt #viral](https://www.youtube.com/watch?v=ugfPfr6MQ-s) | 2026-12-30 09:00 | 2026-12-30 14:23 | 36264 | 2,266.0 | 作者文字自述AI |
+| Xyron. | [New video part 2 #music #memes #remix #funny #song #shorts #trend #trand #wopTc #aivideo #emotional](https://www.youtube.com/watch?v=mIg0oZz1eE4) | 2026-12-30 09:30 | 2026-12-30 14:23 | 33658 | 2,331.4 | 作者文字自述AI |
 
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| MadSense | [This Driver Turned Off an Entire Mountain #animation #aianimation #storytime #train](https://www.youtube.com/watch?v=TWEGlKyehEg) | 10万级早期观察，不是爆款 | 2026-12-29 21:35 | 2026-12-30 06:13 | 340959 | 17,497.3 |
-| Krishna Clay | [Eagle Stolen Little Baby's Pizza! 😭🕊️🍕 #Shorts #ViralShorts #AIAnimation #Trending](https://www.youtube.com/watch?v=Tm6mH7I_7lM) | 10万级早期观察，不是爆款 | 2026-12-29 21:53 | 2026-12-30 06:13 | 213467 | 2,834.5 |
-| warm insomnia | [Soul King Adonayeus Confronts Ichibe About His Betrayal / BLEACH TYBW Fan Ai Animation - Part 1](https://www.youtube.com/watch?v=hczzslb5XrM) | 10万级早期观察，不是爆款 | 2026-12-29 14:48 | 2026-12-30 06:13 | 163895 | 2,259.7 |
+| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
 
 ## 人工核验清单
 

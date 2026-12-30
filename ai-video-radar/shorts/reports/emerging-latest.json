@@ -1,21 +1,183 @@
 {
-  "generated_at": "2026-12-30T06:23:06.134134+00:00",
-  "source_snapshot_at": "2026-12-30T06:23:02Z",
-  "source_video_count": 2663,
-  "published_last_24h_with_channel": 221,
-  "shared_name_groups": 1,
+  "generated_at": "2026-12-30T16:04:53.844793+00:00",
+  "source_snapshot_at": "2026-12-30T16:04:49Z",
+  "source_video_count": 2653,
+  "published_last_24h_with_channel": 226,
+  "shared_name_groups": 4,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#emotional",
-      "anchor_type": "tag",
-      "unique_channels": 3,
-      "ai_claimed_channels": 3,
-      "video_count": 3,
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 4,
+      "video_count": 4,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.33,
+      "near_duplicate_caption_fraction": 0.25,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🦚 Chiku Bunty & All Cartoon Characters Krishna Avatar 😍🙏 | AI Transformation #Shorts #cartoon",
+          "channel": "Toon Reality",
+          "channel_id": "UCaIlGrXRzhOTh6e1qv8rxDA",
+          "url": "https://www.youtube.com/watch?v=GvSKmHwfgHA",
+          "published_at": "2026-12-30T06:30:19Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 6892,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😱 Shiva All Characters in Real Life | 4K AI Transformation | Wedding Life Part 2 💍❤️",
+          "channel": "HEMANT TOONS",
+          "channel_id": "UCnmHYkAx2_IFIe_6BDpfeqg",
+          "url": "https://www.youtube.com/watch?v=jFO4vR1V2Y4",
+          "published_at": "2026-12-30T03:30:21Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 2526,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🧜‍♀️ Doraemon All Characters in Jalpari Version 😍💙 | AI Transformation | Anil Toons",
+          "channel": "Anil Toons",
+          "channel_id": "UCAwRUODHjqfhFm8qVLkqUeA",
+          "url": "https://www.youtube.com/watch?v=4bT4byuxvIQ",
+          "published_at": "2026-12-30T00:32:08Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 1002,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Hunny Bunny Cartoon With Sheru Bhai 🦁| Hunny Bunny All Characters In Luxury Look | AI Transformation",
+          "channel": "Past Present Life ",
+          "channel_id": "UCFQvrJ13QnVLOHo0EZH3TDg",
+          "url": "https://www.youtube.com/watch?v=jX7SS4CyfW8",
+          "published_at": "2026-12-30T06:07:49Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 817,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 3,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.25,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🔥 Shiva Cartoon With Sheru Bhai | Sheru Bhai Life AI Transformation 🔥 cartoon versus real life",
+          "channel": "harveer cartoon",
+          "channel_id": "UCTYD5fgJvzbriWClWfaXNKA",
+          "url": "https://www.youtube.com/watch?v=3ouNrpl7CfA",
+          "published_at": "2026-12-30T04:30:00Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 2587,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "🦁 SHERU BHAI KI ROYAL ENTRY 🔥 | AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral",
+          "channel": "@karan_2K",
+          "channel_id": "UCD-BuOVUdssf9VnKOcOHbMA",
+          "url": "https://www.youtube.com/watch?v=4Xy3EGmcp-A",
+          "published_at": "2026-12-30T01:24:31Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 2248,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "😱Harjit With Sheru Bhai | AI Transformation | Sheru Bhai & Mowgli 🐺🔥",
+          "channel": "HT CARTOON ",
+          "channel_id": "UC7Uso8QpYJbyJVfYKb-TTiw",
+          "url": "https://www.youtube.com/watch?v=oQv1ucm_NyY",
+          "published_at": "2026-12-30T04:57:18Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 1501,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Hunny Bunny Cartoon With Sheru Bhai 🦁| Hunny Bunny All Characters In Luxury Look | AI Transformation",
+          "channel": "Past Present Life ",
+          "channel_id": "UCFQvrJ13QnVLOHo0EZH3TDg",
+          "url": "https://www.youtube.com/watch?v=jX7SS4CyfW8",
+          "published_at": "2026-12-30T06:07:49Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 817,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#fashionweek",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": false,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "#AITrend #AIVideo #FashionWeek #YouTubeShorts #AITransformation #MainCharacterEnergy #FashionShorts",
+          "channel": "Dr.Aakanksha tiwari",
+          "channel_id": "UCc58v1VmUe1zn9ewu1mRAsA",
+          "url": "https://www.youtube.com/watch?v=OPEFpkMmvVA",
+          "published_at": "2026-12-29T21:30:45Z",
+          "first_seen_at": "2026-12-30T16:04:49Z",
+          "views": 1384,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Trend week,trend day #aifashionshow #fashionweek #aivideo #shorts",
+          "channel": "UK.ANIMATED ",
+          "channel_id": "UCrZqHF84ZkQnI_BfUO5xQEg",
+          "url": "https://www.youtube.com/watch?v=TR8y4CAivDY",
+          "published_at": "2026-12-30T00:48:33Z",
+          "first_seen_at": "2026-12-30T06:23:02Z",
+          "views": 4,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "#emotional",
+      "anchor_type": "tag",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
@@ -26,8 +188,8 @@
           "url": "https://www.youtube.com/watch?v=ugfPfr6MQ-s",
           "published_at": "2026-12-30T01:00:24Z",
           "first_seen_at": "2026-12-30T06:23:02Z",
-          "views": 14292,
-          "observed_growth_per_hour": null,
+          "views": 36264,
+          "observed_growth_per_hour": 2266.0,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -38,76 +200,13 @@
           "url": "https://www.youtube.com/watch?v=mIg0oZz1eE4",
           "published_at": "2026-12-30T01:30:55Z",
           "first_seen_at": "2026-12-30T06:23:02Z",
-          "views": 11052,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Allah kee madad #shorts #prayer #islamic #ytshorts #emotional #entertainment #ai #aivideo #trend",
-          "channel": "Rafar Rafar",
-          "channel_id": "UCtRj8T0ojb2AZ2qe8T0RhCQ",
-          "url": "https://www.youtube.com/watch?v=QXw9FjOb2QA",
-          "published_at": "2026-12-29T09:11:30Z",
-          "first_seen_at": "2026-12-29T12:31:18Z",
-          "views": 950,
-          "observed_growth_per_hour": 14.7,
+          "views": 33658,
+          "observed_growth_per_hour": 2331.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "This Driver Turned Off an Entire Mountain #animation #aianimation #storytime #train",
-      "channel": "MadSense",
-      "channel_id": "UC2UJFcwMj7drIAqOLUIvk5A",
-      "url": "https://www.youtube.com/watch?v=TWEGlKyehEg",
-      "published_at": "2026-12-29T13:35:33Z",
-      "first_seen_at": "2026-12-29T22:13:05Z",
-      "views": 340959,
-      "observed_growth_per_hour": 17497.3,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [
-        "turn"
-      ],
-      "suggested_search_phrase_unverified": "turned off entire mountain",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Eagle Stolen Little Baby's Pizza! 😭🕊️🍕 #Shorts #ViralShorts #AIAnimation #Trending",
-      "channel": "Krishna Clay",
-      "channel_id": "UCTLnqaWRgR6AzY7tx_9-crQ",
-      "url": "https://www.youtube.com/watch?v=Tm6mH7I_7lM",
-      "published_at": "2026-12-29T13:53:50Z",
-      "first_seen_at": "2026-12-29T22:13:05Z",
-      "views": 213467,
-      "observed_growth_per_hour": 2834.5,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "eagle stolen little pizza",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Soul King Adonayeus Confronts Ichibe About His Betrayal | BLEACH TYBW Fan Ai Animation - Part 1",
-      "channel": "warm insomnia",
-      "channel_id": "UCaBDEFtLvSMLVaokCn6XKNw",
-      "url": "https://www.youtube.com/watch?v=hczzslb5XrM",
-      "published_at": "2026-12-29T06:48:35Z",
-      "first_seen_at": "2026-12-29T22:13:05Z",
-      "views": 163895,
-      "observed_growth_per_hour": 2259.7,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "adonayeus confronts ichibe about",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
