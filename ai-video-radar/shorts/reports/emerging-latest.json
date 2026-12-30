@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T16:04:53.844793+00:00",
-  "source_snapshot_at": "2026-12-30T16:04:49Z",
-  "source_video_count": 2653,
-  "published_last_24h_with_channel": 226,
+  "generated_at": "2026-12-30T22:04:43.331736+00:00",
+  "source_snapshot_at": "2026-12-30T22:04:39Z",
+  "source_video_count": 2702,
+  "published_last_24h_with_channel": 243,
   "shared_name_groups": 4,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
@@ -26,8 +26,8 @@
           "url": "https://www.youtube.com/watch?v=GvSKmHwfgHA",
           "published_at": "2026-12-30T06:30:19Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 6892,
-          "observed_growth_per_hour": null,
+          "views": 16759,
+          "observed_growth_per_hour": 1645.3,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -38,8 +38,8 @@
           "url": "https://www.youtube.com/watch?v=jFO4vR1V2Y4",
           "published_at": "2026-12-30T03:30:21Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 2526,
-          "observed_growth_per_hour": null,
+          "views": 3409,
+          "observed_growth_per_hour": 147.2,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -50,8 +50,8 @@
           "url": "https://www.youtube.com/watch?v=4bT4byuxvIQ",
           "published_at": "2026-12-30T00:32:08Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1002,
-          "observed_growth_per_hour": null,
+          "views": 3012,
+          "observed_growth_per_hour": 335.2,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -62,8 +62,8 @@
           "url": "https://www.youtube.com/watch?v=jX7SS4CyfW8",
           "published_at": "2026-12-30T06:07:49Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 817,
-          "observed_growth_per_hour": null,
+          "views": 1323,
+          "observed_growth_per_hour": 84.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -88,8 +88,8 @@
           "url": "https://www.youtube.com/watch?v=3ouNrpl7CfA",
           "published_at": "2026-12-30T04:30:00Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 2587,
-          "observed_growth_per_hour": null,
+          "views": 4581,
+          "observed_growth_per_hour": 332.5,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -100,8 +100,8 @@
           "url": "https://www.youtube.com/watch?v=4Xy3EGmcp-A",
           "published_at": "2026-12-30T01:24:31Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 2248,
-          "observed_growth_per_hour": null,
+          "views": 2492,
+          "observed_growth_per_hour": 40.7,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
@@ -112,8 +112,8 @@
           "url": "https://www.youtube.com/watch?v=oQv1ucm_NyY",
           "published_at": "2026-12-30T04:57:18Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1501,
-          "observed_growth_per_hour": null,
+          "views": 1624,
+          "observed_growth_per_hour": 20.5,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -124,46 +124,8 @@
           "url": "https://www.youtube.com/watch?v=jX7SS4CyfW8",
           "published_at": "2026-12-30T06:07:49Z",
           "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 817,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        }
-      ]
-    },
-    {
-      "anchor": "#fashionweek",
-      "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
-      "title_actions_shared": [],
-      "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
-      "previously_observed_older_video": false,
-      "priority_points_not_seo_score": 35,
-      "examples": [
-        {
-          "title": "#AITrend #AIVideo #FashionWeek #YouTubeShorts #AITransformation #MainCharacterEnergy #FashionShorts",
-          "channel": "Dr.Aakanksha tiwari",
-          "channel_id": "UCc58v1VmUe1zn9ewu1mRAsA",
-          "url": "https://www.youtube.com/watch?v=OPEFpkMmvVA",
-          "published_at": "2026-12-29T21:30:45Z",
-          "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1384,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字自述AI",
-          "actions": []
-        },
-        {
-          "title": "Trend week,trend day #aifashionshow #fashionweek #aivideo #shorts",
-          "channel": "UK.ANIMATED ",
-          "channel_id": "UCrZqHF84ZkQnI_BfUO5xQEg",
-          "url": "https://www.youtube.com/watch?v=TR8y4CAivDY",
-          "published_at": "2026-12-30T00:48:33Z",
-          "first_seen_at": "2026-12-30T06:23:02Z",
-          "views": 4,
-          "observed_growth_per_hour": null,
+          "views": 1323,
+          "observed_growth_per_hour": 84.4,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }
@@ -172,12 +134,12 @@
     {
       "anchor": "#emotional",
       "anchor_type": "tag",
-      "unique_channels": 2,
-      "ai_claimed_channels": 2,
-      "video_count": 2,
+      "unique_channels": 3,
+      "ai_claimed_channels": 3,
+      "video_count": 3,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
-      "near_duplicate_caption_fraction": 0.5,
+      "near_duplicate_caption_fraction": 0.33,
       "previously_observed_older_video": true,
       "priority_points_not_seo_score": 35,
       "examples": [
@@ -188,8 +150,8 @@
           "url": "https://www.youtube.com/watch?v=ugfPfr6MQ-s",
           "published_at": "2026-12-30T01:00:24Z",
           "first_seen_at": "2026-12-30T06:23:02Z",
-          "views": 36264,
-          "observed_growth_per_hour": 2266.0,
+          "views": 38748,
+          "observed_growth_per_hour": 414.2,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
@@ -200,8 +162,58 @@
           "url": "https://www.youtube.com/watch?v=mIg0oZz1eE4",
           "published_at": "2026-12-30T01:30:55Z",
           "first_seen_at": "2026-12-30T06:23:02Z",
-          "views": 33658,
-          "observed_growth_per_hour": 2331.4,
+          "views": 34733,
+          "observed_growth_per_hour": 179.2,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "REAL KAHANI ( PART 3 ) #ai #aivideo #emotional #aishorts #kahani #trend #trending",
+          "channel": "ai ki dunes",
+          "channel_id": "UCXwB7_y3TKDkrvKqmZG7uZw",
+          "url": "https://www.youtube.com/watch?v=QbuxvhzpD-c",
+          "published_at": "2026-12-30T13:28:53Z",
+          "first_seen_at": "2026-12-30T22:04:39Z",
+          "views": 0,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "fashion show",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Ai fashion show trend 😉 #makeup #aishorts #aivideo",
+          "channel": "ִֶdaisy࣪ ִֶָ🦋་༘࿐",
+          "channel_id": "UCanzE2rltuBGzO8I3MuBuaQ",
+          "url": "https://www.youtube.com/watch?v=1I035THJz9E",
+          "published_at": "2026-12-29T23:38:36Z",
+          "first_seen_at": "2026-12-30T06:23:02Z",
+          "views": 4434,
+          "observed_growth_per_hour": 101.2,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Fashion Show Front Row AI Trend: 1 Photo to Front Row #Shorts",
+          "channel": "Imagvio AI",
+          "channel_id": "UCn7n__zS9FyOqDYBznXbNqg",
+          "url": "https://www.youtube.com/watch?v=YLBY8y1wGUE",
+          "published_at": "2026-12-30T16:00:21Z",
+          "first_seen_at": "2026-12-30T22:04:39Z",
+          "views": 3,
+          "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         }

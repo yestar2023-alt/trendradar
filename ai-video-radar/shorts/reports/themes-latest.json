@@ -1,83 +1,10 @@
 {
-  "built_at": "2026-12-30T16:04:53.682095+00:00",
-  "source_snapshot_at": "2026-12-30T16:04:49Z",
-  "snapshot_video_count": 2653,
-  "named_theme_count": 1,
+  "built_at": "2026-12-30T22:04:43.178526+00:00",
+  "source_snapshot_at": "2026-12-30T22:04:39Z",
+  "snapshot_video_count": 2702,
+  "named_theme_count": 0,
   "claimed_multi_creator_themes": 0,
   "confirmed_new_seo_keywords": 0,
-  "themes": [
-    {
-      "theme_id": "car_restoration",
-      "name": "Car Transformation / 废车变超跑",
-      "status": "仅候选/尚未确认新玩法",
-      "verdict": "单个或未核实AI视频；仅观察，不建议立即建站",
-      "concept": "车辆从废旧到崭新的视觉变化",
-      "input": "一张车辆照片",
-      "risk": "汽车品牌/Logo 商标与真实维修误导",
-      "caution": "汽车修复和直接魔法变车可能是不同玩法，必须人工进一步拆分",
-      "existing_before": null,
-      "previous_evidence_url": null,
-      "videos": 4,
-      "channel_count": 3,
-      "claimed_ai_creations": 1,
-      "independent_claimed_creator_count": 1,
-      "max_observed_views": 15438,
-      "first_observed_at": "2026-12-30T16:04:49Z",
-      "examples": [
-        {
-          "video_id": "I1reJ3EEl24",
-          "title": "Ferrari f40 | Dream Car Revival | AI Car Restoration & Transformations",
-          "url": "https://www.youtube.com/watch?v=I1reJ3EEl24",
-          "channel": "Dream Car Revival",
-          "channel_id": "UCxkNqfnGQr5F4PQowd6qjYw",
-          "published_at": "2026-12-29T17:00:23Z",
-          "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 15438,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "7-JJlUNfdOU",
-          "title": "Insane Car Transformation! 🔥 From Parts to Supercar 🚗",
-          "url": "https://www.youtube.com/watch?v=7-JJlUNfdOU",
-          "channel": "MAMA Creates_11",
-          "channel_id": "UCT_fZIOSKp-5ZB_1HFHwnUw",
-          "published_at": "2026-12-29T20:02:19Z",
-          "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1443,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "73oO_enuIuc",
-          "title": "Ferrari GTB Transformation | Dream Car Revival | AI Car Restoration & Transformations #cars #shorts",
-          "url": "https://www.youtube.com/watch?v=73oO_enuIuc",
-          "channel": "Dream Car Revival",
-          "channel_id": "UCxkNqfnGQr5F4PQowd6qjYw",
-          "published_at": "2026-12-29T17:00:02Z",
-          "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1442,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "AI制作未核实",
-          "creative_claimed": false
-        },
-        {
-          "video_id": "NEHNQUMPpeQ",
-          "title": "💎 Luxury Car Transformation – Satisfying AI Video!  #shorts #cartransformation #viralshorts",
-          "url": "https://www.youtube.com/watch?v=NEHNQUMPpeQ",
-          "channel": "Foreign World",
-          "channel_id": "UCmYChIbWu_HLgTsaH6yTEQg",
-          "published_at": "2026-12-29T17:30:29Z",
-          "first_seen_at": "2026-12-30T16:04:49Z",
-          "views": 1408,
-          "observed_growth_per_hour": null,
-          "ai_evidence": "作者文字/标签自述AI",
-          "creative_claimed": true
-        }
-      ]
-    }
-  ],
+  "themes": [],
   "unmatched_creative_candidates": []
 }
