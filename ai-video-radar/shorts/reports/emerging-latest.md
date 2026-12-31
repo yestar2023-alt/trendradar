@@ -1,8 +1,8 @@
 # AI Shorts 自动新玩法挖掘（动态提名，非已验证爆款）
 
-- 最新成功快照（北京）：2026-12-31 06:04
-- 数据库视频：2702；24小时内且有频道ID的非教程候选：243
-- 自动发现跨账号同名/同词线索：4
+- 最新成功快照（北京）：2026-12-31 14:19
+- 数据库视频：2664；24小时内且有频道ID的非教程候选：230
+- 自动发现跨账号同名/同词线索：0
 - 其中“同名+共同动作词+至少2个AI自述账号”：0
 - 已独立核实的新 SEO 关键词：**0（需核验画面、模仿和 SERP）**
 
@@ -13,60 +13,16 @@
 
 ## 自动发现的跨作者同名候选（最多15组）
 
-### 1. all characters
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：4；视频：4
-- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Toon Reality | [🦚 Chiku Bunty & All Cartoon Characters Krishna Avatar 😍🙏 / AI Transformation #Shorts #cartoon](https://www.youtube.com/watch?v=GvSKmHwfgHA) | 2026-12-30 14:30 | 2026-12-31 00:04 | 16759 | 1,645.3 | 作者文字自述AI |
-| HEMANT TOONS | [😱 Shiva All Characters in Real Life / 4K AI Transformation / Wedding Life Part 2 💍❤️](https://www.youtube.com/watch?v=jFO4vR1V2Y4) | 2026-12-30 11:30 | 2026-12-31 00:04 | 3409 | 147.2 | 作者文字自述AI |
-| Anil Toons | [🧜‍♀️ Doraemon All Characters in Jalpari Version 😍💙 / AI Transformation / Anil Toons](https://www.youtube.com/watch?v=4bT4byuxvIQ) | 2026-12-30 08:32 | 2026-12-31 00:04 | 3012 | 335.2 | 作者文字自述AI |
-| Past Present Life  | [Hunny Bunny Cartoon With Sheru Bhai 🦁/ Hunny Bunny All Characters In Luxury Look / AI Transformation](https://www.youtube.com/watch?v=jX7SS4CyfW8) | 2026-12-30 14:07 | 2026-12-31 00:04 | 1323 | 84.4 | 作者文字自述AI |
-
-### 2. sheru bhai
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：4；其中AI文字自述频道：3；视频：4
-- 相同动作词：无；主文案复用比例：25%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| harveer cartoon | [🔥 Shiva Cartoon With Sheru Bhai / Sheru Bhai Life AI Transformation 🔥 cartoon versus real life](https://www.youtube.com/watch?v=3ouNrpl7CfA) | 2026-12-30 12:30 | 2026-12-31 00:04 | 4581 | 332.5 | 作者文字自述AI |
-| @karan_2K | [🦁 SHERU BHAI KI ROYAL ENTRY 🔥 / AI Lion Transformation 😈 #shorts #sheru #oggy #happy #diwali #viral](https://www.youtube.com/watch?v=4Xy3EGmcp-A) | 2026-12-30 09:24 | 2026-12-31 00:04 | 2492 | 40.7 | AI制作未验证 |
-| HT CARTOON  | [😱Harjit With Sheru Bhai / AI Transformation / Sheru Bhai & Mowgli 🐺🔥](https://www.youtube.com/watch?v=oQv1ucm_NyY) | 2026-12-30 12:57 | 2026-12-31 00:04 | 1624 | 20.5 | 作者文字自述AI |
-| Past Present Life  | [Hunny Bunny Cartoon With Sheru Bhai 🦁/ Hunny Bunny All Characters In Luxury Look / AI Transformation](https://www.youtube.com/watch?v=jX7SS4CyfW8) | 2026-12-30 14:07 | 2026-12-31 00:04 | 1323 | 84.4 | 作者文字自述AI |
-
-### 3. #emotional
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：3；其中AI文字自述频道：3；视频：3
-- 相同动作词：无；主文案复用比例：33%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| Viral islam0569 | [Allah kee madad I AI generated video #shorts #islamic #ai #emotional #trending #funny #yt #viral](https://www.youtube.com/watch?v=ugfPfr6MQ-s) | 2026-12-30 09:00 | 2026-12-30 14:23 | 38748 | 414.2 | 作者文字自述AI |
-| Xyron. | [New video part 2 #music #memes #remix #funny #song #shorts #trend #trand #wopTc #aivideo #emotional](https://www.youtube.com/watch?v=mIg0oZz1eE4) | 2026-12-30 09:30 | 2026-12-30 14:23 | 34733 | 179.2 | 作者文字自述AI |
-| ai ki dunes | [REAL KAHANI ( PART 3 ) #ai #aivideo #emotional #aishorts #kahani #trend #trending](https://www.youtube.com/watch?v=QbuxvhzpD-c) | 2026-12-30 21:28 | 2026-12-31 06:04 | 0 | 待多次采样 | 作者文字自述AI |
-
-### 4. fashion show
-
-- 初判：仅同名/同题材——未确认同一效果；历史快照里是否发现更早视频：是
-- 独立频道：2；其中AI文字自述频道：2；视频：2
-- 相同动作词：无；主文案复用比例：50%；人工复核优先级分：35/100（并非SEO评分）
-
-| 作者频道 | 原视频 | 发布时间（北京） | 本系统首见（北京） | 播放量 | 采样增速/小时 | AI证据 |
-|---|---|---|---|---:|---:|---|
-| ִֶdaisy࣪ ִֶָ🦋་༘࿐ | [Ai fashion show trend 😉 #makeup #aishorts #aivideo](https://www.youtube.com/watch?v=1I035THJz9E) | 2026-12-30 07:38 | 2026-12-30 14:23 | 4434 | 101.2 | 作者文字自述AI |
-| Imagvio AI | [Fashion Show Front Row AI Trend: 1 Photo to Front Row #Shorts](https://www.youtube.com/watch?v=YLBY8y1wGUE) | 2026-12-31 00:00 | 2026-12-31 06:04 | 3 | 待多次采样 | 作者文字自述AI |
-
+本轮没有足够具体且由两个独立作者共同使用的名字或标签。
 ## 单作者观察名单（至少10万播放；不足百万不叫爆款）
 
 | 作者 | 具体视频（原链接） | 播放层级 | 原发布（北京） | 首见（北京） | 观看量 | 真实采样增速/时 |
 |---|---|---|---|---|---:|---:|
-| — | 本轮没有达到10万播放的单作者候选 | — | — | — | — | — |
+| SUNNY__Pal | [train me panipuri khaye#AIShorts #AIVideo #AIContent #AIGenerated #AIAnimation #AIStory](https://www.youtube.com/watch?v=eUqHbUftYs4) | 10万级早期观察，不是爆款 | 2026-12-30 16:53 | 2026-12-31 14:19 | 349047 | 待二次采样 |
+| DreamyMoonvaleTales | [The Leopard Stole Their Baby Goat! 🐆 / Kerala Farm Survival Story #GhibliStyle #AIAnimation #AI](https://www.youtube.com/watch?v=gjXdIGGp9Y4) | 10万级早期观察，不是爆款 | 2026-12-30 14:35 | 2026-12-31 14:19 | 223684 | 待二次采样 |
+| ROKEN Clay Art | [The Monkey's Baby Ate Spicy Chilli 🥵😂🔥 #ClayArt #AIAnimation #ClayShorts #FunnyShorts #Shorts](https://www.youtube.com/watch?v=UPqZQkESiZU) | 10万级早期观察，不是爆款 | 2026-12-30 20:30 | 2026-12-31 14:19 | 205543 | 待二次采样 |
+| Golu | [Dad Cat's Love for His Baby Is Priceless! #shorts #explor #AiCat @Golutrup](https://www.youtube.com/watch?v=-5ym2RxJqCE) | 10万级早期观察，不是爆款 | 2026-12-30 16:23 | 2026-12-31 14:19 | 188340 | 待二次采样 |
+| Whatifnova-x | [This Sleepy Kitten Has a Lot to Say! 😂 / Cat Translator EP.016 #Shorts](https://www.youtube.com/watch?v=ue8kx2JaxYA) | 10万级早期观察，不是爆款 | 2026-12-30 19:42 | 2026-12-31 14:19 | 127351 | 待二次采样 |
 
 ## 人工核验清单
 
