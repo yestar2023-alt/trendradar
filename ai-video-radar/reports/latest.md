@@ -1,61 +1,61 @@
-# AI 视频新增词日报 | 2026-12-30（北京时间）
+# AI 视频新增词日报 | 2026-12-31（北京时间）
 
 - 本次完成检查：16 个频道；失败/不可用：4 个频道
-- **有历史快照比对的新 URL：44 条（当日累计，非真实网页发布日期）**
-- **本轮扫描额外发现：44 条 URL**
+- **有历史快照比对的新 URL：49 条（当日累计，非真实网页发布日期）**
+- **本轮扫描额外发现：49 条 URL**
 - **需核实的新关键词候选（跨站均衡核验）：30 个**
-- **本次核验详情页：30 条，覆盖 6 个有候选的来源**（每日归档池 44 条；不限于本次新发现）
-- **本轮原始URL全量明细存档：44 条**（如非零，可查看 `reports/2026-12-30-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
+- **本次核验详情页：30 条，覆盖 5 个有候选的来源**（每日归档池 49 条；不限于本次新发现）
+- **本轮原始URL全量明细存档：49 条**（如非零，可查看 `reports/2026-12-31-all-new-urls.csv`；/create入口单独标记，不等于新模板发布）
 
 ## 候选新词（基于 URL 差集，热度尚未核实）
 
 | 首次发现 | 候选规范词 | 网站 | 新出现的链接 | 检测类型 |
 |---|---|---|---|---|
-| 2026-12-30 | how to make k on edit ai video | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-k-on-edit-ai-video) | 进入 Sitemap |
-| 2026-11-10 | capcut ical capcut | CapCut Trending | [页面1](https://www.capcut.com/template-detail/New-Trending-Song-Template-irfanedits-trending/7479664400392080693) | 模板列表首次出现 |
-| 2026-12-30 | 06 cleveland ai trend rap the mgk song from 1 photo | MakeViral | [页面1](https://www.makeviral.ai/templates/06-cleveland-ai-trend) | 进入 Sitemap |
-| 2026-12-30 | new year confetti ai video join a 2027 party with one photo | Zooop | [页面1](https://zooop.ai/blog/new-year-confetti-2027-guide) | 进入 Sitemap |
-| 2026-12-19 | media ai ai video image audio tools | Media.io | [页面1](https://www.media.io/ai/explore/zone/mariah-carey-drawing-trend) | 模板列表首次出现 |
-| 2026-12-30 | dig in the light ai baby dance | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/dig-in-the-light-ai-baby-dance) | 进入 Sitemap |
-| 2026-11-10 | capcut pairon mein bandhan | CapCut Trending | [页面1](https://www.capcut.com/template-detail/instagramtrendingreels-oldhindisong-newviraltemplate/7662095126944156949) | 模板列表首次出现 |
-| 2026-12-30 | 2026 memories ai photo trend you at your memory wall | MakeViral | [页面1](https://www.makeviral.ai/templates/2026-memories-ai-photo-trend) | 进入 Sitemap |
-| 2026-12-30 | new year same me video make your cat crawl into 2027 | Zooop | [页面1](https://zooop.ai/blog/new-year-same-me-ai-video-guide) | 进入 Sitemap |
-| 2026-12-30 | pet happy new year ai pyro fireworks and 2027 pet edit | Media.io | [页面1](https://www.media.io/ai/explore/zone/pet-happy-new-year-pyro-ai) | 模板列表首次出现 |
-| 2026-12-30 | multiple clone effect ai video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/multiple-clone-effect) | 进入 Sitemap |
-| 2026-12-30 | capcut meri zindagi hai tu | CapCut Trending | [页面1](https://www.capcut.com/template-detail/merizindagihaitu-foryou-viral-kesidillagihaitu-tr/7583683974828985601) | 模板列表首次出现 |
-| 2026-12-30 | 2026 stone statue 2027 ai trend break out of the stone | MakeViral | [页面1](https://www.makeviral.ai/templates/2026-stone-statue-2027-ai-trend) | 进入 Sitemap |
-| 2026-12-30 | new year confetti ai video 2027 party from 1 photo | Zooop | [页面1](https://zooop.ai/templates/video/new-year-confetti-2027) | 进入 Sitemap |
-| 2026-12-30 | car cumbia ai video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/car-cumbia-ai-video) | 进入 Sitemap |
-| 2026-12-30 | capcut new slomo effects | CapCut Trending | [页面1](https://www.capcut.com/template-detail/newtemplate-trending-eidmubarak2025-fy-hananmalik/7484622715568016693) | 模板列表首次出现 |
-| 2026-12-30 | 2027 i m ready ai trend vision board video one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/2027-im-ready-ai-trend) | 进入 Sitemap |
-| 2026-12-30 | new year same me ai video your pet enters 2027 | Zooop | [页面1](https://zooop.ai/templates/video/new-year-same-me) | 进入 Sitemap |
-| 2026-12-29 | coat throw transition ai video | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/coat-throw-transition) | 进入 Sitemap |
-| 2026-12-30 | capcut attitude dialogue | CapCut Trending | [页面1](https://www.capcut.com/template-detail/shayaritemplates-instagramtrendingreels/7681996046674742549) | 模板列表首次出现 |
-| 2026-12-30 | 6 and 7 new year ai trend goodbye 6 hello 7 video | MakeViral | [页面1](https://www.makeviral.ai/templates/6-and-7-new-year-ai-trend) | 进入 Sitemap |
-| 2026-12-29 | dwarka sea pose ai video prompt | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/dwarka-sea-pose-ai-video) | 进入 Sitemap |
-| 2026-12-30 | capcut tranding | CapCut Trending | [页面1](https://www.capcut.com/template-detail/slowmo-capcut-fyp-reward-viral/7681904563267538196) | 模板列表首次出现 |
-| 2026-12-30 | act up by dayday ai trend rap video from 1 photo | MakeViral | [页面1](https://www.makeviral.ai/templates/act-up-ai-rap) | 进入 Sitemap |
-| 2026-12-30 | ink transition for cinematic ink bleed reveals | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ink-transition) | 模板列表首次出现 |
-| 2026-12-01 | capcut on top new slowmo | CapCut Trending | [页面1](https://www.capcut.com/template-detail/slowmo-gangster-trendcapcut-viraltiktok-fyp/7587303356557774133) | 模板列表首次出现 |
-| 2026-12-30 | fast and furious ai trend your car in the beach race | MakeViral | [页面1](https://www.makeviral.ai/templates/beach-highway-race-car-ai-trend) | 进入 Sitemap |
-| 2026-12-29 | jingle bell transition guide | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/jingle-bell-transition) | 进入 Sitemap |
-| 2026-11-27 | capcut gata only remix | CapCut Trending | [页面1](https://www.capcut.com/template-detail/viraltiktokaudio-gataonly-slowmotion-tiktoktrend/7552755886771555637) | 模板列表首次出现 |
-| 2026-12-30 | cat keychain ai trend turn your pet into a plush charm | MakeViral | [页面1](https://www.makeviral.ai/templates/cat-keychain-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | the dancing groom ai video the viral wedding entrance 1 photo | Summrs | [页面1](https://www.summrs.com/blog/how-to-make-dancing-groom-ai-video) | 进入 Sitemap |
+| 2026-12-31 | living room shuffle dance ai make any photo shuffle | Viggle Meme | [页面1](https://viggle.ai/templates/living-room-shuffle-dance) | 进入 Sitemap |
+| 2026-12-31 | 2067 new year ai trend the 20267 meme with your photo | MakeViral | [页面1](https://www.makeviral.ai/templates/2067-new-year-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | el silbon on sur ron ai trend garage and hilltop edits | Media.io | [页面1](https://www.media.io/ai/explore/zone/el-silbon-on-surron-ai-trend) | 模板列表首次出现 |
+| 2026-12-31 | ai shuffle dance downtown suit shuffle | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-shuffle-dance-generator) | 模板列表首次出现 |
+| 2026-12-31 | chatgpt future husband trend the photo and the prompt | MakeViral | [页面1](https://www.makeviral.ai/templates/chatgpt-future-husband-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | big keiona thumpin ai rap trend my shi thumpin guide | Media.io | [页面1](https://www.media.io/ai/explore/zone/big-keiona-thumpin-ai-rap-trend) | 模板列表首次出现 |
+| 2026-12-31 | boyfriend photo prank the crying baby ai trend | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/boyfriend-photo-prank) | 进入 Sitemap |
+| 2026-12-31 | doggy doggy dance ai trend trio duo or solo from photos | MakeViral | [页面1](https://www.makeviral.ai/templates/doggy-doggy-ai-dance) | 进入 Sitemap |
+| 2026-12-31 | capcut heart combining two photos in one heart | Media.io | [页面1](https://www.media.io/ai/explore/zone/capcut-heart-combining-template) | 模板列表首次出现 |
+| 2026-12-31 | christmas dance video for groups and trios | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/christmas-dance-video-generator) | 模板列表首次出现 |
+| 2026-12-31 | ai doll video trend doll in water turns into a person | MakeViral | [页面1](https://www.makeviral.ai/templates/doll-in-water-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | fashion show front row ai zoom one photo | Media.io | [页面1](https://www.media.io/ai/explore/zone/fashion-show-front-row-ai-zoom-trend) | 模板列表首次出现 |
+| 2026-12-31 | clone effect video maker to duplicate yourself in seconds | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/clone-effect) | 模板列表首次出现 |
+| 2026-12-31 | extension cord meme ai trend you and your pets at work | MakeViral | [页面1](https://www.makeviral.ai/templates/extension-cord-meme-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | face zoom runway trend from close up to catwalk | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/face-zoom-runway-trend) | 进入 Sitemap |
+| 2026-12-31 | first day as an electrician ai trend night to day meme | MakeViral | [页面1](https://www.makeviral.ai/templates/first-day-as-an-electrician-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | gta 6 boat getaway ai video trend speedboat to street chase | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/gta-6-boat-getaway-ai-video-trend) | 模板列表首次出现 |
+| 2026-12-31 | hit the quan ai trend do the dance from one photo | MakeViral | [页面1](https://www.makeviral.ai/templates/hit-the-quan-ai-dance) | 进入 Sitemap |
+| 2026-12-31 | lil tony boogers money trend two person ai edit | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/lil-tony-boogers-money-trend) | 进入 Sitemap |
+| 2026-12-31 | i get crazy dance make the ai trend with your friends | MakeViral | [页面1](https://www.makeviral.ai/templates/i-get-crazy-challenge-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | money flex ai trend sequined cash flip pet videos | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/money-flex-ai-trend) | 模板列表首次出现 |
+| 2026-12-31 | ice cream machine baby ai trend make it from a photo | MakeViral | [页面1](https://www.makeviral.ai/templates/ice-cream-machine-baby-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | strobe effect to add flash cuts in seconds | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/strobe-effect) | 模板列表首次出现 |
+| 2026-12-31 | instagram profile cleaning ai video trend mini you | MakeViral | [页面1](https://www.makeviral.ai/templates/instagram-profile-decoration-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | cheapest image to video ai generator | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/cheapest-image-to-video-ai-generator) | 模板列表首次出现 |
+| 2026-12-31 | gabriel sara yemek ai trend the osimhen dinner meme | MakeViral | [页面1](https://www.makeviral.ai/templates/osimhen-sara-yemek-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | 2026 screaming at 2027 self two versions of you | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/2026-screaming-at-2027-self) | 进入 Sitemap |
+| 2026-12-31 | self driving car ai trend who is driving this car | MakeViral | [页面1](https://www.makeviral.ai/templates/self-driving-car-ai-trend) | 进入 Sitemap |
+| 2026-12-31 | ai high altitude stunt skyscraper ledge walk sky jumps | Dreamina | [页面1](https://dreamina.capcut.com/ai-video/ai-high-altitude-stunt) | 模板列表首次出现 |
 
 > 注意：这里的“新增”是自上次**成功快照**以来新增的 URL，不等于网页在当天发布；发现词 ≠ 已确认爆火。
 
 ## 可点开的核查入口（供运营核实趋势和竞品）
 
-- **how to make k on edit ai video**： [TikTok](https://www.tiktok.com/search?q=how+to+make+k+on+edit+ai+video) · [YouTube](https://www.youtube.com/results?search_query=how+to+make+k+on+edit+ai+video) · [Google](https://www.google.com/search?q=how+to+make+k+on+edit+ai+video) · [Google Trends](https://trends.google.com/trends/explore?q=how+to+make+k+on+edit+ai+video)
-- **capcut ical capcut**： [TikTok](https://www.tiktok.com/search?q=capcut+ical+capcut) · [YouTube](https://www.youtube.com/results?search_query=capcut+ical+capcut) · [Google](https://www.google.com/search?q=capcut+ical+capcut) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+ical+capcut)
-- **06 cleveland ai trend rap the mgk song from 1 photo**： [TikTok](https://www.tiktok.com/search?q=06+cleveland+ai+trend+rap+the+mgk+song+from+1+photo) · [YouTube](https://www.youtube.com/results?search_query=06+cleveland+ai+trend+rap+the+mgk+song+from+1+photo) · [Google](https://www.google.com/search?q=06+cleveland+ai+trend+rap+the+mgk+song+from+1+photo) · [Google Trends](https://trends.google.com/trends/explore?q=06+cleveland+ai+trend+rap+the+mgk+song+from+1+photo)
-- **new year confetti ai video join a 2027 party with one photo**： [TikTok](https://www.tiktok.com/search?q=new+year+confetti+ai+video+join+a+2027+party+with+one+photo) · [YouTube](https://www.youtube.com/results?search_query=new+year+confetti+ai+video+join+a+2027+party+with+one+photo) · [Google](https://www.google.com/search?q=new+year+confetti+ai+video+join+a+2027+party+with+one+photo) · [Google Trends](https://trends.google.com/trends/explore?q=new+year+confetti+ai+video+join+a+2027+party+with+one+photo)
-- **media ai ai video image audio tools**： [TikTok](https://www.tiktok.com/search?q=media+ai+ai+video+image+audio+tools) · [YouTube](https://www.youtube.com/results?search_query=media+ai+ai+video+image+audio+tools) · [Google](https://www.google.com/search?q=media+ai+ai+video+image+audio+tools) · [Google Trends](https://trends.google.com/trends/explore?q=media+ai+ai+video+image+audio+tools)
-- **dig in the light ai baby dance**： [TikTok](https://www.tiktok.com/search?q=dig+in+the+light+ai+baby+dance) · [YouTube](https://www.youtube.com/results?search_query=dig+in+the+light+ai+baby+dance) · [Google](https://www.google.com/search?q=dig+in+the+light+ai+baby+dance) · [Google Trends](https://trends.google.com/trends/explore?q=dig+in+the+light+ai+baby+dance)
-- **capcut pairon mein bandhan**： [TikTok](https://www.tiktok.com/search?q=capcut+pairon+mein+bandhan) · [YouTube](https://www.youtube.com/results?search_query=capcut+pairon+mein+bandhan) · [Google](https://www.google.com/search?q=capcut+pairon+mein+bandhan) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+pairon+mein+bandhan)
-- **2026 memories ai photo trend you at your memory wall**： [TikTok](https://www.tiktok.com/search?q=2026+memories+ai+photo+trend+you+at+your+memory+wall) · [YouTube](https://www.youtube.com/results?search_query=2026+memories+ai+photo+trend+you+at+your+memory+wall) · [Google](https://www.google.com/search?q=2026+memories+ai+photo+trend+you+at+your+memory+wall) · [Google Trends](https://trends.google.com/trends/explore?q=2026+memories+ai+photo+trend+you+at+your+memory+wall)
-- **new year same me video make your cat crawl into 2027**： [TikTok](https://www.tiktok.com/search?q=new+year+same+me+video+make+your+cat+crawl+into+2027) · [YouTube](https://www.youtube.com/results?search_query=new+year+same+me+video+make+your+cat+crawl+into+2027) · [Google](https://www.google.com/search?q=new+year+same+me+video+make+your+cat+crawl+into+2027) · [Google Trends](https://trends.google.com/trends/explore?q=new+year+same+me+video+make+your+cat+crawl+into+2027)
-- **pet happy new year ai pyro fireworks and 2027 pet edit**： [TikTok](https://www.tiktok.com/search?q=pet+happy+new+year+ai+pyro+fireworks+and+2027+pet+edit) · [YouTube](https://www.youtube.com/results?search_query=pet+happy+new+year+ai+pyro+fireworks+and+2027+pet+edit) · [Google](https://www.google.com/search?q=pet+happy+new+year+ai+pyro+fireworks+and+2027+pet+edit) · [Google Trends](https://trends.google.com/trends/explore?q=pet+happy+new+year+ai+pyro+fireworks+and+2027+pet+edit)
+- **the dancing groom ai video the viral wedding entrance 1 photo**： [TikTok](https://www.tiktok.com/search?q=the+dancing+groom+ai+video+the+viral+wedding+entrance+1+photo) · [YouTube](https://www.youtube.com/results?search_query=the+dancing+groom+ai+video+the+viral+wedding+entrance+1+photo) · [Google](https://www.google.com/search?q=the+dancing+groom+ai+video+the+viral+wedding+entrance+1+photo) · [Google Trends](https://trends.google.com/trends/explore?q=the+dancing+groom+ai+video+the+viral+wedding+entrance+1+photo)
+- **living room shuffle dance ai make any photo shuffle**： [TikTok](https://www.tiktok.com/search?q=living+room+shuffle+dance+ai+make+any+photo+shuffle) · [YouTube](https://www.youtube.com/results?search_query=living+room+shuffle+dance+ai+make+any+photo+shuffle) · [Google](https://www.google.com/search?q=living+room+shuffle+dance+ai+make+any+photo+shuffle) · [Google Trends](https://trends.google.com/trends/explore?q=living+room+shuffle+dance+ai+make+any+photo+shuffle)
+- **2067 new year ai trend the 20267 meme with your photo**： [TikTok](https://www.tiktok.com/search?q=2067+new+year+ai+trend+the+20267+meme+with+your+photo) · [YouTube](https://www.youtube.com/results?search_query=2067+new+year+ai+trend+the+20267+meme+with+your+photo) · [Google](https://www.google.com/search?q=2067+new+year+ai+trend+the+20267+meme+with+your+photo) · [Google Trends](https://trends.google.com/trends/explore?q=2067+new+year+ai+trend+the+20267+meme+with+your+photo)
+- **el silbon on sur ron ai trend garage and hilltop edits**： [TikTok](https://www.tiktok.com/search?q=el+silbon+on+sur+ron+ai+trend+garage+and+hilltop+edits) · [YouTube](https://www.youtube.com/results?search_query=el+silbon+on+sur+ron+ai+trend+garage+and+hilltop+edits) · [Google](https://www.google.com/search?q=el+silbon+on+sur+ron+ai+trend+garage+and+hilltop+edits) · [Google Trends](https://trends.google.com/trends/explore?q=el+silbon+on+sur+ron+ai+trend+garage+and+hilltop+edits)
+- **ai shuffle dance downtown suit shuffle**： [TikTok](https://www.tiktok.com/search?q=ai+shuffle+dance+downtown+suit+shuffle) · [YouTube](https://www.youtube.com/results?search_query=ai+shuffle+dance+downtown+suit+shuffle) · [Google](https://www.google.com/search?q=ai+shuffle+dance+downtown+suit+shuffle) · [Google Trends](https://trends.google.com/trends/explore?q=ai+shuffle+dance+downtown+suit+shuffle)
+- **chatgpt future husband trend the photo and the prompt**： [TikTok](https://www.tiktok.com/search?q=chatgpt+future+husband+trend+the+photo+and+the+prompt) · [YouTube](https://www.youtube.com/results?search_query=chatgpt+future+husband+trend+the+photo+and+the+prompt) · [Google](https://www.google.com/search?q=chatgpt+future+husband+trend+the+photo+and+the+prompt) · [Google Trends](https://trends.google.com/trends/explore?q=chatgpt+future+husband+trend+the+photo+and+the+prompt)
+- **big keiona thumpin ai rap trend my shi thumpin guide**： [TikTok](https://www.tiktok.com/search?q=big+keiona+thumpin+ai+rap+trend+my+shi+thumpin+guide) · [YouTube](https://www.youtube.com/results?search_query=big+keiona+thumpin+ai+rap+trend+my+shi+thumpin+guide) · [Google](https://www.google.com/search?q=big+keiona+thumpin+ai+rap+trend+my+shi+thumpin+guide) · [Google Trends](https://trends.google.com/trends/explore?q=big+keiona+thumpin+ai+rap+trend+my+shi+thumpin+guide)
+- **boyfriend photo prank the crying baby ai trend**： [TikTok](https://www.tiktok.com/search?q=boyfriend+photo+prank+the+crying+baby+ai+trend) · [YouTube](https://www.youtube.com/results?search_query=boyfriend+photo+prank+the+crying+baby+ai+trend) · [Google](https://www.google.com/search?q=boyfriend+photo+prank+the+crying+baby+ai+trend) · [Google Trends](https://trends.google.com/trends/explore?q=boyfriend+photo+prank+the+crying+baby+ai+trend)
+- **doggy doggy dance ai trend trio duo or solo from photos**： [TikTok](https://www.tiktok.com/search?q=doggy+doggy+dance+ai+trend+trio+duo+or+solo+from+photos) · [YouTube](https://www.youtube.com/results?search_query=doggy+doggy+dance+ai+trend+trio+duo+or+solo+from+photos) · [Google](https://www.google.com/search?q=doggy+doggy+dance+ai+trend+trio+duo+or+solo+from+photos) · [Google Trends](https://trends.google.com/trends/explore?q=doggy+doggy+dance+ai+trend+trio+duo+or+solo+from+photos)
+- **capcut heart combining two photos in one heart**： [TikTok](https://www.tiktok.com/search?q=capcut+heart+combining+two+photos+in+one+heart) · [YouTube](https://www.youtube.com/results?search_query=capcut+heart+combining+two+photos+in+one+heart) · [Google](https://www.google.com/search?q=capcut+heart+combining+two+photos+in+one+heart) · [Google Trends](https://trends.google.com/trends/explore?q=capcut+heart+combining+two+photos+in+one+heart)
 
 本期不输出未经验证的搜索量、视频播放数，也不为了凑足 Top 3 推荐旧词。
 
@@ -68,6 +68,26 @@
 
 | 候选词 | 月量 | 日量 | Intitle | KD | 所需外链 | KGR | EKGR | KDROI(%) | 数据推算说明 | 市场 | 数据来源/日期 | 状态 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|
+| the dancing groom ai video the viral wedding entrance 1 photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| living room shuffle dance ai | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| 2067 new year ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| el silbon on sur-ron ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai shuffle dance generator | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| big keiona thumpin ai rap trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| doggy doggy dance ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai doll video trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| fashion show front row ai zoom | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| extension cord meme ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| first day as an electrician ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| gta 6 boat getaway ai video trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| hit the quan ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| money flex ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ice cream machine baby ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| instagram profile cleaning ai video trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| cheapest image to video ai generator | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| gabriel sara yemek ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| self-driving car ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
+| ai high altitude stunt | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | how to make k on edit ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | 06 cleveland ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | new year confetti ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
@@ -88,26 +108,6 @@
 | cat keychain ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | the hit the quan ai video the home alone dance with 3 friends | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 | don moretti ai dance create viral dance videos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| world cup ai video generator | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| feliz navi dollars ai video christmas money trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| how to swap faces in a photo with ai or photoshop | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| goodbye 2026 hello 2027 ai video hug or climb ahead | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| the real dumb shady ai video recreate the rap trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| billie jean dance ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| luxury outfit transition ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| goodbye 2026 hello 2027 ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| hit the woah ai video | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| lil tony boogers money trend ai capcut edit | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| ai face swap | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| razz suman 2026 2027 ai video maker | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| talking ben christmas ai meme create ai videos | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| when i get a photo of my boyfriend trend ai baby prank | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| the kawai dance ai video real you animated world 1 photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| the tai ting ting dance ai video 1 photo | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 2026 rearview mirror ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| 2026 season comes to an end ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| ballet tutu ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
-| cat boss fight ai trend | — | — | — | — | — | — | — | — | 缺失 / 缺失 | 未注明/未注明 | 尚无数据源 / 未注明 | 等待真实数据 |
 
 可通过 \`data/keyword_metrics.csv\` 导入真实数据。全自动付费取数需单独启用，未启用时不编造数字。
 
@@ -115,16 +115,16 @@
 
 | 来源 | Sitemap | 模板/榜单列表 |
 |---|---|---|
-| Summrs | 149 relevant URLs in sitemap | 42 links from 2/2 listings |
+| Summrs | 150 relevant URLs in sitemap | 42 links from 2/2 listings |
 | TikTok Creative Center | not a sitemap-based feed | no server-rendered template links (possibly JS/login) |
 | CapCut Trending | not a sitemap-based feed | 70 links from 1/1 listings |
-| Viggle Meme | 12 relevant URLs in sitemap | 3 links from 1/1 listings |
+| Viggle Meme | 13 relevant URLs in sitemap | 3 links from 1/1 listings |
 | Higgsfield Viral | 184 relevant URLs in sitemap | 29 links from 2/2 listings |
-| MakeViral | 1148 relevant URLs in sitemap | 1120 links from 2/2 listings |
+| MakeViral | 1160 relevant URLs in sitemap | 1132 links from 2/2 listings |
 | Zooop | 413 relevant URLs in sitemap | 99 links from 2/2 listings |
 | PixVerse | 0 relevant URLs in sitemap | no server-rendered template links (possibly JS/login) |
 | Media.io | 3476 relevant URLs in sitemap | 175 links from 3/3 listings |
-| Dreamina | 3609 relevant URLs in sitemap | 30 links from 2/2 listings |
+| Dreamina | 3620 relevant URLs in sitemap | 35 links from 2/2 listings |
 
 逐站采集详情及基线/不可用状态见 [health-latest.csv](health-latest.csv)。频道不可用不等于 0 新增。
 
