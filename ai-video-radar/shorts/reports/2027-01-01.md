@@ -1,16 +1,16 @@
 # 最近24小时 AI 短视频：百万爆款候选（未核验画面）
 
-- 北京时间：2027-01-01 09:23
-- 视频发布时间窗口：2026-12-31 09:23 — 2027-01-01 09:23（北京时间）
+- 北京时间：2027-01-01 20:48
+- 视频发布时间窗口：2026-12-31 20:48 — 2027-01-01 20:48（北京时间）
 - 本轮搜索成功率：3/3；失败：0
 - 无AI关键词的跨地区热门短视频抽样：1/1次成功；本轮命中24小时短视频：49条
 - 其中只靠作者合成内容声明（标题/标签无AI词）检出的百万候选：0条
-- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：189
-- 全部候选中单条观看量≥1,000,000的视频：56（含非AI/未验证AI内容）
-- **百万爆款 AI/合成媒体候选：0**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
-- **其他百万播放待核验视频：56**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
-- **早期观察，非爆款：1**（单条≥100,000但未满百万）
-- 历史快照后首次观察到的原视频：143
+- 最近24小时发布、时长≤180秒、已在本轮更新真实观看数据的视频候选：168
+- 全部候选中单条观看量≥1,000,000的视频：55（含非AI/未验证AI内容）
+- **百万爆款 AI/合成媒体候选：1**（单条≥1,000,000，且作者标题/标签自述AI，或YouTube API明确返回作者合成媒体声明）
+- **其他百万播放待核验视频：54**（不是已确认AI，不进入AI爆款榜；原视频在下方单独展示）
+- **早期观察，非爆款：7**（单条≥100,000但未满百万）
+- 历史快照后首次观察到的原视频：142
 - 搜索方式：关键词轮换+先前视频重新采样；不依赖九站模板监控
 
 > **严格定义**：爆款门槛是最近24小时内发布的单条视频，当前累计≥100万次观看。
@@ -25,79 +25,83 @@
 
 | 原视频链接 | 频道 | 官方发布时间（北京） | 本次累计播放量 | 真实观测增速/小时 | AI证据 |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | 本轮无合格百万AI候选，禁止用低播放视频凑数 |
+| [#DreamBuilds #Construction #Transformation #BeforeAndAfter #AIgenerated](https://www.youtube.com/watch?v=FOkSGX5xYcA) | Dream Builds AI 🏡 | 2027-01-01 03:14 | 4,271,863 | 341,572.8 | 标题/标签自述 AI 制作（未经画面核验） |
 
-## 其他百万播放视频（56条；AI身份未确认，单独供人工查看）
+## 其他百万播放视频（54条；AI身份未确认，单独供人工查看）
 
 > 这张表可能包含普通非AI爆款，不等于确认由AI生成、可复刻或有SEO机会。API未返回合成声明不是创作者明确否认AI。
 > 与上方已具AI文字/作者声明的百万候选互斥；只列本轮刷新真实观看数据、近24小时发布的短视频。最多前50条；全量见latest.csv。
 
 | 原视频（可点击） | 频道 | 官方发布（北京） | 采样播放量 | 合成媒体声明 | 发现来源 |
 |---|---|---|---:|---|---|
-| [Who measured her? She's taller than her big brother now 📏😳 #bigbrother #heightcheck](https://www.youtube.com/watch?v=5v5ynHvp7YQ) | Tenderwick | 2026-12-31 13:00 | 12,502,490 | API未返回 | broad_no_keyword:KR |
-| [Bro became Captain Clark 🔥 / Song: ZAZU - Slowed / ib @gigasethh #robertbobroczkyi](https://www.youtube.com/watch?v=Od1SkvV116E) | Edits | 2026-12-31 15:41 | 11,361,309 | API未返回 | broad_no_keyword:KR |
-| [प्लॉट के बीच में घर मत बनाना! 😱🏠 L-Shape House Design / घर का नक्शा #shorts](https://www.youtube.com/watch?v=2_EBZv3WTMw) | Ayush | 2026-12-31 14:11 | 11,152,601 | API未返回 | broad_no_keyword:KR |
-| [키가 작아 해돋이를 더 일찍 볼 수 있는 친구에게 공유](https://www.youtube.com/watch?v=3RmT8mW5_tg) | 고동이 | 2026-12-31 17:11 | 8,865,709 | API未返回 | broad_no_keyword:KR |
-| [Raksasa Ini Menghitung Mundur 100 Tahun, Jangan Sampai Ketahuan! 😱](https://www.youtube.com/watch?v=tRW0cMe_KjE) | DiKotaIniOfficial | 2026-12-31 12:00 | 7,787,865 | API未返回 | broad_no_keyword:ID |
-| [7 Platforms. 7 Crore followers. One strong bond of trust.](https://www.youtube.com/watch?v=9fNoTYqsEbY) | State Bank of India | 2026-12-31 17:17 | 7,244,542 | API未返回 | broad_no_keyword:KR |
-| [Từ chối nhận sở hữu](https://www.youtube.com/watch?v=r-y29mLFmp4) | Rô Tới Chơi | 2026-12-31 17:00 | 7,035,658 | API未返回 | broad_no_keyword:KR |
-| [Bantu mama bikin tofu goreng‼️Alexia-t9w](https://www.youtube.com/watch?v=kQSPNY-lN_4) | Wita Marantika | 2026-12-31 14:55 | 6,655,725 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [Who Wins This Fight?](https://www.youtube.com/watch?v=sNLor_iRSRg) | Saruto | 2026-12-31 09:34 | 6,172,584 | API未返回 | broad_no_keyword:KR |
-| [Luckiest Concussion Ever 😭](https://www.youtube.com/watch?v=2TqQJ1lcpnE) | Andy Jiang | 2026-12-31 15:03 | 5,558,159 | API未返回 | broad_no_keyword:KR |
-| [ISHOWSPEED ENTERS BRAWL STARS!](https://www.youtube.com/watch?v=u4e1hzt_Gew) | Brawl Stars | 2027-01-01 00:09 | 5,002,979 | API未返回 | broad_no_keyword:KR |
-| [Duniya ka sabse surakshit kona! Fathers unconditional Love ❤️ #fatherdaughter #trending #familylove](https://www.youtube.com/watch?v=PAsk3Oimv0I) | Manoj Fun Time | 2026-12-31 11:15 | 4,889,567 | API未返回 | broad_no_keyword:KR |
-| [একটা কলাগাছের ভেলা থেকে আস্ত ভাসমান শহর! 🍌🏝️](https://www.youtube.com/watch?v=SU0wWsRlRMc) | Bishalito | 2026-12-31 10:12 | 4,775,884 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [Когда соврал училке, что ты на море](https://www.youtube.com/watch?v=BhFjqVP0Kss) | Heartlessqr | 2026-12-31 14:44 | 4,611,355 | API未返回 | broad_no_keyword:KR |
-| [저 지금 뭐 먹을까요? 이거 맞히면 진짜 신이다 ㅋㅋㅋ 30 #음식맞히기 #한식챌린지 #복불복 #KFood #foodchallenge](https://www.youtube.com/watch?v=qZomDww6_v8) | Gulnaz Roy | 2026-12-31 11:39 | 4,280,153 | API未返回 | broad_no_keyword:KR |
-| [SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu / Prabhas, Triptii / Sandeep R Vanga /Bhushan K/Vishal M](https://www.youtube.com/watch?v=oNDlHQ0JIcQ) | T-Series Telugu | 2027-01-01 02:30 | 4,152,050 | API未返回 | broad_no_keyword:KR |
-| [Ada Telur Merah Muda di Tembok Parit? Jangan Dipencet, Kerok ke Air!! #informatif #faktaunik](https://www.youtube.com/watch?v=xLUOZO_rkwA) | InfoEkspress | 2026-12-31 13:10 | 3,829,952 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [Making a smiling moon craft 🤣⭐](https://www.youtube.com/watch?v=KiRfasQKJNY) | DADU vai | 2026-12-31 12:05 | 3,792,741 | API未返回 | broad_no_keyword:KR |
-| [Shopping challenge subscriber name Dhanashri 🩷 #viralvideo #funny #love](https://www.youtube.com/watch?v=CCpifTvT2sw) | Nazmeen Sulde | 2026-12-31 14:34 | 3,768,193 | API未返回 | broad_no_keyword:KR |
-| [दूल्हे को चाहिए काली थार, पड़ गई दुल्हन से भारी मार Nazarbattu भारत #nazarbattu #dowrydemand  #shaadi](https://www.youtube.com/watch?v=NMUNtK3f-P8) | Nazarbattu भारत | 2026-12-31 11:38 | 3,679,037 | API未返回 | broad_no_keyword:KR |
-| [Hiding & Seeking 🥧](https://www.youtube.com/watch?v=qEzCThAYRSo) | Gneef | 2026-12-31 13:00 | 3,590,806 | API未返回 | broad_no_keyword:KR |
-| [Ketika lupa bawa Handuk](https://www.youtube.com/watch?v=aenveU36u9c) | ZakyPrt | 2026-12-31 13:15 | 3,573,441 | API未返回 | broad_no_keyword:KR |
-| [Who Survives The Call #gilla #gillavr #vr](https://www.youtube.com/watch?v=2m9ULnVO-D0) | GAMBLE | 2026-12-31 09:36 | 3,445,408 | API未返回 | broad_no_keyword:KR |
-| [Bayi semut ini sudah bekerja untuk koloninya!! #informatif #faktaunik](https://www.youtube.com/watch?v=ipdtRbvTRSw) | InfoEkspress | 2026-12-31 09:41 | 3,386,848 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [patrick rabbit 11](https://www.youtube.com/watch?v=jjMBt6J5VfY) | DRЫNDA | 2026-12-31 17:00 | 3,349,680 | API未返回 | broad_no_keyword:ID |
-| [Kevin's Mom 👍](https://www.youtube.com/watch?v=8shTbiX7YHU) | Gneef | 2026-12-31 21:15 | 3,168,020 | API未返回 | broad_no_keyword:KR |
-| [Over The Wall 💣](https://www.youtube.com/watch?v=oF-iydzR9PQ) | GreenBroRants | 2026-12-31 15:00 | 3,163,135 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [SPIRIT Pre-Teaser (Hindi): Dhadkan Teri / Prabhas, Tripti / Sandeep Vanga / Bhushan K/Vishal M,Raj S](https://www.youtube.com/watch?v=gXinW4g-Tt0) | T-Series | 2027-01-01 02:30 | 3,007,637 | API未返回 | broad_no_keyword:KR |
-| [Pes ti pořád utíká. Co POSTAVÍŠ? 🐶🧼](https://www.youtube.com/watch?v=g1mAer_pTS4) | Jenže pak | 2026-12-31 14:00 | 2,896,008 | API未返回 | broad_no_keyword:KR |
-| [Stay Cold 🧊](https://www.youtube.com/watch?v=iiID5dLIN5g) | GreenBroRants | 2026-12-31 11:15 | 2,813,356 | API未返回 | broad_no_keyword:KR |
-| [100 orang ngumpet di dalam boneka, yang terakhir ketangkep dapat rumah emas 🏠✨](https://www.youtube.com/watch?v=8Z-8bO_aYDY) | katapamanku | 2026-12-31 09:26 | 2,766,346 | API未返回 | broad_no_keyword:ID |
-| [पटरी के पास डिब्बे में रो रहा था मोती 🥹 #shorts](https://www.youtube.com/watch?v=V5WYRJInBhg) | Nostalgic Baatli | 2026-12-31 10:15 | 2,756,622 | API未返回 | broad_no_keyword:KR |
-| [Landscape Drawing on Paper with Thread 😱 #shorts](https://www.youtube.com/watch?v=JisKSBXDILg) | Paintellectual PriyA | 2026-12-31 17:37 | 2,755,483 | API未返回 | broad_no_keyword:KR |
-| [The Best Beyblader In The World 🌀](https://www.youtube.com/watch?v=RnrrI3l5r08) | His Story | 2026-12-31 13:14 | 2,665,820 | API未返回 | broad_no_keyword:KR |
-| [Kalau Kamu Ingkar Janji, Kamu Langsung Retak](https://www.youtube.com/watch?v=GL2sZQj2KO8) | BrixyNate Indonesia | 2026-12-31 11:00 | 2,594,011 | API未返回 | broad_no_keyword:KR |
-| [ফেলে দেওয়া মাংস দিয়ে ছোট বউয়ের শাহী কোরমা! বদলে গেল শাশুড়ির মন 😱❤️#shorts #chikenkorma #fyp](https://www.youtube.com/watch?v=QuZ0jd0F31E) | Cooking with Tagari  | 2026-12-31 09:53 | 2,551,817 | API未返回 | broad_no_keyword:KR |
-| [Burnt Toast 🍞](https://www.youtube.com/watch?v=ztUNVmoMIRU) | GreenBroRants | 2027-01-01 00:00 | 2,367,479 | API未返回 | broad_no_keyword:KR |
-| [放課後プールで遊んだ子　【一昔前】教員のリアル](https://www.youtube.com/watch?v=0GVsfuYmK6M) | ささT　元教師 | 2026-12-31 16:59 | 2,307,660 | API未返回 | broad_no_keyword:ID |
-| [Somebody Always Has To Hold The Rope](https://www.youtube.com/watch?v=_lY4SpUfye4) | BrixyNate | 2026-12-31 17:40 | 2,275,338 | API未返回 | broad_no_keyword:KR |
-| [Rumahnya Nggak Kebakaran, Satu Gang Malah Nyiram Rame-Rame](https://www.youtube.com/watch?v=NqcWb9s9i-k) | Cerita Ibu Bertumbuh | 2026-12-31 14:33 | 2,199,067 | API未返回 | broad_no_keyword:KR |
-| [Rebutan mobil‼️ ThePawVex](https://www.youtube.com/watch?v=scPRvmspv58) | Wita Marantika | 2026-12-31 13:41 | 2,158,335 | API未返回 | broad_no_keyword:ID |
-| [Funny Smart Car Prank😂 #bts](https://www.youtube.com/watch?v=iyDT1NyQjjg) | BeingChicken  | 2026-12-31 09:32 | 2,098,906 | API未返回 | broad_no_keyword:KR |
-| [Aku Anak Orang Kaya, Tapi di Sekolah Pura-Pura Miskin 🤫 #shorts #animasi](https://www.youtube.com/watch?v=N07dLSHpkOM) | Refaditziy | 2026-12-31 09:41 | 2,070,486 | API未返回 | broad_no_keyword:ID, broad_no_keyword:KR |
-| [Kasur Bapakku Ditilang Polisi di Malam Tahun Baru](https://www.youtube.com/watch?v=kAwmnYgpncQ) | Kota Kotak | 2026-12-31 12:00 | 1,973,604 | API未返回 | broad_no_keyword:KR |
-| [POV: You Did Pull-Ups on a Japanese Shrine Gate ⛩️](https://www.youtube.com/watch?v=odQRIEOk7zQ) | Saru culture | 2026-12-31 12:42 | 1,941,133 | API未返回 | broad_no_keyword:KR |
-| [The Monster Who Helped! 👹🏠 #RM💙#jimin#V💚#jungkook💜#viralshorts #trendingshorts#shorts 💌](https://www.youtube.com/watch?v=0c0YWkpkaPI) | Rskfactly 1M | 2026-12-31 10:30 | 1,913,665 | API未返回 | broad_no_keyword:KR |
-| [From a Wooden Barrel to a Nuclear Submarine #submarine #engineering #shorts](https://www.youtube.com/watch?v=Zt0XJe0gBow) | Arkavon | 2026-12-31 10:30 | 1,880,103 | API未返回 | broad_no_keyword:KR |
-| [SOY LA ÚLTIMA REBANADA DE PIZZA… Y NADIE SE ANIMA A COMERME!!!](https://www.youtube.com/watch?v=LEpG2hX87iI) | SoyGelo | 2027-01-01 01:30 | 1,864,493 | API未返回 | broad_no_keyword:KR |
-| [Turning The Great Pyramid Into A Ball Drop 🤯](https://www.youtube.com/watch?v=JJKjuGnVC58) | Zack D. Films | 2026-12-31 23:30 | 1,784,327 | API未返回 | broad_no_keyword:KR |
-| [New Years Grilled Cheese GRAND FINALE](https://www.youtube.com/watch?v=BKAfvp3RjeE) | Chef Tyler | 2026-12-31 21:11 | 1,668,446 | API未返回 | broad_no_keyword:KR |
+| [SPIRIT Pre-Teaser (Hindi): Dhadkan Teri / Prabhas, Tripti / Sandeep Vanga / Bhushan K/Vishal M,Raj S](https://www.youtube.com/watch?v=gXinW4g-Tt0) | T-Series | 2027-01-01 02:30 | 15,608,135 | API未返回 | broad_no_keyword:ES, broad_no_keyword:KR |
+| [Fun DIY Confetti Popper 🎉✨](https://www.youtube.com/watch?v=lWaDGtK5sFE) | Milyutka | 2026-12-31 23:17 | 13,760,510 | API未返回 | broad_no_keyword:ES |
+| [SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu / Prabhas, Triptii / Sandeep R Vanga /Bhushan K/Vishal M](https://www.youtube.com/watch?v=oNDlHQ0JIcQ) | T-Series Telugu | 2027-01-01 02:30 | 13,054,860 | API未返回 | broad_no_keyword:KR |
+| [Sadak Pe Koi Pada Hai, Sab Video Bana Rahe Hain: Rukoge? #shorts](https://www.youtube.com/watch?v=QYJLSE31xXY) | Kaagaz Lab | 2027-01-01 12:16 | 11,670,890 | API未返回 | broad_no_keyword:ES |
+| [Pekerja Ini Terlalu Jago Untuk Mengatasi Masalah Ini](https://www.youtube.com/watch?v=ytQk_PWRh78) | Cakaman | 2026-12-31 20:51 | 9,410,846 | API未返回 | broad_no_keyword:ES |
+| [They Missed One Feather. Can He Still Fly? 🪶](https://www.youtube.com/watch?v=ejLynzL5L-U) | Quit or Grit | 2027-01-01 02:00 | 9,145,091 | API未返回 | broad_no_keyword:ES |
+| [Fine Dining Experience… Never Again! 💸😭 #linhchihihi #messyclassroom #schoolcrush #schooldrama](https://www.youtube.com/watch?v=N9wX0cXVma0) | Linh Chi | 2026-12-31 21:08 | 7,457,167 | API未返回 | broad_no_keyword:ES |
+| [Do this to never get your bag stolen 👀](https://www.youtube.com/watch?v=8F6nPDHteLc) | Lockopia | 2026-12-31 23:12 | 7,241,694 | API未返回 | broad_no_keyword:ES |
+| [Turning The Great Pyramid Into A Ball Drop 🤯](https://www.youtube.com/watch?v=JJKjuGnVC58) | Zack D. Films | 2026-12-31 23:30 | 6,669,245 | API未返回 | broad_no_keyword:ES, broad_no_keyword:KR |
+| [ISHOWSPEED ENTERS BRAWL STARS!](https://www.youtube.com/watch?v=u4e1hzt_Gew) | Brawl Stars | 2027-01-01 00:09 | 6,634,690 | API未返回 | broad_no_keyword:KR |
+| [Kevin's Mom 👍](https://www.youtube.com/watch?v=8shTbiX7YHU) | Gneef | 2026-12-31 21:15 | 6,195,287 | API未返回 | broad_no_keyword:KR |
+| [This Extreme 2026 Routine Went Way Too Far 😳](https://www.youtube.com/watch?v=O_sqbBFMCFU) | BATmaaaaan…🇯🇵 | 2026-12-31 21:00 | 5,968,626 | API未返回 | broad_no_keyword:ES |
+| [Happy New Year From Grandma 🎉 #shorts #ghibili #shortvideo](https://www.youtube.com/watch?v=LKgANSbFQdk) | Usama Sisverse | 2026-12-31 21:32 | 5,633,030 | API未返回 | broad_no_keyword:ES |
+| [Burnt Toast 🍞](https://www.youtube.com/watch?v=ztUNVmoMIRU) | GreenBroRants | 2027-01-01 00:00 | 4,872,705 | API未返回 | broad_no_keyword:KR |
+| [Bub to the rescue😭💀](https://www.youtube.com/watch?v=E235crXCxSU) | House of Highlights | 2026-12-31 22:28 | 4,577,182 | API未返回 | broad_no_keyword:ES |
+| [reacting to my 2026 predictions a year later...](https://www.youtube.com/watch?v=RynTAg1rclM) | camman18 | 2027-01-01 00:00 | 4,391,478 | API未返回 | broad_no_keyword:ES |
+| [Bikin Kamar Bentuk Kucing #shorts #3danimation #viral](https://www.youtube.com/watch?v=dtoOnMtCK98) | Misterhill | 2027-01-01 10:52 | 4,241,035 | API未返回 | broad_no_keyword:ES |
+| [IMMEDIATELY 🔥🔥🔥](https://www.youtube.com/watch?v=7w7g384beVc) | Trent Ellis | 2026-12-31 22:00 | 4,121,930 | API未返回 | broad_no_keyword:ES |
+| [兄の無駄遣い…また何か買ったの！？兄が買った物を見たママと弟の反応は…😱](https://www.youtube.com/watch?v=7_bdb2crH_Y) | IORI&SHIONの日常と休日 | 2026-12-31 21:07 | 3,951,836 | API未返回 | broad_no_keyword:ES |
+| [बर्फ में 4x4 कैसे चलाएं? गाड़ी फिसले तो ब्रेक छोड़ें या नहीं? 😱 #Shorts](https://www.youtube.com/watch?v=aHoTk3bCUeI) | The Reason Why | 2026-12-31 21:30 | 3,807,978 | API未返回 | broad_no_keyword:ES |
+| [Rompí la TV😱 *broma a mi novia*](https://www.youtube.com/watch?v=tZEnTrWQpTQ) | Mariano Razo | 2027-01-01 03:24 | 3,638,670 | API未返回 | broad_no_keyword:ES |
+| [CUANDO AGUANTAS LA PUERTA A ALGUIEN QUE VIENE LEJOS 🚪💀](https://www.youtube.com/watch?v=RpKXThlod3Q) | Topobrecito | 2026-12-31 22:00 | 3,610,128 | API未返回 | broad_no_keyword:ES |
+| [Satu Kampung Rebutan Cara Nolongin Orang Digigit Ular](https://www.youtube.com/watch?v=Y72B70pEWEI) | Pantesan | 2027-01-01 08:00 | 3,594,091 | API未返回 | broad_no_keyword:ES |
+| [Optimus Gen 3 / Tesla](https://www.youtube.com/watch?v=QdqXwaX1sqg) | Tesla | 2027-01-01 02:16 | 3,441,802 | API未返回 | broad_no_keyword:ES, broad_no_keyword:KR |
+| [España secuestra a 2026 para que no llegue 2027 ⏳](https://www.youtube.com/watch?v=KIQiQtzZo-k) | La X del mapa | 2026-12-31 21:00 | 3,163,870 | API未返回 | broad_no_keyword:ES |
+| [وش تسوي لو ربحت سيارة وإنت ما تعرف تسوق؟](https://www.youtube.com/watch?v=OGEzDxrLTYY) | Ajayeb | 2026-12-31 22:00 | 2,937,448 | API未返回 | broad_no_keyword:ES |
+| [SOY LA ÚLTIMA REBANADA DE PIZZA… Y NADIE SE ANIMA A COMERME!!!](https://www.youtube.com/watch?v=LEpG2hX87iI) | SoyGelo | 2027-01-01 01:30 | 2,815,678 | API未返回 | broad_no_keyword:ES, broad_no_keyword:KR |
+| [شو رايكم بفستان السنة الجديدة؟🥹✨#arabrapunzel #اكسبلور #foryou](https://www.youtube.com/watch?v=l0DVMxfE0Cg) | Sara Ashkar | 2026-12-31 23:13 | 2,735,345 | API未返回 | broad_no_keyword:ES |
+| [Galleta para el abuelo Old GuyEnergy](https://www.youtube.com/watch?v=cUGH9-sVTIA) | Freduart | 2026-12-31 22:00 | 2,726,092 | API未返回 | broad_no_keyword:ES |
+| [Así inventaste el lápiz de once puntas ✏️](https://www.youtube.com/watch?v=0S3tCl6_lMA) | Tripas Mecánicas | 2027-01-01 02:15 | 2,714,838 | API未返回 | broad_no_keyword:ES |
+| [Sprinting with bigger and bigger LEGO sets. #LEGOpartner @LEGO](https://www.youtube.com/watch?v=3HyKJS0LwGI) | Daniel LaBelle | 2027-01-01 01:16 | 2,682,853 | API未返回 | broad_no_keyword:ES |
+| [Bu Solucanlar Hâlâ Canlı Ama Kaçamıyor! 🪱](https://www.youtube.com/watch?v=QqMNH3DpGac) | kavro | 2026-12-31 21:08 | 2,630,191 | API未返回 | broad_no_keyword:ES |
+| [Así un clavo termina dándole de comer a tu gato](https://www.youtube.com/watch?v=hyPb4G6xRqs) | Stupy Doo | 2027-01-01 00:00 | 2,438,891 | API未返回 | AI cat video |
+| [This 100 Story Excavator Tips Over on Its First Bite 🚜](https://www.youtube.com/watch?v=dp6Yz6tgqYI) | Readback Files | 2026-12-31 21:00 | 2,435,514 | API未返回 | broad_no_keyword:ES |
+| [🥲6 meses sin comer para salvar a 50.000 hijos](https://www.youtube.com/watch?v=9moYVISFbxQ) | Yuma Toons | 2026-12-31 21:00 | 2,430,694 | API未返回 | broad_no_keyword:ES |
+| [My Crush Was At The Cinema!](https://www.youtube.com/watch?v=9mlSX-QzYt0) | Jake’s World | 2027-01-01 08:03 | 2,398,429 | API未返回 | broad_no_keyword:ES |
+| [New Years Grilled Cheese GRAND FINALE](https://www.youtube.com/watch?v=BKAfvp3RjeE) | Chef Tyler | 2026-12-31 21:11 | 2,374,326 | API未返回 | broad_no_keyword:ES, broad_no_keyword:KR |
+| [Trucos Que Nunca Debes Olvidar 😧](https://www.youtube.com/watch?v=FmgHk3FWOWM) | Dan | 2026-12-31 22:15 | 2,309,460 | API未返回 | broad_no_keyword:ES |
+| [HOW Did TAILS Become SONIC?! 😳](https://www.youtube.com/watch?v=CvooBUX4-hc) | Dashy | 2026-12-31 23:57 | 2,221,851 | API未返回 | broad_no_keyword:ES |
+| [Tanah 10 × 25 Meter, Muat Apa Aja Kalau Rumah Nggak Boleh Bertingkat?](https://www.youtube.com/watch?v=NUjU4iikyCk) | Kalau Boleh Tau | 2026-12-31 23:07 | 2,198,553 | API未返回 | broad_no_keyword:ES |
+| [The Spectator Eye](https://www.youtube.com/watch?v=3Q-JmoFD9Fk) | Fortimated | 2026-12-31 21:48 | 2,184,768 | API未返回 | broad_no_keyword:ES |
+| [Constable Abhishek Patel bomb kandhe pe utha ke kyun bhaage? 🇮🇳😢🫡](https://www.youtube.com/watch?v=9IyF5SjISPQ) | Ghadi Baba Studios | 2026-12-31 21:03 | 2,121,852 | API未返回 | broad_no_keyword:ES |
+| [2026 yılının son yoklaması 🎇](https://www.youtube.com/watch?v=DpImLRUs2aw) | uberkuloz | 2027-01-01 00:49 | 2,061,169 | API未返回 | broad_no_keyword:ES |
+| [연말모임에서 동창 만나면 생기는 일 #snl코리아](https://www.youtube.com/watch?v=O3HRuqCRmME) | 야그쟁이 | 2026-12-31 20:55 | 2,041,418 | API未返回 | broad_no_keyword:ES |
+| [Cuando te Gusta la CocaCola 😱🤣](https://www.youtube.com/watch?v=zYH91Vt4j_Q) | Alex Crashers | 2027-01-01 07:50 | 2,039,649 | API未返回 | broad_no_keyword:ES |
+| [طرقاعة ما طگّت قرّب عليها… وانفجرت بوجهه! ⚠️🎆](https://www.youtube.com/watch?v=VZE6Ew5rJik) | بعين طبيب | 2027-01-01 04:21 | 2,005,450 | API未返回 | broad_no_keyword:ES |
+| [De una rueda de bici a una noria gigante en tu jardín 🎡](https://www.youtube.com/watch?v=f_cz1HPpMxY) | Cabeza Azul | 2027-01-01 01:00 | 1,975,311 | API未返回 | broad_no_keyword:ES |
+| [Ep. 37 - Every PC in Linus' House!](https://www.youtube.com/watch?v=QJvPhMG81dA) | Linus Tech Tips | 2027-01-01 02:43 | 1,713,813 | API未返回 | broad_no_keyword:ES |
+| [GELAS PLASTIK INI BISA JADI DUIT LOH QUIN / NURRAYNI25](https://www.youtube.com/watch?v=5R4PO-HDcUs) | nurrayni25 | 2027-01-01 16:00 | 1,672,244 | API未返回 | broad_no_keyword:ES |
+| [Convincing Balloons in #minecraft](https://www.youtube.com/watch?v=V7ZCNV92PP8) | Ash's Den | 2026-12-31 21:00 | 1,598,891 | API未返回 | broad_no_keyword:ES |
 
 ## 早期潜力观察（10万–99.9万；明确不是爆款，最多5条）
 
 | 原视频链接 | 官方发布时间（北京） | 累计播放量 | 真实观测增速/小时 |
 |---|---|---:|---:|
-| [#DreamBuilds #Construction #Transformation #BeforeAndAfter #AIgenerated](https://www.youtube.com/watch?v=FOkSGX5xYcA) | 2027-01-01 03:14 | 375,276 | 待第二次采样 |
+| [거절할 줄 모르는 그를 모두가 좋아했다](https://www.youtube.com/watch?v=wS_skcNw_Ag) | 2027-01-01 10:35 | 580,153 | 待第二次采样 |
+| [A Perfect Sunday in 1990s Mumbai Chawl ❤️ / Barber Shop, Grocery Shopping & Homemade Pav Bhaji #ai](https://www.youtube.com/watch?v=AXkAA3QiTQg) | 2026-12-31 21:45 | 363,089 | 待第二次采样 |
+| [ஒரு வாள்... ஒரு வீரன்... ஒரு மறக்க முடியாத சாகசம்! ⚔️🔥#Roblox #AIAnimation #TamilReels #ViralReel](https://www.youtube.com/watch?v=LaEeJLSPHMs) | 2026-12-31 20:51 | 158,067 | 待第二次采样 |
+| [🥴कीचड़ में फँसा ट्रक, फिर पूरा गाँव आ गया! 🚛🌧️#shorts#ghibli#viral#trending](https://www.youtube.com/watch?v=pn6Y-1HqjoI) | 2026-12-31 21:34 | 137,822 | 待第二次采样 |
+| [The man on the ladder isn't real either: Blender to AI video](https://www.youtube.com/watch?v=2coD2YPyKW4) | 2026-12-31 21:32 | 127,081 | 待第二次采样 |
 
 ## 搜索覆盖和失败项
 
 | 本轮查询 | 排序 | 状态 | 返回视频条数 |
 |---|---|---|---:|
-| AI meme | viewCount | success | 50 |
-| AI transformation | viewCount | success | 50 |
-| broad_no_keyword:KR | viewCount | success | 50 |
+| AI cat video | viewCount | success | 50 |
+| AI animation | viewCount | success | 50 |
+| broad_no_keyword:ES | viewCount | success | 50 |
 
 ## 进一步SEO判断
 
