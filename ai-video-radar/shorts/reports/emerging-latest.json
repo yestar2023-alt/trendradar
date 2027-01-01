@@ -1,17 +1,211 @@
 {
-  "generated_at": "2026-12-31T16:24:13.370176+00:00",
-  "source_snapshot_at": "2026-12-31T16:24:10Z",
-  "source_video_count": 2582,
-  "published_last_24h_with_channel": 174,
-  "shared_name_groups": 1,
+  "generated_at": "2027-01-01T01:23:42.676831+00:00",
+  "source_snapshot_at": "2027-01-01T01:23:38Z",
+  "source_video_count": 2631,
+  "published_last_24h_with_channel": 187,
+  "shared_name_groups": 5,
   "independent_claimed_and_same_action_candidates": 0,
   "confirmed_new_seo_keywords": 0,
   "cross_creator_groups": [
     {
-      "anchor": "#islamic",
-      "anchor_type": "tag",
+      "anchor": "all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 10,
+      "ai_claimed_channels": 6,
+      "video_count": 10,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.3,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Look | Part 2 ",
+          "channel": "Chotu FF 93",
+          "channel_id": "UCSig90YKbDN08t6zNZAw87g",
+          "url": "https://www.youtube.com/watch?v=6noEm32sShw",
+          "published_at": "2026-12-31T03:24:05Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 74120,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 || part 3 ||transformation Ai  generated🔥",
+          "channel": "TMKOC_GUESS ",
+          "channel_id": "UCp5BpPJ5W5quXrq0tzIIXGg",
+          "url": "https://www.youtube.com/watch?v=PJ1Ye6y4A2I",
+          "published_at": "2026-12-31T06:00:31Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 12062,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "🔥Motu Patlu All Cartoon Characters in Bhikhari Version | Dr. Jhatkha, Ghasitaram ka Bhikhari Life",
+          "channel": "Amrit Ruhidas Official",
+          "channel_id": "UC_zo173E-wwTzejucjDWv1w",
+          "url": "https://www.youtube.com/watch?v=qrPk25G0P-s",
+          "published_at": "2026-12-31T06:09:07Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3893,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "🔥 Shiva Cartoon All Characters Meet Sheru Bhai 🦁🔥 | Amazing AI Cartoon Transformation",
+          "channel": "Toon Reality",
+          "channel_id": "UCaIlGrXRzhOTh6e1qv8rxDA",
+          "url": "https://www.youtube.com/watch?v=g2RVrsr1R5k",
+          "published_at": "2026-12-31T12:12:04Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3615,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "masha bear all",
+      "anchor_type": "phrase",
+      "unique_channels": 5,
+      "ai_claimed_channels": 4,
+      "video_count": 5,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.6,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Look | Part 2 ",
+          "channel": "Chotu FF 93",
+          "channel_id": "UCSig90YKbDN08t6zNZAw87g",
+          "url": "https://www.youtube.com/watch?v=6noEm32sShw",
+          "published_at": "2026-12-31T03:24:05Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 74120,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 || part 3 ||transformation Ai  generated🔥",
+          "channel": "TMKOC_GUESS ",
+          "channel_id": "UCp5BpPJ5W5quXrq0tzIIXGg",
+          "url": "https://www.youtube.com/watch?v=PJ1Ye6y4A2I",
+          "published_at": "2026-12-31T06:00:31Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 12062,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Masha and the Bear All Character in Pari look || Ai Generated Transformation fairy look",
+          "channel": "Happy Toons Studio",
+          "channel_id": "UCWf87Gfv3gBiDCman9cqDkg",
+          "url": "https://www.youtube.com/watch?v=DlpJD7t8XFs",
+          "published_at": "2026-12-31T01:30:27Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 4402,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Animation  Look |",
+          "channel": "Chotu Toon ",
+          "channel_id": "UC7iK9lURQM54vWjhkTJEMyw",
+          "url": "https://www.youtube.com/watch?v=ncmzgzBPrlo",
+          "published_at": "2026-12-31T04:26:05Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3219,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "masha bear all characters",
+      "anchor_type": "phrase",
       "unique_channels": 4,
       "ai_claimed_channels": 3,
+      "video_count": 4,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.75,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Look | Part 2 ",
+          "channel": "Chotu FF 93",
+          "channel_id": "UCSig90YKbDN08t6zNZAw87g",
+          "url": "https://www.youtube.com/watch?v=6noEm32sShw",
+          "published_at": "2026-12-31T03:24:05Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 74120,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": []
+        },
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 || part 3 ||transformation Ai  generated🔥",
+          "channel": "TMKOC_GUESS ",
+          "channel_id": "UCp5BpPJ5W5quXrq0tzIIXGg",
+          "url": "https://www.youtube.com/watch?v=PJ1Ye6y4A2I",
+          "published_at": "2026-12-31T06:00:31Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 12062,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": [
+            "transform"
+          ]
+        },
+        {
+          "title": "Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Animation  Look |",
+          "channel": "Chotu Toon ",
+          "channel_id": "UC7iK9lURQM54vWjhkTJEMyw",
+          "url": "https://www.youtube.com/watch?v=ncmzgzBPrlo",
+          "published_at": "2026-12-31T04:26:05Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3219,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "😱 Masha and the Bear All Characters Cute Baby Look 👶🍼 | AI Transformation ❤️",
+          "channel": "HEMANT TOONS",
+          "channel_id": "UCnmHYkAx2_IFIe_6BDpfeqg",
+          "url": "https://www.youtube.com/watch?v=PuNCqE-Dk1M",
+          "published_at": "2026-12-31T03:30:27Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 2305,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        }
+      ]
+    },
+    {
+      "anchor": "shiva all characters",
+      "anchor_type": "phrase",
+      "unique_channels": 4,
+      "ai_claimed_channels": 2,
       "video_count": 4,
       "title_actions_shared": [],
       "classification": "shared_phrase_only",
@@ -20,49 +214,89 @@
       "priority_points_not_seo_score": 35,
       "examples": [
         {
-          "title": "A Peaceful Islamic Story Scene7 | AI-Inspired Reflection✨ #islamic #shorts #viral#islamicvideo",
-          "channel": "Saba Aafreen",
-          "channel_id": "UChjtRQD0E-TcSIX4i7mtmWw",
-          "url": "https://www.youtube.com/watch?v=nlgO2aZFZg0",
-          "published_at": "2026-12-30T17:22:29Z",
-          "first_seen_at": "2026-12-31T16:24:10Z",
-          "views": 179776,
+          "title": "🔥 Shiva Cartoon All Characters Meet Sheru Bhai 🦁🔥 | Amazing AI Cartoon Transformation",
+          "channel": "Toon Reality",
+          "channel_id": "UCaIlGrXRzhOTh6e1qv8rxDA",
+          "url": "https://www.youtube.com/watch?v=g2RVrsr1R5k",
+          "published_at": "2026-12-31T12:12:04Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3615,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "作者文字自述AI",
+          "actions": []
+        },
+        {
+          "title": "Shiva & All Cartoon Characters Become MAGICAL MERMAIDS 🧜‍♀️✨ | AI Cartoon Transformation 🔥",
+          "channel": "UP TOONS HINDI ",
+          "channel_id": "UC-lGLNF9KTce_nXYIOFbLEA",
+          "url": "https://www.youtube.com/watch?v=n2XcrLOim_Q",
+          "published_at": "2026-12-31T07:00:06Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 2667,
           "observed_growth_per_hour": null,
           "ai_evidence": "AI制作未验证",
           "actions": []
         },
         {
-          "title": "Allah kee madad I AI generated videos #shorts #islamic #emotional #trending #yt #islam #viral #ai",
-          "channel": "Viral islam0569",
-          "channel_id": "UCQYFD-rjhS1hU5Bl1wIUGoQ",
-          "url": "https://www.youtube.com/watch?v=wnMPyrKbq1A",
-          "published_at": "2026-12-31T01:00:15Z",
-          "first_seen_at": "2026-12-31T16:24:10Z",
-          "views": 32274,
+          "title": "😱 Shiva All Characters in Real Life | 4K AI Transformation | Shiva vs Reva",
+          "channel": "Aesthetic Krova",
+          "channel_id": "UCGCTVCp-R4PSSBxv2EHJ1sw",
+          "url": "https://www.youtube.com/watch?v=1iFPPmmcL6A",
+          "published_at": "2026-12-31T04:56:16Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 1110,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Namaz ka kamal I AI generated videos #shorts #islamic #emotional #prayer #ai #islam #dua #viral",
-          "channel": "islamicShorts",
-          "channel_id": "UC6XMJT6kst2f0VHBcB1gtHA",
-          "url": "https://www.youtube.com/watch?v=GRWkP7zl5DQ",
-          "published_at": "2026-12-31T01:00:28Z",
-          "first_seen_at": "2026-12-31T16:24:10Z",
-          "views": 26985,
+          "title": "Shiva Cartoon Characters Baby Transformation 😍👶 || Shiva All Characters Cute Baby Version",
+          "channel": "CRTOONENJOY ",
+          "channel_id": "UC0nrcLOaIX8eTPmHGkZyU3A",
+          "url": "https://www.youtube.com/watch?v=3npNidiyLLg",
+          "published_at": "2026-12-31T06:21:38Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 758,
+          "observed_growth_per_hour": null,
+          "ai_evidence": "AI制作未验证",
+          "actions": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "sheru bhai",
+      "anchor_type": "phrase",
+      "unique_channels": 2,
+      "ai_claimed_channels": 2,
+      "video_count": 2,
+      "title_actions_shared": [],
+      "classification": "shared_phrase_only",
+      "near_duplicate_caption_fraction": 0.5,
+      "previously_observed_older_video": true,
+      "priority_points_not_seo_score": 35,
+      "examples": [
+        {
+          "title": "🔥 Shiva Cartoon All Characters Meet Sheru Bhai 🦁🔥 | Amazing AI Cartoon Transformation",
+          "channel": "Toon Reality",
+          "channel_id": "UCaIlGrXRzhOTh6e1qv8rxDA",
+          "url": "https://www.youtube.com/watch?v=g2RVrsr1R5k",
+          "published_at": "2026-12-31T12:12:04Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 3615,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
         },
         {
-          "title": "Namaz kee taqat l AI generated videos #shorts #islam #trending #prayer #yt #ai #prayer #islamic",
-          "channel": "viralislam0570",
-          "channel_id": "UC8zTuc9_k8lrUNwY9aKR5Hg",
-          "url": "https://www.youtube.com/watch?v=5Sv0h05zy4Y",
-          "published_at": "2026-12-30T19:00:10Z",
-          "first_seen_at": "2026-12-31T16:24:10Z",
-          "views": 11419,
+          "title": "🦁 Mowgli With Sheru Bhai | AI Transformation | Sheru Bhai | Mowgli",
+          "channel": "Toons Duniya",
+          "channel_id": "UCAWRpOAz-Xt7gewa5C45jjg",
+          "url": "https://www.youtube.com/watch?v=qu6MH76GVlk",
+          "published_at": "2026-12-31T06:11:22Z",
+          "first_seen_at": "2027-01-01T01:23:38Z",
+          "views": 2549,
           "observed_growth_per_hour": null,
           "ai_evidence": "作者文字自述AI",
           "actions": []
@@ -70,38 +304,5 @@
       ]
     }
   ],
-  "high_velocity_single_creator_watchlist": [
-    {
-      "title": "When Roles Get Reversed 💀 | Ai animation |",
-      "channel": "SavageZilla",
-      "channel_id": "UCNrI7tWDwFrgHDFS4_A-pDQ",
-      "url": "https://www.youtube.com/watch?v=vLNnoN9keT4",
-      "published_at": "2026-12-30T17:00:06Z",
-      "first_seen_at": "2026-12-31T06:19:13Z",
-      "views": 131997,
-      "observed_growth_per_hour": 10820.5,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "roles get reversed",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    },
-    {
-      "title": "Building Miniature Masjid al-Haram & Kaaba | 30-Scene AI Shorts",
-      "channel": "Growth Creater",
-      "channel_id": "UClmy5C424zveSBBWi8z5dOA",
-      "url": "https://www.youtube.com/watch?v=kN49ig3yi5s",
-      "published_at": "2026-12-30T23:30:09Z",
-      "first_seen_at": "2026-12-31T16:24:10Z",
-      "views": 445824,
-      "observed_growth_per_hour": null,
-      "ai_evidence": "作者文字自述AI",
-      "actions": [],
-      "suggested_search_phrase_unverified": "building miniature masjid al",
-      "confidence": "单作者、作者自述AI；需核验画面和模仿",
-      "historically_known_named_format": false,
-      "view_tier": "10万级早期观察，不是爆款"
-    }
-  ]
+  "high_velocity_single_creator_watchlist": []
 }
