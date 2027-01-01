@@ -1,10 +1,10 @@
 {
-  "checked_date": "2026-12-31",
-  "input_url_rows": 49,
-  "unique_urls_in_batch": 49,
-  "audited_url_rows": 49,
-  "unique_keywords_in_ledger": 5124,
-  "pending_trends": 5124,
+  "checked_date": "2027-01-01",
+  "input_url_rows": 71,
+  "unique_urls_in_batch": 71,
+  "audited_url_rows": 71,
+  "unique_keywords_in_ledger": 5177,
+  "pending_trends": 5177,
   "keywords": {
     "new year same me ai trend": {
       "keyword": "new year same me ai trend",
@@ -1223,6 +1223,110 @@
           "url": "https://dreamina.capcut.com/ai-video/2027-fire-ai-trend",
           "source": "Dreamina",
           "first_observed_date": "2026-12-10",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pet happy new year pyro ai": {
+      "keyword": "pet happy new year pyro ai",
+      "first_observed_date": "2026-12-30",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/pet-happy-new-year-pyro-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-30",
+          "channel": "listing"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/pet-happy-new-year-pyro-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "charva essentials ai trend": {
+      "keyword": "charva essentials ai trend",
+      "first_observed_date": "2026-12-20",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/charva-essentials-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2026-12-20",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/charva-essentials-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "listing"
+        }
+      ]
+    },
+    "big keiona thumpin ai rap trend": {
+      "keyword": "big keiona thumpin ai rap trend",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/big-keiona-thumpin-ai-rap-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/big-keiona-thumpin-ai-rap-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "listing"
+        }
+      ]
+    },
+    "2027 is coming buddy trend": {
+      "keyword": "2027 is coming buddy trend",
+      "first_observed_date": "2026-12-25",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/2027-is-coming-buddy-trend",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-25",
+          "channel": "sitemap"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/2027-is-coming-buddy-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
           "channel": "sitemap"
         }
       ]
@@ -6141,6 +6245,1279 @@
         }
       ]
     },
+    "zedking ai": {
+      "keyword": "zedking ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/zedking-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "listing"
+        }
+      ]
+    },
+    "walking on air ai trend": {
+      "keyword": "walking on air ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/walking-on-air-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "vertical video from text": {
+      "keyword": "vertical video from text",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/vertical-video-from-text",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "two photo video transition": {
+      "keyword": "two photo video transition",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/two-photo-video-transition",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "travel map animation": {
+      "keyword": "travel map animation",
+      "first_observed_date": "2026-11-13",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/travel-map-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2026-11-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "teleportation videos": {
+      "keyword": "teleportation videos",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/teleportation-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "strobe effect": {
+      "keyword": "strobe effect",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/strobe-effect",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "street light couple transition ai trend": {
+      "keyword": "street light couple transition ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/street-light-couple-transition-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "start and end frame ai video free": {
+      "keyword": "start and end frame ai video free",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/start-and-end-frame-ai-video-free",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "sketch to short video": {
+      "keyword": "sketch to short video",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/sketch-to-short-video",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "sand animation": {
+      "keyword": "sand animation",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/sand-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "puppet animation": {
+      "keyword": "puppet animation",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/puppet-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pimp dance ai trend": {
+      "keyword": "pimp dance ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/pimp-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ninja themed animation tools online": {
+      "keyword": "ninja themed animation tools online",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ninja-themed-animation-tools-online",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "new year refresh": {
+      "keyword": "new year refresh",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/new-year-refresh",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "new year new me ai trend": {
+      "keyword": "new year new me ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/new-year-new-me-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "morphing video": {
+      "keyword": "morphing video",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/morphing-video",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "make gorilla video with ai": {
+      "keyword": "make gorilla video with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/make-gorilla-video-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "make brainrot video with ai": {
+      "keyword": "make brainrot video with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/make-brainrot-video-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "make animated cartoon video with ai": {
+      "keyword": "make animated cartoon video with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/make-animated-cartoon-video-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "loop video generator ai": {
+      "keyword": "loop video generator ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/loop-video-generator-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "liquid transition": {
+      "keyword": "liquid transition",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/liquid-transition",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "kitten photocopier ai trend": {
+      "keyword": "kitten photocopier ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/kitten-photocopier-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "kitten new year bag ai trend": {
+      "keyword": "kitten new year bag ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/kitten-new-year-bag-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "i want to thank me ai trend": {
+      "keyword": "i want to thank me ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/i-want-to-thank-me-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "human christmas tree": {
+      "keyword": "human christmas tree",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/human-christmas-tree",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make trippy ai videos": {
+      "keyword": "how to make trippy ai videos",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-trippy-ai-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make travel videos with ai": {
+      "keyword": "how to make travel videos with ai",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-travel-videos-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "how to make liminal space videos with ai": {
+      "keyword": "how to make liminal space videos with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-liminal-space-videos-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make football videos with ai": {
+      "keyword": "how to make football videos with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-football-videos-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make dark fantasy ai videos": {
+      "keyword": "how to make dark fantasy ai videos",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-dark-fantasy-ai-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make behind the scenes video with ai": {
+      "keyword": "how to make behind the scenes video with ai",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-behind-the-scenes-video-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "how to make an ai video with my face": {
+      "keyword": "how to make an ai video with my face",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-an-ai-video-with-my-face",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make ai steak food video": {
+      "keyword": "how to make ai steak food video",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-ai-steak-food-video",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make a storm video with ai": {
+      "keyword": "how to make a storm video with ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-make-a-storm-video-with-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to generate video from multiple images ai": {
+      "keyword": "how to generate video from multiple images ai",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-to-generate-video-from-multiple-images-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how ai creates realistic animal videos and images": {
+      "keyword": "how ai creates realistic animal videos and images",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/how-ai-creates-realistic-animal-videos-and-images",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "hand portal ai trend": {
+      "keyword": "hand portal ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/hand-portal-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "halloween dance video generator": {
+      "keyword": "halloween dance video generator",
+      "first_observed_date": "2026-11-13",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/halloween-dance-video-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-11-13",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "geeked cartoon ai trend": {
+      "keyword": "geeked cartoon ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/geeked-cartoon-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "free ai video tools motion control compared": {
+      "keyword": "free ai video tools motion control compared",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-tools-motion-control-compared",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "flipbook animation": {
+      "keyword": "flipbook animation",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/flipbook-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "dog dancing video ai tools": {
+      "keyword": "dog dancing video ai tools",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/dog-dancing-video-ai-tools",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "dancing groom ai trend": {
+      "keyword": "dancing groom ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/dancing-groom-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "create romantic animation free tools": {
+      "keyword": "create romantic animation free tools",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/create-romantic-animation-free-tools",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "create magic videos using ai tools": {
+      "keyword": "create magic videos using ai tools",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/create-magic-videos-using-ai-tools",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "create free ai youtube shorts": {
+      "keyword": "create free ai youtube shorts",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/create-free-ai-youtube-shorts",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "create ai avatar videos employee onboarding": {
+      "keyword": "create ai avatar videos employee onboarding",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/create-ai-avatar-videos-employee-onboarding",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "convert runway photos into videos": {
+      "keyword": "convert runway photos into videos",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/convert-runway-photos-into-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "clone effect": {
+      "keyword": "clone effect",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/clone-effect",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "cheapest image to video ai generator": {
+      "keyword": "cheapest image to video ai generator",
+      "first_observed_date": "2026-12-31",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/cheapest-image-to-video-ai-generator",
+          "source": "Dreamina",
+          "first_observed_date": "2026-12-31",
+          "channel": "listing"
+        }
+      ]
+    },
+    "chalk animation": {
+      "keyword": "chalk animation",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/chalk-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "cartoon animation doing homework": {
+      "keyword": "cartoon animation doing homework",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/cartoon-animation-doing-homework",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "bunny haircut ai trend": {
+      "keyword": "bunny haircut ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/bunny-haircut-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "big keiona thumpin ai rap": {
+      "keyword": "big keiona thumpin ai rap",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/big-keiona-thumpin-ai-rap",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "best ai video generator for 2d animation": {
+      "keyword": "best ai video generator for 2d animation",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/best-ai-video-generator-for-2d-animation",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "anime street race ai trend": {
+      "keyword": "anime street race ai trend",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/anime-street-race-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animate product photo ad": {
+      "keyword": "animate product photo ad",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animate-product-photo-ad",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "animate a poster": {
+      "keyword": "animate a poster",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/animate-a-poster",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video transition generators": {
+      "keyword": "ai video transition generators",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-transition-generators",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video outro makers": {
+      "keyword": "ai video outro makers",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-outro-makers",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai video generators 3d animation character motion": {
+      "keyword": "ai video generators 3d animation character motion",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-video-generators-3d-animation-character-motion",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai tools for analog horror videos": {
+      "keyword": "ai tools for analog horror videos",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-tools-for-analog-horror-videos",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai stock video generators b roll scripted edits": {
+      "keyword": "ai stock video generators b roll scripted edits",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-stock-video-generators-b-roll-scripted-edits",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai kung fu fight video generators": {
+      "keyword": "ai kung fu fight video generators",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-kung-fu-fight-video-generators",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai dancing video apps from photo": {
+      "keyword": "ai dancing video apps from photo",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-dancing-video-apps-from-photo",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai comedy skit video tools": {
+      "keyword": "ai comedy skit video tools",
+      "first_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/ai-comedy-skit-video-tools",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "wizard school dance ai trend": {
       "keyword": "wizard school dance ai trend",
       "first_observed_date": "2026-12-31",
@@ -6176,44 +7553,6 @@
           "source": "Dreamina",
           "first_observed_date": "2026-11-13",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "teleportation videos": {
-      "keyword": "teleportation videos",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/teleportation-videos",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
-    "strobe effect": {
-      "keyword": "strobe effect",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/strobe-effect",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
         }
       ]
     },
@@ -6274,25 +7613,6 @@
         }
       ]
     },
-    "sand animation": {
-      "keyword": "sand animation",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/sand-animation",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
     "robot to bike transformation": {
       "keyword": "robot to bike transformation",
       "first_observed_date": "2026-12-31",
@@ -6331,25 +7651,6 @@
         }
       ]
     },
-    "morphing video": {
-      "keyword": "morphing video",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/morphing-video",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
     "money flex ai trend": {
       "keyword": "money flex ai trend",
       "first_observed_date": "2026-11-13",
@@ -6385,25 +7686,6 @@
           "source": "Viggle Meme",
           "first_observed_date": "2026-12-31",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "liquid transition": {
-      "keyword": "liquid transition",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/liquid-transition",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
         }
       ]
     },
@@ -6502,25 +7784,6 @@
         }
       ]
     },
-    "how to make travel videos with ai": {
-      "keyword": "how to make travel videos with ai",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/how-to-make-travel-videos-with-ai",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
     "how to make dancing groom ai video": {
       "keyword": "how to make dancing groom ai video",
       "first_observed_date": "2026-12-31",
@@ -6540,25 +7803,6 @@
         }
       ]
     },
-    "how to make behind the scenes video with ai": {
-      "keyword": "how to make behind the scenes video with ai",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/how-to-make-behind-the-scenes-video-with-ai",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
     "hit the quan ai dance": {
       "keyword": "hit the quan ai dance",
       "first_observed_date": "2026-12-31",
@@ -6575,25 +7819,6 @@
           "source": "MakeViral",
           "first_observed_date": "2026-12-31",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "free ai video tools motion control compared": {
-      "keyword": "free ai video tools motion control compared",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-tools-motion-control-compared",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
         }
       ]
     },
@@ -6730,63 +7955,6 @@
         }
       ]
     },
-    "create romantic animation free tools": {
-      "keyword": "create romantic animation free tools",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/create-romantic-animation-free-tools",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
-    "create free ai youtube shorts": {
-      "keyword": "create free ai youtube shorts",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/create-free-ai-youtube-shorts",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
-    "clone effect": {
-      "keyword": "clone effect",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/clone-effect",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
-        }
-      ]
-    },
     "christmas dance video generator": {
       "keyword": "christmas dance video generator",
       "first_observed_date": "2026-11-13",
@@ -6803,25 +7971,6 @@
           "source": "Dreamina",
           "first_observed_date": "2026-11-13",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "cheapest image to video ai generator": {
-      "keyword": "cheapest image to video ai generator",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/cheapest-image-to-video-ai-generator",
-          "source": "Dreamina",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
         }
       ]
     },
@@ -6879,25 +8028,6 @@
           "source": "Dreamina",
           "first_observed_date": "2026-12-31",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "big keiona thumpin ai rap trend": {
-      "keyword": "big keiona thumpin ai rap trend",
-      "first_observed_date": "2026-12-31",
-      "last_observed_date": "2026-12-31",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/big-keiona-thumpin-ai-rap-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-31",
-          "channel": "listing"
         }
       ]
     },
@@ -7050,25 +8180,6 @@
           "source": "MakeViral",
           "first_observed_date": "2026-12-30",
           "channel": "sitemap"
-        }
-      ]
-    },
-    "pet happy new year pyro ai": {
-      "keyword": "pet happy new year pyro ai",
-      "first_observed_date": "2026-12-30",
-      "last_observed_date": "2026-12-30",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/pet-happy-new-year-pyro-ai",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-30",
-          "channel": "listing"
         }
       ]
     },
@@ -11914,25 +13025,6 @@
           "source": "Media.io",
           "first_observed_date": "2026-12-24",
           "channel": "listing"
-        }
-      ]
-    },
-    "2027 is coming buddy trend": {
-      "keyword": "2027 is coming buddy trend",
-      "first_observed_date": "2026-12-25",
-      "last_observed_date": "2026-12-25",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/2027-is-coming-buddy-trend",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-25",
-          "channel": "sitemap"
         }
       ]
     },
@@ -22285,25 +23377,6 @@
       "evidence": [
         {
           "url": "https://dreamina.capcut.com/ai-video/travel-template",
-          "source": "Dreamina",
-          "first_observed_date": "2026-11-13",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "travel map animation": {
-      "keyword": "travel map animation",
-      "first_observed_date": "2026-11-13",
-      "last_observed_date": "2026-12-21",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/travel-map-animation",
           "source": "Dreamina",
           "first_observed_date": "2026-11-13",
           "channel": "sitemap"
@@ -48809,25 +49882,6 @@
       "evidence": [
         {
           "url": "https://dreamina.capcut.com/ai-video/halloween-invitation",
-          "source": "Dreamina",
-          "first_observed_date": "2026-11-13",
-          "channel": "sitemap"
-        }
-      ]
-    },
-    "halloween dance video generator": {
-      "keyword": "halloween dance video generator",
-      "first_observed_date": "2026-11-13",
-      "last_observed_date": "2026-12-21",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://dreamina.capcut.com/ai-video/halloween-dance-video-generator",
           "source": "Dreamina",
           "first_observed_date": "2026-11-13",
           "channel": "sitemap"
@@ -79098,25 +80152,6 @@
           "source": "CapCut Trending",
           "first_observed_date": "2026-11-21",
           "channel": "listing"
-        }
-      ]
-    },
-    "charva essentials ai trend": {
-      "keyword": "charva essentials ai trend",
-      "first_observed_date": "2026-12-20",
-      "last_observed_date": "2026-12-20",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "MakeViral"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.makeviral.ai/templates/charva-essentials-ai-trend",
-          "source": "MakeViral",
-          "first_observed_date": "2026-12-20",
-          "channel": "sitemap"
         }
       ]
     },
