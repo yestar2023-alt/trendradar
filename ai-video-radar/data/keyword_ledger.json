@@ -1,10 +1,10 @@
 {
-  "checked_date": "2027-01-01",
-  "input_url_rows": 71,
-  "unique_urls_in_batch": 71,
-  "audited_url_rows": 71,
-  "unique_keywords_in_ledger": 5177,
-  "pending_trends": 5177,
+  "checked_date": "2027-01-02",
+  "input_url_rows": 60,
+  "unique_urls_in_batch": 60,
+  "audited_url_rows": 60,
+  "unique_keywords_in_ledger": 5234,
+  "pending_trends": 5234,
   "keywords": {
     "new year same me ai trend": {
       "keyword": "new year same me ai trend",
@@ -1227,36 +1227,10 @@
         }
       ]
     },
-    "pet happy new year pyro ai": {
-      "keyword": "pet happy new year pyro ai",
-      "first_observed_date": "2026-12-30",
-      "last_observed_date": "2027-01-01",
-      "review_status": "PENDING_TRENDS_VERIFICATION",
-      "trends_status": "NOT_CHECKED",
-      "serp_status": "NOT_CHECKED",
-      "sources": [
-        "Media.io",
-        "Dreamina"
-      ],
-      "evidence": [
-        {
-          "url": "https://www.media.io/ai/explore/zone/pet-happy-new-year-pyro-ai",
-          "source": "Media.io",
-          "first_observed_date": "2026-12-30",
-          "channel": "listing"
-        },
-        {
-          "url": "https://dreamina.capcut.com/ai-video/pet-happy-new-year-pyro-ai",
-          "source": "Dreamina",
-          "first_observed_date": "2027-01-01",
-          "channel": "sitemap"
-        }
-      ]
-    },
     "charva essentials ai trend": {
       "keyword": "charva essentials ai trend",
       "first_observed_date": "2026-12-20",
-      "last_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-02",
       "review_status": "PENDING_TRENDS_VERIFICATION",
       "trends_status": "NOT_CHECKED",
       "serp_status": "NOT_CHECKED",
@@ -1282,7 +1256,7 @@
     "big keiona thumpin ai rap trend": {
       "keyword": "big keiona thumpin ai rap trend",
       "first_observed_date": "2026-12-31",
-      "last_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-02",
       "review_status": "PENDING_TRENDS_VERIFICATION",
       "trends_status": "NOT_CHECKED",
       "serp_status": "NOT_CHECKED",
@@ -1302,6 +1276,32 @@
           "source": "Dreamina",
           "first_observed_date": "2027-01-01",
           "channel": "listing"
+        }
+      ]
+    },
+    "pet happy new year pyro ai": {
+      "keyword": "pet happy new year pyro ai",
+      "first_observed_date": "2026-12-30",
+      "last_observed_date": "2027-01-01",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Media.io",
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.media.io/ai/explore/zone/pet-happy-new-year-pyro-ai",
+          "source": "Media.io",
+          "first_observed_date": "2026-12-30",
+          "channel": "listing"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-video/pet-happy-new-year-pyro-ai",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-01",
+          "channel": "sitemap"
         }
       ]
     },
@@ -6245,10 +6245,48 @@
         }
       ]
     },
+    "zodiac birthday video": {
+      "keyword": "zodiac birthday video",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/zodiac-birthday-video",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "zipper hair ai trend": {
+      "keyword": "zipper hair ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/zipper-hair-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
     "zedking ai": {
       "keyword": "zedking ai",
       "first_observed_date": "2027-01-01",
-      "last_observed_date": "2027-01-01",
+      "last_observed_date": "2027-01-02",
       "review_status": "PENDING_TRENDS_VERIFICATION",
       "trends_status": "NOT_CHECKED",
       "serp_status": "NOT_CHECKED",
@@ -6260,6 +6298,1051 @@
           "url": "https://dreamina.capcut.com/ai-video/zedking-ai",
           "source": "Dreamina",
           "first_observed_date": "2027-01-01",
+          "channel": "listing"
+        }
+      ]
+    },
+    "rock ya body duo dance ai trend": {
+      "keyword": "rock ya body duo dance ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/rock-ya-body-duo-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "real life vs animation ai trend": {
+      "keyword": "real life vs animation ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/real-life-vs-animation-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pet lighting fireworks ai trend": {
+      "keyword": "pet lighting fireworks ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/pet-lighting-fireworks-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pet learns to read ai trend": {
+      "keyword": "pet learns to read ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/pet-learns-to-read-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pet birthday portrait": {
+      "keyword": "pet birthday portrait",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/image/pet-birthday-portrait",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "pet birthday cake smash": {
+      "keyword": "pet birthday cake smash",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/pet-birthday-cake-smash",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "one handed football catch ai trend": {
+      "keyword": "one handed football catch ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/one-handed-football-catch-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "me and my younger self ai": {
+      "keyword": "me and my younger self ai",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/me-and-my-younger-self-ai",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "long distance birthday ideas": {
+      "keyword": "long distance birthday ideas",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/long-distance-birthday-ideas",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "korktuk ai trend": {
+      "keyword": "korktuk ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/korktuk-ai-trend",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "kitten cancelled 2027 cake ai trend": {
+      "keyword": "kitten cancelled 2027 cake ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/kitten-cancelled-2027-cake-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "kanimiz dondu ai trend": {
+      "keyword": "kanimiz dondu ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/kanimiz-dondu-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make a birthday invitation with ai": {
+      "keyword": "how to make a birthday invitation with ai",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/how-to-make-a-birthday-invitation-with-ai",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "how to make a birthday card with photo": {
+      "keyword": "how to make a birthday card with photo",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/how-to-make-a-birthday-card-with-photo",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "holy moly donut shop ai trend": {
+      "keyword": "holy moly donut shop ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/holy-moly-donut-shop-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "happy birthday capricorn aquarius": {
+      "keyword": "happy birthday capricorn aquarius",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/happy-birthday-capricorn-aquarius",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "google maps timeline video prompt": {
+      "keyword": "google maps timeline video prompt",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/google-maps-timeline-video-prompt",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "google eye animation ai trend": {
+      "keyword": "google eye animation ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/google-eye-animation-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "first of the month ai trend": {
+      "keyword": "first of the month ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/first-of-the-month-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "fendi dance ai trend": {
+      "keyword": "fendi dance ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/fendi-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "el silbon on sur ron": {
+      "keyword": "el silbon on sur ron",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Dreamina"
+      ],
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/el-silbon-on-sur-ron",
+          "source": "Dreamina",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "dog cake smash video": {
+      "keyword": "dog cake smash video",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/dog-cake-smash-video",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "dog birthday pictures": {
+      "keyword": "dog birthday pictures",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/dog-birthday-pictures",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "danza kuduro dance ai trend": {
+      "keyword": "danza kuduro dance ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/danza-kuduro-dance-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "champagne birthday trend tutorial": {
+      "keyword": "champagne birthday trend tutorial",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/champagne-birthday-trend-tutorial",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "champagne birthday trend": {
+      "keyword": "champagne birthday trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/champagne-birthday-trend",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "birthday with little me": {
+      "keyword": "birthday with little me",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/birthday-with-little-me",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "birthday flame burst": {
+      "keyword": "birthday flame burst",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/birthday-flame-burst",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "birthday fire trend": {
+      "keyword": "birthday fire trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/birthday-fire-trend",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "birthday": {
+      "keyword": "birthday",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/birthday",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "big forehead filter ai": {
+      "keyword": "big forehead filter ai",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/big-forehead-filter-ai",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai hello 2027 trend": {
+      "keyword": "ai hello 2027 trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/ai-hello-2027-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai birthday wishes video": {
+      "keyword": "ai birthday wishes video",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/video/ai-birthday-wishes-video",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai birthday photoshoot prompts": {
+      "keyword": "ai birthday photoshoot prompts",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/ai-birthday-photoshoot-prompts",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai birthday photoshoot": {
+      "keyword": "ai birthday photoshoot",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/image/ai-birthday-photoshoot",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai birthday invitation": {
+      "keyword": "ai birthday invitation",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/image/ai-birthday-invitation",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "ai birthday card": {
+      "keyword": "ai birthday card",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/templates/image/ai-birthday-card",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "7720118133155056902": {
+      "keyword": "7720118133155056902",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/hello2027-slowmo-beat-fyp-capcutgala2027/7720118133155056902",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7712127232294309172": {
+      "keyword": "7712127232294309172",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/cinematic-2026recap-moment-dump-viral/7712127232294309172",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7683221779275336980": {
+      "keyword": "7683221779275336980",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/fyp-cinematic-15clips-masmus-viral/7683221779275336980",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7672821209616092417": {
+      "keyword": "7672821209616092417",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trend-montagem-fyp-foryou-viralcapcut/7672821209616092417",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7665683340082564372": {
+      "keyword": "7665683340082564372",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/foryou-zoomout-velocitysmooth-newtrend/7665683340082564372",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7665393150977985813": {
+      "keyword": "7665393150977985813",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/fikyfiky-viral/7665393150977985813",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7660486171918748942": {
+      "keyword": "7660486171918748942",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/livephotoremix-loopymemories-nightclub-party-dance/7660486171918748942",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7643521556295011602": {
+      "keyword": "7643521556295011602",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trend-trending-fyp-viral-cinematic-slowmo/7643521556295011602",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7631502543293549842": {
+      "keyword": "7631502543293549842",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trend-trending-fyp-viral-cinematic-fyp/7631502543293549842",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7629904289816694032": {
+      "keyword": "7629904289816694032",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trendtiktok-slowmo-foryou-velocity-1clip/7629904289816694032",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7618404627804998913": {
+      "keyword": "7618404627804998913",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/slowmovelocity-trend-slowmo-trendcapcut-fyp/7618404627804998913",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7613898694726929665": {
+      "keyword": "7613898694726929665",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trending-slowmo-dance-viraltiktok-fyp/7613898694726929665",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7604741127081692432": {
+      "keyword": "7604741127081692432",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/trend2026-trendtiktok-velocity-fyp-slowmo/7604741127081692432",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7592386632397917445": {
+      "keyword": "7592386632397917445",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/new2026-slowmo-beat-trend-fyp/7592386632397917445",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7586355571780209925": {
+      "keyword": "7586355571780209925",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/fyp-fashion-viral-trend-edit/7586355571780209925",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "7520347082876587325": {
+      "keyword": "7520347082876587325",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "CapCut Trending"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.capcut.com/template-detail/camera-trending-mrzobi-newtrend-foryou/7520347082876587325",
+          "source": "CapCut Trending",
+          "first_observed_date": "2027-01-02",
+          "channel": "listing"
+        }
+      ]
+    },
+    "2027 sea fireworks ai trend": {
+      "keyword": "2027 sea fireworks ai trend",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_TRENDS_VERIFICATION",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "MakeViral"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makeviral.ai/templates/2027-sea-fireworks-ai-trend",
+          "source": "MakeViral",
+          "first_observed_date": "2027-01-02",
+          "channel": "sitemap"
+        }
+      ]
+    },
+    "16": {
+      "keyword": "16",
+      "first_observed_date": "2027-01-02",
+      "last_observed_date": "2027-01-02",
+      "review_status": "PENDING_NAME_REVIEW",
+      "trends_status": "NOT_CHECKED",
+      "serp_status": "NOT_CHECKED",
+      "sources": [
+        "Zooop"
+      ],
+      "evidence": [
+        {
+          "url": "https://zooop.ai/blog/page/16",
+          "source": "Zooop",
+          "first_observed_date": "2027-01-02",
           "channel": "listing"
         }
       ]
